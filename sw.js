@@ -7,7 +7,7 @@
 
 'use strict';
 
-const CACHE_NAME = 'field-companion-v1';
+const CACHE_NAME = 'field-companion-v2';
 
 // All files that make up the app shell.
 // Add any additional asset paths here as you place real files.

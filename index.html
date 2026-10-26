@@ -52,12 +52,15 @@
 
       <!-- ── SCREEN: JOURNAL ── -->
       <section id="screen-journal" class="screen">
-        <h2 class="screen-title">Journal</h2>
+        <h2 class="screen-title">Field Log</h2>
+        <p class="field-intro">Record what you do away from your desk. Check entries off after adding them to Gamify.</p>
+        <div id="field-summary" class="field-summary" aria-live="polite"></div>
         <div id="journal-toolbar">
+          <button id="btn-log-activity" class="action-btn">+ Log Activity</button>
           <button id="btn-log-fight" class="action-btn fight-action-btn">⚔ Log Fight</button>
         </div>
         <div id="journal-filters">
-          <button class="filter-btn active" data-filter="open">Open</button>
+          <button class="filter-btn active" data-filter="open">To transfer</button>
           <button class="filter-btn" data-filter="all">All</button>
         </div>
         <ul id="journal-list" class="journal-list">
@@ -90,7 +93,7 @@
         <span class="nav-icon nav-icon-image-wrap">
           <img src="assets/icons/journal.png" alt="Journal" class="nav-icon-image" />
         </span>
-        <span class="nav-label">Journal</span>
+        <span class="nav-label">Field Log</span>
       </button>
       <button class="nav-btn" data-screen="catalog">
         <span class="nav-icon">&#x2699;&#xFE0F;</span>
@@ -99,6 +102,41 @@
     </nav>
 
   </div><!-- /#app -->
+
+  <!-- Activity capture and correction -->
+  <div id="activity-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="activity-modal-title">
+    <div class="modal-card editor-card">
+      <button class="modal-close" id="activity-modal-close" aria-label="Close">&#x2715;</button>
+      <h3 id="activity-modal-title" class="modal-title">Log Activity</h3>
+      <form id="activity-form" autocomplete="off">
+        <label class="form-label">Gamify section
+          <select id="activity-section" class="form-input">
+            <option>Workouts</option><option>Fighting</option><option>Cardio</option>
+            <option>Yoga</option><option>Reading</option><option>Alchemy</option><option>Other</option>
+          </select>
+        </label>
+        <label class="form-label">Activity or book
+          <input id="activity-name" class="form-input" list="activity-suggestions" maxlength="120" required placeholder="e.g. Pushups or book title" />
+          <datalist id="activity-suggestions"></datalist>
+        </label>
+        <div class="field-form-row">
+          <label class="form-label">Amount
+            <input id="activity-amount" class="form-input" type="number" min="0.01" step="any" required inputmode="decimal" value="1" />
+          </label>
+          <label class="form-label">Unit
+            <input id="activity-unit" class="form-input" maxlength="30" required placeholder="sets, pages, miles…" />
+          </label>
+        </div>
+        <label class="form-label">Date completed
+          <input id="activity-date" class="form-input" type="date" required />
+        </label>
+        <label class="form-label">Details to remember (optional)
+          <textarea id="activity-notes" class="form-input form-textarea" rows="3" maxlength="1000" placeholder="Reps, weight, pages, time, or anything else"></textarea>
+        </label>
+        <button type="submit" class="use-btn">Save Entry</button>
+      </form>
+    </div>
+  </div>
 
 
   <!-- ═══════════════════════════════════════════

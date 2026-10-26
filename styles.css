@@ -281,6 +281,45 @@ html, body {
   margin-bottom: 12px;
 }
 
+.field-intro {
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  margin: -5px 0 12px;
+}
+
+.field-summary {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-glow);
+  border-radius: var(--radius);
+  color: var(--gold-light);
+  font-size: 0.82rem;
+  padding: 9px 12px;
+  margin-bottom: 12px;
+}
+
+.field-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.field-form-row .form-input { min-width: 0; width: 100%; }
+
+.journal-entry-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.journal-transferred { color: var(--success); font-size: 0.72rem; }
+
+.badge-activity { background: rgba(78, 144, 209, 0.22); color: #8bc5ff; }
+
+#journal-toolbar { display: flex; flex-wrap: wrap; gap: 8px; }
+
+#activity-modal .modal-card { max-height: 90dvh; overflow-y: auto; }
+
 .filter-btn {
   background: var(--bg-raised);
   border: 1px solid var(--border);

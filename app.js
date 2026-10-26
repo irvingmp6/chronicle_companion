@@ -53,6 +53,19 @@ const BACKPACK_EXCLUDED_IDS = new Set(['backpack', 'gold-piece']);
 const REWARD_RARE_IDS = new Set(['genie-lamp', 'time']);
 const REWARD_ROLL_DURATION_MS = 2200;
 
+// Names and units match Gamify's default Log Activities sections. Book titles
+// and any custom activity can also be entered directly.
+const FIELD_ACTIVITIES = {
+  Workouts: ['Pushups', 'DB Press', 'Bench Press', 'Cable Flys', 'DB Flys', 'DB Curls', 'BB Curls', 'Hammer Curls', 'Standing BB Row', 'Cable Row', 'Reverse Cable Flys', 'Reverse DB Flys', 'Lat Pull Downs', 'Assisted Pull Ups', 'Cable Lateral Raises', 'BB Squat', 'Hip Thrusts', 'Leg Curls', "Farmer's Walks", 'Dead Hangs', 'BB Wrist Curls', 'Reverse BB Wrist Curls', 'Arm Wrestling Curls'],
+  Fighting: ['Boxing Heavy Bag', 'Muay Thai Heavy Bag', 'TKD Heavy Bag'],
+  Cardio: ['Treadmill Jog'],
+  Yoga: ['Yoga'],
+  Reading: [],
+  Alchemy: ['Protein Shake', 'Creatine Drink', 'Green Tea', 'Black Tea', 'Oolong Tea'],
+  Other: [],
+};
+const FIELD_UNITS = { Workouts: 'sets', Fighting: 'rounds', Cardio: 'miles', Yoga: 'sessions', Reading: 'pages', Alchemy: 'drinks', Other: 'times' };
+
 // ── Default catalog ──────────────────────────────────────────────
 // These items are written to localStorage on first launch.
 // Icon filenames match gamify/image_assets/shop/ exactly.
@@ -415,7 +428,7 @@ function playSound(path) {
 function addJournalEntry(type, itemName, message) {
   const entry = {
     id: Date.now() + '-' + Math.random().toString(36).slice(2, 7),
-    type,          // 'item_used' | 'violation'
+    type,          // item, fight, reward, or activity event
     itemName,
     message,
     status: 'open',  // 'open' | 'processed'
@@ -430,6 +443,19 @@ function addJournalEntry(type, itemName, message) {
 function processJournalEntry(id) {
   const entry = state.journal.find(e => e.id === id);
   if (entry) { entry.status = 'processed'; saveState(); }
+}
+
+function localDateString(date = new Date()) {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, '0');
+  const day = String(date.getDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
+}
+
+function formatFieldDate(value) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value || '')) return value || '';
+  const [year, month, day] = value.split('-').map(Number);
+  return new Date(year, month - 1, day).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
 }
 
 // ═══════════════════════════════════════════════════════════════
@@ -745,9 +771,84 @@ function renderBackpack() {
 
 let _journalFilter = 'open';  // 'open' | 'all'
 
+const activityModal = document.getElementById('activity-modal');
+const activityForm = document.getElementById('activity-form');
+const activitySection = document.getElementById('activity-section');
+const activityName = document.getElementById('activity-name');
+const activityUnit = document.getElementById('activity-unit');
+let editingActivityId = null;
+
+function updateActivitySuggestions() {
+  const suggestions = document.getElementById('activity-suggestions');
+  suggestions.replaceChildren();
+  const names = new Set(FIELD_ACTIVITIES[activitySection.value] || []);
+  state.journal.filter(e => e.type === 'activity' && e.section === activitySection.value)
+    .forEach(e => names.add(e.itemName));
+  names.forEach(name => {
+    const option = document.createElement('option');
+    option.value = name;
+    suggestions.appendChild(option);
+  });
+}
+
+function openActivityModal(entry = null) {
+  editingActivityId = entry?.id || null;
+  activityForm.reset();
+  activitySection.value = entry?.section || 'Workouts';
+  updateActivitySuggestions();
+  activityName.value = entry?.itemName || '';
+  document.getElementById('activity-amount').value = entry?.amount ?? 1;
+  activityUnit.value = entry?.unit || FIELD_UNITS[activitySection.value];
+  document.getElementById('activity-date').value = entry?.completedDate || localDateString();
+  document.getElementById('activity-notes').value = entry?.notes || '';
+  document.getElementById('activity-modal-title').textContent = entry ? 'Edit Activity' : 'Log Activity';
+  activityModal.classList.remove('hidden');
+  activityName.focus();
+}
+
+function closeActivityModal() {
+  activityModal.classList.add('hidden');
+  editingActivityId = null;
+}
+
+document.getElementById('btn-log-activity').addEventListener('click', () => openActivityModal());
+document.getElementById('activity-modal-close').addEventListener('click', closeActivityModal);
+activityModal.addEventListener('click', e => { if (e.target === activityModal) closeActivityModal(); });
+activitySection.addEventListener('change', () => {
+  activityUnit.value = FIELD_UNITS[activitySection.value];
+  updateActivitySuggestions();
+});
+activityForm.addEventListener('submit', e => {
+  e.preventDefault();
+  const name = activityName.value.trim();
+  const amount = Number(document.getElementById('activity-amount').value);
+  const unit = activityUnit.value.trim();
+  const completedDate = document.getElementById('activity-date').value;
+  if (!name || !unit || !Number.isFinite(amount) || amount <= 0 || !/^\d{4}-\d{2}-\d{2}$/.test(completedDate)) return;
+
+  const entry = editingActivityId && state.journal.find(item => item.id === editingActivityId);
+  const values = { type: 'activity', itemName: name, section: activitySection.value,
+    amount, unit, completedDate, notes: document.getElementById('activity-notes').value.trim() };
+  if (entry) {
+    Object.assign(entry, values);
+  } else {
+    state.journal.unshift({ id: Date.now() + '-' + Math.random().toString(36).slice(2, 7),
+      ...values, status: 'open', timestamp: new Date().toISOString() });
+  }
+  saveState();
+  closeActivityModal();
+  renderJournal();
+});
+
 function renderJournal() {
   const list = document.getElementById('journal-list');
   list.innerHTML = '';
+
+  const pending = state.journal.filter(e => e.status === 'open');
+  const today = localDateString();
+  const todayCount = state.journal.filter(e => e.type === 'activity' && e.completedDate === today).length;
+  document.getElementById('field-summary').textContent =
+    `${pending.length} to transfer · ${todayCount} activit${todayCount === 1 ? 'y' : 'ies'} logged today`;
 
   let entries = state.journal;
   if (_journalFilter === 'open') {
@@ -758,8 +859,8 @@ function renderJournal() {
     const empty = document.createElement('li');
     empty.className = 'journal-empty';
     empty.textContent = _journalFilter === 'open'
-      ? 'No open entries. The journal is at rest.'
-      : 'The journal is empty.';
+      ? 'Nothing to transfer yet. Log an activity while you are away.'
+      : 'No entries yet. Log your first activity.';
     list.appendChild(empty);
     return;
   }
@@ -776,19 +877,21 @@ function renderJournal() {
     nameSpan.textContent = entry.itemName;
 
     const badge = document.createElement('span');
-    badge.className = `journal-type-badge badge-${entry.type}`;
+    badge.className = `journal-type-badge badge-${entry.type === 'activity' ? 'activity' : entry.type}`;
     const TYPE_LABELS = {
       item_used:     'Used',
       violation:     'Violation',
       fight_victory: '⚔ Victory',
       fight_defeat:  '⚔ Defeat',
       reward_claimed: '🎁 Reward',
+      activity: entry.section || 'Activity',
     };
     badge.textContent = TYPE_LABELS[entry.type] || entry.type;
 
     const timeSpan = document.createElement('span');
     timeSpan.className = 'journal-entry-time';
-    timeSpan.textContent = formatTimestamp(entry.timestamp);
+    timeSpan.textContent = entry.type === 'activity'
+      ? formatFieldDate(entry.completedDate) : formatTimestamp(entry.timestamp);
 
     header.appendChild(nameSpan);
     header.appendChild(badge);
@@ -797,21 +900,66 @@ function renderJournal() {
     const msg = document.createElement('p');
     msg.className = 'journal-entry-msg';
     msg.style.whiteSpace = 'pre-line';
-    msg.textContent = entry.message;
+    msg.textContent = entry.type === 'activity'
+      ? `${entry.amount} ${entry.unit}${entry.notes ? ` · ${entry.notes}` : ''}`
+      : entry.message;
 
     li.appendChild(header);
     li.appendChild(msg);
 
-    // Process button — only for open entries
+    if (entry.status === 'processed') {
+      const transferred = document.createElement('span');
+      transferred.className = 'journal-transferred';
+      transferred.textContent = 'Transferred to Gamify';
+      li.appendChild(transferred);
+    }
+
+    if (entry.type === 'activity') {
+      const actions = document.createElement('div');
+      actions.className = 'journal-entry-actions';
+      const edit = document.createElement('button');
+      edit.className = 'journal-process-btn';
+      edit.textContent = 'Edit';
+      edit.addEventListener('click', () => openActivityModal(entry));
+      const repeat = document.createElement('button');
+      repeat.className = 'journal-process-btn';
+      repeat.textContent = 'Log again';
+      repeat.addEventListener('click', () => openActivityModal({
+        ...entry, id: null, completedDate: localDateString(), notes: '',
+      }));
+      const remove = document.createElement('button');
+      remove.className = 'journal-process-btn';
+      remove.textContent = 'Delete';
+      remove.addEventListener('click', () => {
+        if (!confirm(`Delete ${entry.itemName} from the field log?`)) return;
+        state.journal = state.journal.filter(item => item.id !== entry.id);
+        saveState();
+        renderJournal();
+      });
+      actions.append(repeat, edit, remove);
+      li.appendChild(actions);
+    }
+
+    // Check off an entry only after recording it in the desktop game.
     if (entry.status === 'open') {
       const btn = document.createElement('button');
       btn.className = 'journal-process-btn';
-      btn.textContent = 'Mark as Processed';
+      btn.textContent = 'Mark transferred';
       btn.addEventListener('click', () => {
         processJournalEntry(entry.id);
         renderJournal();
       });
       li.appendChild(btn);
+    } else if (entry.type === 'activity') {
+      const reopen = document.createElement('button');
+      reopen.className = 'journal-process-btn';
+      reopen.textContent = 'Move back to transfer';
+      reopen.addEventListener('click', () => {
+        entry.status = 'open';
+        saveState();
+        renderJournal();
+      });
+      li.appendChild(reopen);
     }
 
     list.appendChild(li);
@@ -1184,9 +1332,7 @@ document.getElementById('import-file-input').addEventListener('change', e => {
 
       if (!confirm('Import this backup? Your current data will be replaced.')) return;
 
-      state = imported;
-      // Ensure journal exists after import
-      if (!Array.isArray(state.journal)) state.journal = [];
+      state = mergeCatalogDefaults(imported);
       saveState();
       showScreen('backpack');
       alert('Backup imported successfully.');
