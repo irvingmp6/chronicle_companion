@@ -58,12 +58,18 @@ const FIELD_UNITS = { Workouts: 'sets', Fighting: 'rounds', Cardio: 'miles', Yog
 // ── Default catalog ──────────────────────────────────────────────
 // These items are written to localStorage on first launch.
 // Item definitions and local art mirror the bundled Skillcraft reference snapshot.
-const DEFAULT_CATALOG = [
-  { id: GOLD_COINS_ID, name: 'Gold Pieces', description: 'Manually transferred GP.',
-    icon: 'assets/icons/gold_coins.png', useVerb: 'Spend', quantity: 0,
-    successMessage: 'Spent 1 GP.', violationMessage: 'No GP available.' },
-  ...SKILLCRAFT_REFERENCE.items,
-];
+const DEFAULT_CATALOG = SKILLCRAFT_REFERENCE.items.filter(item => item.category === 'consumable');
+
+// Keep old backup inventories from reintroducing equipment or documents.
+const EXCLUDED_ITEM_IDS = new Set(SKILLCRAFT_REFERENCE.excludedItems.map(item => item.id));
+const EXCLUDED_ITEM_NAMES = new Set(SKILLCRAFT_REFERENCE.excludedItems.map(item => item.name.toLowerCase()));
+function isCompanionItem(item) {
+  if (!item || typeof item.id !== 'string') return false;
+  if (item.id === GOLD_COINS_ID || item.id === 'diamond') return false;
+  return !EXCLUDED_ITEM_IDS.has(item.id) && !EXCLUDED_ITEM_NAMES.has((item.name || '').toLowerCase())
+    && !item.slot && !['wear', 'equip'].includes((item.useVerb || '').trim().toLowerCase())
+    && (!item.category || item.category === 'consumable');
+}
 
 // ═══════════════════════════════════════════════════════════════
 //  STATE MANAGEMENT
@@ -74,7 +80,15 @@ function mergeCatalogDefaults(loadedState) {
   const defaults = new Map(DEFAULT_CATALOG.map(item => [item.id, item]));
   const seen = new Set();
   const catalog = Array.isArray(normalized.catalog) ? normalized.catalog : [];
-  normalized.catalog = catalog.filter(item => item && typeof item.id === 'string' && !seen.has(item.id) && seen.add(item.id))
+  // Preserve excluded quantities in exports, outside the active inventory.
+  const excluded = new Map((Array.isArray(normalized.excludedInventory) ? normalized.excludedInventory : [])
+    .filter(item => item && typeof item.id === 'string').map(item => [item.id, item]));
+  for (const item of catalog) {
+    if (item && typeof item.id === 'string' && !isCompanionItem({ ...item, ...(defaults.get(item.id) || {}) })) excluded.set(item.id, item);
+  }
+  normalized.excludedInventory = [...excluded.values()];
+  normalized.catalog = catalog.filter(item => item && typeof item.id === 'string'
+      && isCompanionItem({ ...item, ...(defaults.get(item.id) || {}) }) && !seen.has(item.id) && seen.add(item.id))
     .map(item => ({ ...item, ...(defaults.get(item.id) || {}),
       quantity: Number.isSafeInteger(Number(item.quantity)) && Number(item.quantity) >= 0 ? Number(item.quantity) : 0,
       legacy: !defaults.has(item.id) }));
@@ -88,7 +102,7 @@ function mergeCatalogDefaults(loadedState) {
     && Number.isFinite(timer.remainingMs) && timer.remainingMs >= 0
     && (timer.status !== 'running' || Number.isFinite(timer.endAt)) ? timer : null;
   normalized.lastWishAt = Number.isFinite(normalized.lastWishAt) ? normalized.lastWishAt : 0;
-  normalized.schemaVersion = 3;
+  normalized.schemaVersion = 4;
   return normalized;
 }
 
@@ -176,8 +190,8 @@ function formatFieldDate(value) {
 function useItem(itemId) {
   const item = state.catalog.find(i => i.id === itemId);
   if (!item) return { success: false, message: 'Item unavailable.', icon: '⚠️' };
-  if (item.source === 'skillcraft' && item.category !== 'consumable') {
-    return { success: false, message: 'This is a carried possession. Use Catalog to transfer it back to your desk.', icon: '🎒' };
+  if (!isCompanionItem(item)) {
+    return { success: false, message: 'Only consumables are available in this companion.', icon: '🎒' };
   }
   if (item.quantity < 1) {
     return { success: false, message: item.violationMessage, icon: '⚠️' };
@@ -379,6 +393,8 @@ editorForm.addEventListener('submit', e => {
   e.preventDefault();
   const name = document.getElementById('ef-name').value.trim();
   if (!name) return;
+  const proposal = { id: _editingItemId || 'custom', name, useVerb: document.getElementById('ef-verb').value };
+  if (!isCompanionItem(proposal)) { alert('This companion only carries consumables.'); return; }
 
   if (_editingItemId) {
     // Update existing
@@ -397,7 +413,7 @@ editorForm.addEventListener('submit', e => {
     // Create new
     const newItem = {
       id: 'item-' + crypto.randomUUID(),
-      name,
+      name, category: 'consumable',
       description:      document.getElementById('ef-desc').value.trim(),
       icon:             document.getElementById('ef-icon').value.trim(),
       sound:            document.getElementById('ef-sound').value.trim(),
@@ -436,7 +452,7 @@ function renderBackpack() {
   grid.innerHTML = '';
 
   const backpackItems = state.catalog.filter(item =>
-    item && item.id && item.quantity > 0 && matchesSearch(item, 'inventory-search')
+    isCompanionItem(item) && item.quantity > 0 && matchesSearch(item, 'inventory-search')
   );
 
   if (!backpackItems.length) grid.textContent = 'Your backpack is empty or no items match. Add transferred supplies in Catalog.';
@@ -694,7 +710,7 @@ function renderCatalog() {
   const list = document.getElementById('catalog-list');
   list.innerHTML = '';
 
-  const sortedCatalog = state.catalog.filter(item => matchesSearch(item, 'catalog-search')).sort((a, b) =>
+  const sortedCatalog = state.catalog.filter(item => isCompanionItem(item) && matchesSearch(item, 'catalog-search')).sort((a, b) =>
     (a.name || '').localeCompare(b.name || '', undefined, { sensitivity: 'base' })
   );
 

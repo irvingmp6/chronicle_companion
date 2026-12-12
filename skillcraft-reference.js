@@ -2,446 +2,6 @@
 const SKILLCRAFT_REFERENCE = {
   "items": [
     {
-      "id": "academic-gown",
-      "name": "Academic Gown",
-      "description": "Black ceremonial gown with burgundy-gold trim.",
-      "icon": "assets/skillcraft/art/gilded_thread/216.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Academic Gown. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Academic Gown in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "acrobats-attire",
-      "name": "Acrobat's Attire",
-      "description": "Fitted purple-teal outfit with flexible panels and flowing sashes.",
-      "icon": "assets/skillcraft/art/gilded_thread/153.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Acrobat's Attire. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Acrobat's Attire in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "adamantine-armor",
-      "name": "Adamantine Armor",
-      "description": "Dark-blue angular metallic plates with pale crystalline edges.",
-      "icon": "assets/skillcraft/art/gilded_thread/098.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Adamantine Armor. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Adamantine Armor in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "adamantine-belt",
-      "name": "Adamantine Belt",
-      "description": "Segmented blue-gray metal belt with crystalline fittings.",
-      "icon": "assets/skillcraft/art/gilded_thread/137.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Adamantine Belt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Adamantine Belt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "adventurers-belt",
-      "name": "Adventurer's Belt",
-      "description": "Brown utility belt with brass buckle and pouch.",
-      "icon": "assets/skillcraft/art/gilded_thread/337.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Adventurer's Belt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Adventurer's Belt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "adventurers-coat",
-      "name": "Adventurer's Coat",
-      "description": "Long olive coat with leather shoulder patches and pockets.",
-      "icon": "assets/skillcraft/art/gilded_thread/338.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Adventurer's Coat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Adventurer's Coat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "aegis-of-the-guardian",
-      "name": "Aegis of the Guardian",
-      "description": "Platinum shield with winged edges, sapphires and pale blue radiance.",
-      "icon": "assets/skillcraft/art/gilded_thread/039.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Aegis of the Guardian. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Aegis of the Guardian in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "alchemist-staff",
-      "name": "Alchemist Staff",
-      "description": "Bronze-bound wood topped with suspended green glass flask.",
-      "icon": "assets/skillcraft/art/gilded_thread/295.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Alchemist Staff. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Alchemist Staff in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "alchemists-apron",
-      "name": "Alchemist's Apron",
-      "description": "Brown leather apron with stitched pockets and chemical stains.",
-      "icon": "assets/skillcraft/art/gilded_thread/283.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Alchemist's Apron. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Alchemist's Apron in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "alchemists-boots",
-      "name": "Alchemist's Boots",
-      "description": "Dark-green leather boots with brass buckles and reinforced soles.",
-      "icon": "assets/skillcraft/art/gilded_thread/292.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Alchemist's Boots. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Alchemist's Boots in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "alchemists-gloves",
-      "name": "Alchemist's Gloves",
-      "description": "Long dark leather gloves with reinforced palms and brass wrists.",
-      "icon": "assets/skillcraft/art/gilded_thread/286.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Alchemist's Gloves. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Alchemist's Gloves in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "alchemists-hood",
-      "name": "Alchemist's Hood",
-      "description": "Deep-green pointed hood with brass edging.",
-      "icon": "assets/skillcraft/art/gilded_thread/290.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Alchemist's Hood. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Alchemist's Hood in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "alchemists-pouch",
-      "name": "Alchemist's Pouch",
-      "description": "Brown belt pouch containing visible corked vials.",
-      "icon": "assets/skillcraft/art/gilded_thread/285.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Alchemist's Pouch. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Alchemist's Pouch in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "alchemists-robe",
-      "name": "Alchemist's Robe",
-      "description": "Forest-green robe with bronze trim, potion pockets and wide sleeves.",
-      "icon": "assets/skillcraft/art/gilded_thread/293.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Alchemist's Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Alchemist's Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "alchemists-satchel",
-      "name": "Alchemist's Satchel",
-      "description": "Olive leather bag with attached bottles and compartments.",
-      "icon": "assets/skillcraft/art/gilded_thread/288.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Alchemist's Satchel. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Alchemist's Satchel in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "ambassadors-hat",
-      "name": "Ambassador's Hat",
-      "description": "Formal teal hat with folded brim and golden insignia.",
-      "icon": "assets/skillcraft/art/gilded_thread/315.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Ambassador's Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Ambassador's Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "ambassadors-robe",
-      "name": "Ambassador's Robe",
-      "description": "Teal robe with cream panels, gold borders and layered sleeves.",
-      "icon": "assets/skillcraft/art/gilded_thread/314.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Ambassador's Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Ambassador's Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "amethyst-necklace",
-      "name": "Amethyst Necklace",
-      "description": "Faceted purple gemstone in silver setting.",
-      "icon": "assets/skillcraft/art/gilded_thread/402.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Amethyst Necklace. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Amethyst Necklace in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "amulet-of-the-grand-alchemist",
-      "name": "Amulet of the Grand Alchemist",
-      "description": "Gold amulet with emerald flask-shaped gem and engraved circles.",
-      "icon": "assets/skillcraft/art/gilded_thread/491.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Amulet of the Grand Alchemist. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Amulet of the Grand Alchemist in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "ancient-manuscript",
-      "name": "Ancient Manuscript",
-      "description": "Aged parchment folio with frayed edges, faded script and leather bindings.",
-      "icon": "assets/skillcraft/art/gilded_thread/211.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Ancient Manuscript. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Ancient Manuscript in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "apple",
       "name": "Apple",
       "description": "A serving of apple from Orchard Stall.",
@@ -486,578 +46,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Apple Pie in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "apprentice-hat",
-      "name": "Apprentice Hat",
-      "description": "Floppy brown pointed hat with narrow cloth band.",
-      "icon": "assets/skillcraft/art/gilded_thread/243.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Apprentice Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Apprentice Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "apprentice-robe",
-      "name": "Apprentice Robe",
-      "description": "Gray ankle-length robe with rope belt and loose sleeves.",
-      "icon": "assets/skillcraft/art/gilded_thread/244.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Apprentice Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Apprentice Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "apprentice-shoes",
-      "name": "Apprentice Shoes",
-      "description": "Brown pointed leather shoes with stitched seams.",
-      "icon": "assets/skillcraft/art/gilded_thread/242.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Apprentice Shoes. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Apprentice Shoes in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "apron-of-the-culinary-master",
-      "name": "Apron of the Culinary Master",
-      "description": "Ivory apron with gold wheat embroidery, emerald details and burgundy borders.",
-      "icon": "assets/skillcraft/art/gilded_thread/493.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Apron of the Culinary Master. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Apron of the Culinary Master in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "arcane-orb",
-      "name": "Arcane Orb",
-      "description": "Violet sphere floating within thin concentric magical rings.",
-      "icon": "assets/skillcraft/art/gilded_thread/254.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Arcane Orb. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Arcane Orb in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "archmage-hat",
-      "name": "Archmage Hat",
-      "description": "Midnight-blue pointed hat with celestial embroidery and gems.",
-      "icon": "assets/skillcraft/art/gilded_thread/257.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Archmage Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Archmage Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "archmage-robe",
-      "name": "Archmage Robe",
-      "description": "Navy-gold robe with layered shoulders and glowing arcane symbols.",
-      "icon": "assets/skillcraft/art/gilded_thread/258.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Archmage Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Archmage Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "armor-of-the-colossus",
-      "name": "Armor of the Colossus",
-      "description": "Black-gold sculpted armor with layered shoulders and luminous amber inlays.",
-      "icon": "assets/skillcraft/art/gilded_thread/120.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Armor of the Colossus. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Armor of the Colossus in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "artists-palette",
-      "name": "Artist's Palette",
-      "description": "Oval wooden palette with colorful paint dabs.",
-      "icon": "assets/skillcraft/art/gilded_thread/353.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Artist's Palette. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Artist's Palette in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "astral-boots",
-      "name": "Astral Boots",
-      "description": "Midnight-purple boots with silver stars and glowing blue seams.",
-      "icon": "assets/skillcraft/art/gilded_thread/478.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Astral Boots. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Astral Boots in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "astral-gloves",
-      "name": "Astral Gloves",
-      "description": "Dark-purple gloves with constellations and silver fingertips.",
-      "icon": "assets/skillcraft/art/gilded_thread/479.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Astral Gloves. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Astral Gloves in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "astral-robe",
-      "name": "Astral Robe",
-      "description": "Purple-blue robe with swirling nebula patterns and silver borders.",
-      "icon": "assets/skillcraft/art/gilded_thread/480.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Astral Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Astral Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "athenian-robe",
-      "name": "Athenian Robe",
-      "description": "White robe with blue borders and gold geometric hem.",
-      "icon": "assets/skillcraft/art/gilded_thread/232.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Athenian Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Athenian Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "athletes-hoodie",
-      "name": "Athlete's Hoodie",
-      "description": "Heather-gray hoodie with pouch and dark drawstrings.",
-      "icon": "assets/skillcraft/art/gilded_thread/069.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Athlete's Hoodie. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Athlete's Hoodie in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "athletes-joggers",
-      "name": "Athlete's Joggers",
-      "description": "Charcoal tapered trousers with elastic cuffs and silver seams.",
-      "icon": "assets/skillcraft/art/gilded_thread/070.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Athlete's Joggers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Athlete's Joggers in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "athletes-tracksuit",
-      "name": "Athlete's Tracksuit",
-      "description": "Black coordinated outfit with golden stripes and fitted cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/075.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Athlete's Tracksuit. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Athlete's Tracksuit in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "authors-coat",
-      "name": "Author's Coat",
-      "description": "Dark-green coat with velvet lapels and gold buttons.",
-      "icon": "assets/skillcraft/art/gilded_thread/275.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Author's Coat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Author's Coat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "authors-mantle",
-      "name": "Author's Mantle",
-      "description": "Deep-green velvet mantle with embroidered gold quills.",
-      "icon": "assets/skillcraft/art/gilded_thread/277.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Author's Mantle. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Author's Mantle in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "autumn-cloak",
-      "name": "Autumn Cloak",
-      "description": "Rust-orange cloak with gold leaf embroidery and brown clasp.",
-      "icon": "assets/skillcraft/art/gilded_thread/448.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Autumn Cloak. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Autumn Cloak in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "autumn-leaf-crown",
-      "name": "Autumn Leaf Crown",
-      "description": "Wreath of red, orange and golden maple-like leaves.",
-      "icon": "assets/skillcraft/art/gilded_thread/449.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Autumn Leaf Crown. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Autumn Leaf Crown in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "avocado-costume",
-      "name": "Avocado Costume",
-      "description": "Pear-shaped green outfit with pale panels and large brown pit.",
-      "icon": "assets/skillcraft/art/gilded_thread/436.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Avocado Costume. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Avocado Costume in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "bakers-apron",
-      "name": "Baker's Apron",
-      "description": "Beige linen apron with front pocket and flour markings.",
-      "icon": "assets/skillcraft/art/gilded_thread/183.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Baker's Apron. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Baker's Apron in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "bakers-coat",
-      "name": "Baker's Coat",
-      "description": "Cream double-breasted coat with brown buttons and wheat embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/195.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Baker's Coat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Baker's Coat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "bakers-hat",
-      "name": "Baker's Hat",
-      "description": "Cream cloth cap with gathered crown.",
-      "icon": "assets/skillcraft/art/gilded_thread/182.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Baker's Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Baker's Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "balanced-stance-shoes",
-      "name": "Balanced Stance Shoes",
-      "description": "Flat tan shoes with crossed fabric straps.",
-      "icon": "assets/skillcraft/art/gilded_thread/123.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Balanced Stance Shoes. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Balanced Stance Shoes in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "bamboo-staff",
-      "name": "Bamboo Staff",
-      "description": "Tall pale-green bamboo with segmented joints.",
-      "icon": "assets/skillcraft/art/gilded_thread/166.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Bamboo Staff. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Bamboo Staff in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "banana",
       "name": "Banana",
       "description": "A serving of banana from Orchard Stall.",
@@ -1078,292 +66,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You enjoy fresh banana. A bright little pause in your journey.",
       "blessing": "",
       "violationMessage": "No Banana in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "banana-suit",
-      "name": "Banana Suit",
-      "description": "Tall curved yellow banana with dark tips and face and limb openings.",
-      "icon": "assets/skillcraft/art/gilded_thread/437.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Banana Suit. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Banana Suit in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "battle-axe",
-      "name": "Battle Axe",
-      "description": "Broad curved single blade on reinforced wooden shaft.",
-      "icon": "assets/skillcraft/art/gilded_thread/050.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Battle Axe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Battle Axe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "bear-costume",
-      "name": "Bear Costume",
-      "description": "Rounded brown fur outfit with small ears and cream belly.",
-      "icon": "assets/skillcraft/art/gilded_thread/468.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Bear Costume. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Bear Costume in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "bearskin-mantle",
-      "name": "Bearskin Mantle",
-      "description": "Thick brown fur shoulder covering with jagged edges and leather fastenings.",
-      "icon": "assets/skillcraft/art/gilded_thread/112.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Bearskin Mantle. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Bearskin Mantle in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "bee-costume",
-      "name": "Bee Costume",
-      "description": "Rounded yellow-black striped outfit with antennae and translucent wings.",
-      "icon": "assets/skillcraft/art/gilded_thread/444.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Bee Costume. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Bee Costume in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "belt-of-the-steadfast",
-      "name": "Belt of the Steadfast",
-      "description": "Platinum-bronze belt with emerald centerpiece and mountain engravings.",
-      "icon": "assets/skillcraft/art/gilded_thread/140.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Belt of the Steadfast. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Belt of the Steadfast in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "berserkers-armor",
-      "name": "Berserker's Armor",
-      "description": "Dark leather, fur and overlapping iron plates.",
-      "icon": "assets/skillcraft/art/gilded_thread/114.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Berserker's Armor. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Berserker's Armor in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "berserkers-boots",
-      "name": "Berserker's Boots",
-      "description": "Rugged fur-lined boots with leather bindings and reinforced soles.",
-      "icon": "assets/skillcraft/art/gilded_thread/108.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Berserker's Boots. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Berserker's Boots in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "berserkers-bracers",
-      "name": "Berserker's Bracers",
-      "description": "Thick leather forearm guards with iron studs and straps.",
-      "icon": "assets/skillcraft/art/gilded_thread/107.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Berserker's Bracers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Berserker's Bracers in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "berserkers-helm",
-      "name": "Berserker's Helm",
-      "description": "Dark iron helmet with short curved horns and leather face opening.",
-      "icon": "assets/skillcraft/art/gilded_thread/110.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Berserker's Helm. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Berserker's Helm in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "berserkers-shirt",
-      "name": "Berserker's Shirt",
-      "description": "Sleeveless dark-brown tunic with torn edges.",
-      "icon": "assets/skillcraft/art/gilded_thread/104.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Berserker's Shirt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Berserker's Shirt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "bilingual-lexicon",
-      "name": "Bilingual Lexicon",
-      "description": "Dark-green reference book with two columns of decorative script.",
-      "icon": "assets/skillcraft/art/gilded_thread/306.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Bilingual Lexicon. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Bilingual Lexicon in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "birch-wand",
-      "name": "Birch Wand",
-      "description": "Pale tapered wooden wand with carved grip.",
-      "icon": "assets/skillcraft/art/gilded_thread/245.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Birch Wand. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Birch Wand in your companion inventory. Add transferred stock first."
     },
     {
       "id": "blackberries",
@@ -1388,94 +90,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Blackberries in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "blacksmiths-apron",
-      "name": "Blacksmith's Apron",
-      "description": "Heavy dark leather apron with scorched patches.",
-      "icon": "assets/skillcraft/art/gilded_thread/344.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Blacksmith's Apron. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Blacksmith's Apron in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "blacksmiths-gloves",
-      "name": "Blacksmith's Gloves",
-      "description": "Thick brown gloves with reinforced long cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/345.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Blacksmith's Gloves. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Blacksmith's Gloves in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "blacksmiths-hammer",
-      "name": "Blacksmith's Hammer",
-      "description": "Square blackened steel head on short wood handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/346.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Blacksmith's Hammer. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Blacksmith's Hammer in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "blank-scroll",
-      "name": "Blank Scroll",
-      "description": "Rolled cream parchment tied with brown ribbon.",
-      "icon": "assets/skillcraft/art/gilded_thread/265.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Blank Scroll. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Blank Scroll in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "blueberries",
       "name": "Blueberries",
       "description": "A serving of blueberries from Orchard Stall.",
@@ -1498,116 +112,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Blueberries in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "book-of-questions",
-      "name": "Book of Questions",
-      "description": "Purple book with gold question ornament and silver pages.",
-      "icon": "assets/skillcraft/art/gilded_thread/236.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Book of Questions. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Book of Questions in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "book-of-verses",
-      "name": "Book of Verses",
-      "description": "Burgundy poetry volume with gold floral borders and ribbon bookmark.",
-      "icon": "assets/skillcraft/art/gilded_thread/276.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Book of Verses. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Book of Verses in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "boots-of-the-marathoner",
-      "name": "Boots of the Marathoner",
-      "description": "White-gold boots with winged ankles and pale blue highlights.",
-      "icon": "assets/skillcraft/art/gilded_thread/080.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Boots of the Marathoner. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Boots of the Marathoner in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "bow-tie",
-      "name": "Bow Tie",
-      "description": "Small symmetrical black fabric bow.",
-      "icon": "assets/skillcraft/art/gilded_thread/366.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Bow Tie. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Bow Tie in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "boxing-gloves",
-      "name": "Boxing Gloves",
-      "description": "A piece from the Athletic Spirit collection.",
-      "icon": "assets/skillcraft/art/items/boxing-gloves.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Boxing Gloves. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Boxing Gloves in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "bread-roll",
       "name": "Bread Roll",
       "description": "A serving of bread roll from Willow’s Wagon.",
@@ -1628,28 +132,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You enjoy Bread Roll. A welcome treat on the road ahead.",
       "blessing": "",
       "violationMessage": "No Bread Roll in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "bronze-sword",
-      "name": "Bronze Sword",
-      "description": "Broad copper-toned blade, short guard and rounded pommel.",
-      "icon": "assets/skillcraft/art/gilded_thread/004.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Bronze Sword. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Bronze Sword in your companion inventory. Add transferred stock first."
     },
     {
       "id": "brownie",
@@ -1696,50 +178,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Burrito in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "business-shirt",
-      "name": "Business Shirt",
-      "description": "Crisp white dress shirt with pointed collar and buttoned cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/364.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Business Shirt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Business Shirt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "butterfly-wings",
-      "name": "Butterfly Wings",
-      "description": "Symmetrical orange-black wings with white edge markings.",
-      "icon": "assets/skillcraft/art/gilded_thread/443.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Butterfly Wings. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Butterfly Wings in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "candy",
       "name": "Candy",
       "description": "A serving of candy from The Odd Food Coffin.",
@@ -1784,314 +222,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Cantaloupe in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "canvas-trousers",
-      "name": "Canvas Trousers",
-      "description": "Tan trousers with reinforced knees and stitched pockets.",
-      "icon": "assets/skillcraft/art/gilded_thread/329.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Canvas Trousers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Canvas Trousers in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "captains-coat",
-      "name": "Captain's Coat",
-      "description": "Navy maritime coat with gold epaulettes, brass buttons and white cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/420.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Captain's Coat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Captain's Coat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "cardboard-armor",
-      "name": "Cardboard Armor",
-      "description": "Boxy cardboard chest armor with taped seams and drawn rivets.",
-      "icon": "assets/skillcraft/art/gilded_thread/433.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Cardboard Armor. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Cardboard Armor in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "cardboard-crown",
-      "name": "Cardboard Crown",
-      "description": "Uneven cardboard crown with hand-drawn colorful jewels.",
-      "icon": "assets/skillcraft/art/gilded_thread/432.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Cardboard Crown. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Cardboard Crown in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "carpenters-apron",
-      "name": "Carpenter's Apron",
-      "description": "Tan leather apron with pencil slots and woodworking pockets.",
-      "icon": "assets/skillcraft/art/gilded_thread/341.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Carpenter's Apron. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Carpenter's Apron in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "carpenters-hammer",
-      "name": "Carpenter's Hammer",
-      "description": "Steel claw hammer with polished wooden grip.",
-      "icon": "assets/skillcraft/art/gilded_thread/343.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Carpenter's Hammer. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Carpenter's Hammer in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "carrot-costume",
-      "name": "Carrot Costume",
-      "description": "Tapered orange full-body outfit with green leafy fabric top.",
-      "icon": "assets/skillcraft/art/gilded_thread/435.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Carrot Costume. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Carrot Costume in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "cat-ears",
-      "name": "Cat Ears",
-      "description": "Small triangular black ears with pink inner panels.",
-      "icon": "assets/skillcraft/art/gilded_thread/461.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Cat Ears. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Cat Ears in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "cat-tail",
-      "name": "Cat Tail",
-      "description": "Slender curved black tail with rounded tip.",
-      "icon": "assets/skillcraft/art/gilded_thread/462.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Cat Tail. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Cat Tail in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "celestial-amulet",
-      "name": "Celestial Amulet",
-      "description": "Circular gold amulet with midnight-blue gem, silver stars and rings.",
-      "icon": "assets/skillcraft/art/gilded_thread/410.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Celestial Amulet. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Celestial Amulet in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "celestial-globe",
-      "name": "Celestial Globe",
-      "description": "Handheld blue globe surrounded by golden astronomical rings.",
-      "icon": "assets/skillcraft/art/gilded_thread/235.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Celestial Globe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Celestial Globe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "celestial-monk-robe",
-      "name": "Celestial Monk Robe",
-      "description": "Midnight-blue robe with silver stars and pale gold trim.",
-      "icon": "assets/skillcraft/art/gilded_thread/178.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Celestial Monk Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Celestial Monk Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "celestial-staff",
-      "name": "Celestial Staff",
-      "description": "Silver staff with luminous star inside golden crescent rings.",
-      "icon": "assets/skillcraft/art/gilded_thread/259.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Celestial Staff. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Celestial Staff in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "celestial-wings",
-      "name": "Celestial Wings",
-      "description": "Symmetrical ivory feathered wings with gold edges and star highlights.",
-      "icon": "assets/skillcraft/art/gilded_thread/483.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Celestial Wings. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Celestial Wings in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "cereal",
       "name": "Cereal",
       "description": "A serving of cereal from The Odd Food Coffin.",
@@ -2112,160 +242,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You enjoy a serving of Cereal. A simple start before the next adventure.",
       "blessing": "",
       "violationMessage": "No Cereal in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "chainmail-hood",
-      "name": "Chainmail Hood",
-      "description": "Silver-gray linked metal hood covering neck and shoulders.",
-      "icon": "assets/skillcraft/art/gilded_thread/026.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Chainmail Hood. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Chainmail Hood in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "chainmail-shirt",
-      "name": "Chainmail Shirt",
-      "description": "Silver-gray linked metal shirt with short sleeves and dark edging.",
-      "icon": "assets/skillcraft/art/gilded_thread/085.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Chainmail Shirt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Chainmail Shirt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "champions-gloves",
-      "name": "Champion's Gloves",
-      "description": "White-gold padded gloves with laurel emblems.",
-      "icon": "assets/skillcraft/art/gilded_thread/154.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Champion's Gloves. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Champion's Gloves in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "champions-mantle",
-      "name": "Champion's Mantle",
-      "description": "Crimson shoulder mantle with golden laurels and white lining.",
-      "icon": "assets/skillcraft/art/gilded_thread/159.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Champion's Mantle. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Champion's Mantle in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "champions-medal",
-      "name": "Champion's Medal",
-      "description": "Gold laurel medal on royal-purple ribbon.",
-      "icon": "assets/skillcraft/art/gilded_thread/079.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Champion's Medal. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Champion's Medal in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "champions-tracksuit",
-      "name": "Champion's Tracksuit",
-      "description": "White-gold tracksuit with laurels and crimson accents.",
-      "icon": "assets/skillcraft/art/gilded_thread/078.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Champion's Tracksuit. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Champion's Tracksuit in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "charcoal-pencil",
-      "name": "Charcoal Pencil",
-      "description": "Short black charcoal stick in rough wooden casing.",
-      "icon": "assets/skillcraft/art/gilded_thread/261.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Charcoal Pencil. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Charcoal Pencil in your companion inventory. Add transferred stock first."
     },
     {
       "id": "cheeseburger",
@@ -2290,116 +266,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Cheeseburger in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "chef-apron",
-      "name": "Chef Apron",
-      "description": "White chest apron with black straps and large pocket.",
-      "icon": "assets/skillcraft/art/gilded_thread/186.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Chef Apron. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Chef Apron in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "chefs-coat",
-      "name": "Chef's Coat",
-      "description": "White double-breasted jacket with black buttons and folded cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/193.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Chef's Coat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Chef's Coat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "chefs-hat",
-      "name": "Chef's Hat",
-      "description": "Tall white toque with vertical folds and fitted band.",
-      "icon": "assets/skillcraft/art/gilded_thread/187.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Chef's Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Chef's Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "chefs-shoes",
-      "name": "Chef's Shoes",
-      "description": "Black kitchen clogs with rounded toes and thick soles.",
-      "icon": "assets/skillcraft/art/gilded_thread/192.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Chef's Shoes. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Chef's Shoes in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "chefs-trousers",
-      "name": "Chef's Trousers",
-      "description": "Loose black-white checkered straight-cut trousers.",
-      "icon": "assets/skillcraft/art/gilded_thread/191.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Chef's Trousers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Chef's Trousers in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "cherries",
       "name": "Cherries",
       "description": "A serving of cherries from Orchard Stall.",
@@ -2420,28 +286,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You enjoy fresh cherries. A bright little pause in your journey.",
       "blessing": "",
       "violationMessage": "No Cherries in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "chicken-costume",
-      "name": "Chicken Costume",
-      "description": "White feathered outfit with orange feet and red comb hood.",
-      "icon": "assets/skillcraft/art/gilded_thread/438.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Chicken Costume. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Chicken Costume in your companion inventory. Add transferred stock first."
     },
     {
       "id": "chips",
@@ -2532,72 +376,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Cinnamon Roll in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "claymore",
-      "name": "Claymore",
-      "description": "Large silver blade, angled guards with quatrefoil tips and long grip.",
-      "icon": "assets/skillcraft/art/gilded_thread/013.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Claymore. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Claymore in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "cloak-of-the-laureate",
-      "name": "Cloak of the Laureate",
-      "description": "Burgundy cloak with gold lettering and laurel embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/279.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Cloak of the Laureate. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Cloak of the Laureate in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "clown-nose",
-      "name": "Clown Nose",
-      "description": "Bright red spherical nose with glossy highlight.",
-      "icon": "assets/skillcraft/art/gilded_thread/426.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Clown Nose. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Clown Nose in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "coffee-cream-and-sugar",
       "name": "Coffee (Cream and Sugar)",
       "description": "A piece from the Tavern Treats collection.",
@@ -2618,138 +396,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You take a moment with Coffee (Cream and Sugar). The rich aroma marks a fresh start.",
       "blessing": "",
       "violationMessage": "No Coffee (Cream and Sugar) in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "coin-purse",
-      "name": "Coin Purse",
-      "description": "Rounded leather pouch with gathered drawstring.",
-      "icon": "assets/skillcraft/art/gilded_thread/360.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Coin Purse. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Coin Purse in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "colossus-helm",
-      "name": "Colossus Helm",
-      "description": "Bronze helmet with reinforced faceplate and angular gold crest.",
-      "icon": "assets/skillcraft/art/gilded_thread/118.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Colossus Helm. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Colossus Helm in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "copper-bracelet",
-      "name": "Copper Bracelet",
-      "description": "Reddish copper wrist band with rounded edges.",
-      "icon": "assets/skillcraft/art/gilded_thread/395.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Copper Bracelet. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Copper Bracelet in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "copper-pan",
-      "name": "Copper Pan",
-      "description": "Reddish copper pan with silver interior and brass handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/194.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Copper Pan. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Copper Pan in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "copper-potion-flask",
-      "name": "Copper Potion Flask",
-      "description": "Round handheld copper vessel with narrow neck, brass stopper and engraved symbols.",
-      "icon": "assets/skillcraft/art/gilded_thread/291.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Copper Potion Flask. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Copper Potion Flask in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "copper-ring",
-      "name": "Copper Ring",
-      "description": "Plain reddish copper band with rounded surface.",
-      "icon": "assets/skillcraft/art/gilded_thread/391.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Copper Ring. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Copper Ring in your companion inventory. Add transferred stock first."
     },
     {
       "id": "cracked-genie-lamp",
@@ -2794,402 +440,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You enjoy Croissant. A welcome treat on the road ahead.",
       "blessing": "",
       "violationMessage": "No Croissant in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "crown-of-eloquence",
-      "name": "Crown of Eloquence",
-      "description": "Gold circlet with turquoise gems and intertwined letter ornaments.",
-      "icon": "assets/skillcraft/art/gilded_thread/319.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Crown of Eloquence. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Crown of Eloquence in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "crown-of-nonsense",
-      "name": "Crown of Nonsense",
-      "description": "Crooked gold crown with mismatched gems, bells and miniature ornaments.",
-      "icon": "assets/skillcraft/art/gilded_thread/440.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Crown of Nonsense. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Crown of Nonsense in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "crown-of-wisdom",
-      "name": "Crown of Wisdom",
-      "description": "Gold circlet with open-book centerpiece, sapphires and radiant details.",
-      "icon": "assets/skillcraft/art/gilded_thread/220.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Crown of Wisdom. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Crown of Wisdom in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "crown-of-the-ascendant",
-      "name": "Crown of the Ascendant",
-      "description": "Platinum-gold crown with sixteen gems around radiant central crest.",
-      "icon": "assets/skillcraft/art/gilded_thread/497.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Crown of the Ascendant. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Crown of the Ascendant in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "crown-of-the-cosmos",
-      "name": "Crown of the Cosmos",
-      "description": "Platinum crown with miniature planets, gold rings and luminous multicolored gems.",
-      "icon": "assets/skillcraft/art/gilded_thread/486.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Crown of the Cosmos. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Crown of the Cosmos in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "crown-of-the-enlightened",
-      "name": "Crown of the Enlightened",
-      "description": "Gold circlet with ivory lotus petals, pale-blue gems and radiant centerpiece.",
-      "icon": "assets/skillcraft/art/gilded_thread/492.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Crown of the Enlightened. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Crown of the Enlightened in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "crown-of-the-midlands",
-      "name": "Crown of the Midlands",
-      "description": "Gold crown with five gems, crimson lining and kingdom crest.",
-      "icon": "assets/skillcraft/art/gilded_thread/495.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Crown of the Midlands. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Crown of the Midlands in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "crystal-flask",
-      "name": "Crystal Flask",
-      "description": "Faceted transparent flask with gold stopper and turquoise glow.",
-      "icon": "assets/skillcraft/art/gilded_thread/296.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Crystal Flask. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Crystal Flask in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "crystal-staff",
-      "name": "Crystal Staff",
-      "description": "Polished wooden staff topped by faceted blue crystal.",
-      "icon": "assets/skillcraft/art/gilded_thread/251.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Crystal Staff. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Crystal Staff in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "deer-antlers",
-      "name": "Deer Antlers",
-      "description": "Symmetrical branching brown antlers above head.",
-      "icon": "assets/skillcraft/art/gilded_thread/469.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Deer Antlers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Deer Antlers in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "diamond-necklace",
-      "name": "Diamond Necklace",
-      "description": "Platinum necklace with multiple sparkling white stones.",
-      "icon": "assets/skillcraft/art/gilded_thread/409.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Diamond Necklace. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Diamond Necklace in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "diamond-ring",
-      "name": "Diamond Ring",
-      "description": "Platinum band with brilliant faceted white gemstone.",
-      "icon": "assets/skillcraft/art/gilded_thread/408.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Diamond Ring. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Diamond Ring in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "diplomats-coat",
-      "name": "Diplomat's Coat",
-      "description": "Navy coat with gold buttons, teal lapels and formal cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/310.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Diplomat's Coat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Diplomat's Coat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "diplomats-gloves",
-      "name": "Diplomat's Gloves",
-      "description": "Ivory gloves with narrow gold wrist borders.",
-      "icon": "assets/skillcraft/art/gilded_thread/311.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Diplomat's Gloves. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Diplomat's Gloves in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "dog-ears",
-      "name": "Dog Ears",
-      "description": "Soft brown floppy ears beside head.",
-      "icon": "assets/skillcraft/art/gilded_thread/463.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Dog Ears. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Dog Ears in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "dog-tail",
-      "name": "Dog Tail",
-      "description": "Short curved brown tail with cream underside.",
-      "icon": "assets/skillcraft/art/gilded_thread/464.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Dog Tail. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Dog Tail in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "dragon-costume",
-      "name": "Dragon Costume",
-      "description": "Emerald outfit with gold belly scales, horns, wings and pointed tail.",
-      "icon": "assets/skillcraft/art/gilded_thread/470.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Dragon Costume. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Dragon Costume in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "dragonblade",
-      "name": "Dragonblade",
-      "description": "Crimson flame-shaped blade, golden dragon guard and scale grip.",
-      "icon": "assets/skillcraft/art/gilded_thread/019.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Dragonblade. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Dragonblade in your companion inventory. Add transferred stock first."
     },
     {
       "id": "dragonhop-ipa",
@@ -3258,204 +508,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Dragon’s Milk in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "dress-shoes",
-      "name": "Dress Shoes",
-      "description": "Glossy black formal shoes with narrow toes and laces.",
-      "icon": "assets/skillcraft/art/gilded_thread/368.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Dress Shoes. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Dress Shoes in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "dress-trousers",
-      "name": "Dress Trousers",
-      "description": "Tailored charcoal trousers with pressed creases.",
-      "icon": "assets/skillcraft/art/gilded_thread/367.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Dress Trousers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Dress Trousers in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "duck-slippers",
-      "name": "Duck Slippers",
-      "description": "Yellow plush duck-head slippers with orange beaks.",
-      "icon": "assets/skillcraft/art/gilded_thread/423.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Duck Slippers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Duck Slippers in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "duelists-mantle",
-      "name": "Duelist's Mantle",
-      "description": "Asymmetric burgundy shoulder cape, gold embroidery and sword clasp.",
-      "icon": "assets/skillcraft/art/gilded_thread/016.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Duelist's Mantle. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Duelist's Mantle in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "earthwardens-belt",
-      "name": "Earthwarden's Belt",
-      "description": "Dark-green belt with engraved bronze mountain buckle.",
-      "icon": "assets/skillcraft/art/gilded_thread/133.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Earthwarden's Belt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Earthwarden's Belt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "earthwardens-mantle",
-      "name": "Earthwarden's Mantle",
-      "description": "Deep-green shoulder mantle with bronze clasps and mountain embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/136.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Earthwarden's Mantle. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Earthwarden's Mantle in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "earthwardens-robe",
-      "name": "Earthwarden's Robe",
-      "description": "Earth-brown robe with moss panels and geometric gold embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/134.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Earthwarden's Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Earthwarden's Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "earthwardens-staff",
-      "name": "Earthwarden's Staff",
-      "description": "Twisted wood topped by green crystal held in bronze roots.",
-      "icon": "assets/skillcraft/art/gilded_thread/135.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Earthwarden's Staff. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Earthwarden's Staff in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "elven-bow",
-      "name": "Elven Bow",
-      "description": "Ivory sweeping limbs, golden leaves and emerald accents.",
-      "icon": "assets/skillcraft/art/gilded_thread/055.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Elven Bow. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Elven Bow in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "elven-white",
       "name": "Elven White",
       "description": "A serving of elven white from The Rusted Crown.",
@@ -3476,160 +528,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You raise Elven White and take a drink. The tavern's warmth lingers for a moment.",
       "blessing": "",
       "violationMessage": "No Elven White in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "emerald-crown",
-      "name": "Emerald Crown",
-      "description": "Gold crown with emeralds and forest-green lining.",
-      "icon": "assets/skillcraft/art/gilded_thread/388.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Emerald Crown. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Emerald Crown in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "emerald-necklace",
-      "name": "Emerald Necklace",
-      "description": "Green gemstone surrounded by golden filigree.",
-      "icon": "assets/skillcraft/art/gilded_thread/405.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Emerald Necklace. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Emerald Necklace in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "empty-flask",
-      "name": "Empty Flask",
-      "description": "Clear round-bottom glass flask with narrow neck and cork.",
-      "icon": "assets/skillcraft/art/gilded_thread/281.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Empty Flask. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Empty Flask in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "enchanted-grimoire",
-      "name": "Enchanted Grimoire",
-      "description": "Purple leather tome with metal corners and glowing cyan markings.",
-      "icon": "assets/skillcraft/art/gilded_thread/252.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Enchanted Grimoire. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Enchanted Grimoire in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "encyclopedia",
-      "name": "Encyclopedia",
-      "description": "Large dark-green book with gold lettering and reinforced corners.",
-      "icon": "assets/skillcraft/art/gilded_thread/212.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Encyclopedia. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Encyclopedia in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "endurance-cloak",
-      "name": "Endurance Cloak",
-      "description": "Light teal cape with swept edges and silver wing embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/076.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Endurance Cloak. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Endurance Cloak in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "endurance-tunic",
-      "name": "Endurance Tunic",
-      "description": "Sleeveless teal tunic with breathable panels and silver edging.",
-      "icon": "assets/skillcraft/art/gilded_thread/072.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Endurance Tunic. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Endurance Tunic in your companion inventory. Add transferred stock first."
     },
     {
       "id": "energy-drink",
@@ -3654,28 +552,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Energy Drink in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "envoys-golden-seal",
-      "name": "Envoy's Golden Seal",
-      "description": "Handheld gold seal with carved globe and decorative handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/317.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Envoy's Golden Seal. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Envoy's Golden Seal in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "espresso",
       "name": "Espresso",
       "description": "A serving of espresso from The Restless Raven.",
@@ -3696,292 +572,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You take a moment with Espresso. The rich aroma marks a fresh start.",
       "blessing": "",
       "violationMessage": "No Espresso in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "explorers-boots",
-      "name": "Explorer's Boots",
-      "description": "Dark brown rugged boots with reinforced toes and brass buckles.",
-      "icon": "assets/skillcraft/art/gilded_thread/339.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Explorer's Boots. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Explorer's Boots in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "falconers-glove",
-      "name": "Falconer's Glove",
-      "description": "Thick brown forearm gauntlet with brass buckles.",
-      "icon": "assets/skillcraft/art/gilded_thread/049.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Falconer's Glove. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Falconer's Glove in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "festive-hat",
-      "name": "Festive Hat",
-      "description": "Red pointed hat with white fur trim and pompom.",
-      "icon": "assets/skillcraft/art/gilded_thread/459.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Festive Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Festive Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "festive-robe",
-      "name": "Festive Robe",
-      "description": "Red-green robe with white fur borders and gold star embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/460.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Festive Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Festive Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "fighters-robe",
-      "name": "Fighter's Robe",
-      "description": "Hooded crimson satin robe with black trim and tied waist.",
-      "icon": "assets/skillcraft/art/gilded_thread/152.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Fighter's Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Fighter's Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "fishing-hat",
-      "name": "Fishing Hat",
-      "description": "Olive canvas hat with downward brim.",
-      "icon": "assets/skillcraft/art/gilded_thread/415.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Fishing Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Fishing Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "fishing-rod",
-      "name": "Fishing Rod",
-      "description": "Slender wooden rod with reel and visible line.",
-      "icon": "assets/skillcraft/art/gilded_thread/416.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Fishing Rod. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Fishing Rod in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "flanged-mace",
-      "name": "Flanged Mace",
-      "description": "Steel head with angular flanges and black handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/109.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Flanged Mace. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Flanged Mace in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "flowing-silk-gi",
-      "name": "Flowing Silk Gi",
-      "description": "Pale-blue silk uniform with flowing sleeves and silver borders.",
-      "icon": "assets/skillcraft/art/gilded_thread/156.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Flowing Silk Gi. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Flowing Silk Gi in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "forest-bow",
-      "name": "Forest Bow",
-      "description": "Deep-green wood with carved leaves and twisting vines.",
-      "icon": "assets/skillcraft/art/gilded_thread/054.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Forest Bow. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Forest Bow in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "formal-suit",
-      "name": "Formal Suit",
-      "description": "Charcoal suit with white shirt, black tie and matching trousers.",
-      "icon": "assets/skillcraft/art/gilded_thread/369.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Formal Suit. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Formal Suit in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "fountain-pen",
-      "name": "Fountain Pen",
-      "description": "Glossy black pen with gold nib and metal clip.",
-      "icon": "assets/skillcraft/art/gilded_thread/273.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Fountain Pen. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Fountain Pen in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "fox-hood",
-      "name": "Fox Hood",
-      "description": "Orange fox hood with pointed ears, white cheeks and black nose.",
-      "icon": "assets/skillcraft/art/gilded_thread/466.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Fox Hood. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Fox Hood in your companion inventory. Add transferred stock first."
     },
     {
       "id": "frappe",
@@ -4028,28 +618,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Fries in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "frog-hood",
-      "name": "Frog Hood",
-      "description": "Bright green rounded hood with protruding frog eyes and pale lower edge.",
-      "icon": "assets/skillcraft/art/gilded_thread/422.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Frog Hood. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Frog Hood in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "fruit-smoothie",
       "name": "Fruit Smoothie",
       "description": "A serving of fruit smoothie from The Restless Raven.",
@@ -4070,28 +638,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You drink Fruit Smoothie. Enjoy this moment in your adventure.",
       "blessing": "",
       "violationMessage": "No Fruit Smoothie in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "gauntlets-of-the-unyielding",
-      "name": "Gauntlets of the Unyielding",
-      "description": "Emerald-gold articulated gauntlets with vines and glowing gemstone knuckles.",
-      "icon": "assets/skillcraft/art/gilded_thread/060.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Gauntlets of the Unyielding. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Gauntlets of the Unyielding in your companion inventory. Add transferred stock first."
     },
     {
       "id": "genie-lamp",
@@ -4116,72 +662,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Genie Lamp in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "ghost-costume",
-      "name": "Ghost Costume",
-      "description": "White sheet outfit with dark eye openings and uneven hem.",
-      "icon": "assets/skillcraft/art/gilded_thread/453.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Ghost Costume. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Ghost Costume in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "giants-maul",
-      "name": "Giant's Maul",
-      "description": "Huge stone-metal hammer bound with golden bands.",
-      "icon": "assets/skillcraft/art/gilded_thread/117.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Giant's Maul. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Giant's Maul in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "glass-vial",
-      "name": "Glass Vial",
-      "description": "Small cylindrical glass vial with blue reflections and cork.",
-      "icon": "assets/skillcraft/art/gilded_thread/282.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Glass Vial. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Glass Vial in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "glazed-doughnut",
       "name": "Glazed Doughnut",
       "description": "A serving of glazed doughnut from Willow’s Wagon.",
@@ -4202,248 +682,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You enjoy Glazed Doughnut. A welcome treat on the road ahead.",
       "blessing": "",
       "violationMessage": "No Glazed Doughnut in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "gold-bracelet",
-      "name": "Gold Bracelet",
-      "description": "Broad gold bracelet with geometric engravings.",
-      "icon": "assets/skillcraft/art/gilded_thread/397.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Gold Bracelet. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Gold Bracelet in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "gold-ring",
-      "name": "Gold Ring",
-      "description": "Thick reflective golden band.",
-      "icon": "assets/skillcraft/art/gilded_thread/393.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Gold Ring. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Gold Ring in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "golden-circlet",
-      "name": "Golden Circlet",
-      "description": "Gold headband with sculpted leaves and central ruby.",
-      "icon": "assets/skillcraft/art/gilded_thread/384.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Golden Circlet. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Golden Circlet in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "golden-ladle",
-      "name": "Golden Ladle",
-      "description": "Ornate gold ladle with floral engraving and decorative handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/197.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Golden Ladle. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Golden Ladle in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "golden-lotus",
-      "name": "Golden Lotus",
-      "description": "Handheld sculpted gold lotus with layered petals and luminous center.",
-      "icon": "assets/skillcraft/art/gilded_thread/176.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Golden Lotus. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Golden Lotus in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "golden-pendant",
-      "name": "Golden Pendant",
-      "description": "Gold medallion with engraved sunburst.",
-      "icon": "assets/skillcraft/art/gilded_thread/400.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Golden Pendant. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Golden Pendant in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "golden-quill",
-      "name": "Golden Quill",
-      "description": "Sculpted gold feather with engraved barbs and polished tip.",
-      "icon": "assets/skillcraft/art/gilded_thread/274.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Golden Quill. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Golden Quill in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "golden-scepter",
-      "name": "Golden Scepter",
-      "description": "Polished gold staff topped with jeweled orb.",
-      "icon": "assets/skillcraft/art/gilded_thread/385.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Golden Scepter. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Golden Scepter in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "golden-spectacles",
-      "name": "Golden Spectacles",
-      "description": "Round gold frames with ornate bridge and temples.",
-      "icon": "assets/skillcraft/art/gilded_thread/217.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Golden Spectacles. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Golden Spectacles in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "grand-scholars-tome",
-      "name": "Grand Scholar's Tome",
-      "description": "Midnight-blue book with silver constellations and gold seal.",
-      "icon": "assets/skillcraft/art/gilded_thread/219.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Grand Scholar's Tome. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Grand Scholar's Tome in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "grandmasters-sash",
-      "name": "Grandmaster's Sash",
-      "description": "Ivory-gold sash with elaborate lotus embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/177.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Grandmaster's Sash. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Grandmaster's Sash in your companion inventory. Add transferred stock first."
     },
     {
       "id": "grapes",
@@ -4468,160 +706,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Grapes in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "great-axe",
-      "name": "Great Axe",
-      "description": "Oversized double-bladed steel axe with brass fittings.",
-      "icon": "assets/skillcraft/art/gilded_thread/113.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Great Axe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Great Axe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "guardians-boots",
-      "name": "Guardian's Boots",
-      "description": "Green-bronze boots with broad soles and metal toes.",
-      "icon": "assets/skillcraft/art/gilded_thread/126.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Guardian's Boots. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Guardian's Boots in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "guardians-cape",
-      "name": "Guardian's Cape",
-      "description": "Royal-blue cape with ivory lining and golden shield embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/095.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Guardian's Cape. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Guardian's Cape in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "guardians-gauntlets",
-      "name": "Guardian's Gauntlets",
-      "description": "Bronze plates over green leather with reinforced wrists.",
-      "icon": "assets/skillcraft/art/gilded_thread/128.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Guardian's Gauntlets. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Guardian's Gauntlets in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "guardians-greaves",
-      "name": "Guardian's Greaves",
-      "description": "Green-bronze shin guards with broad knee plates.",
-      "icon": "assets/skillcraft/art/gilded_thread/129.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Guardian's Greaves. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Guardian's Greaves in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "guardians-helm",
-      "name": "Guardian's Helm",
-      "description": "Silver helmet, gold trim, blue crest and angular cheek plates.",
-      "icon": "assets/skillcraft/art/gilded_thread/033.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Guardian's Helm. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Guardian's Helm in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "guardians-plate",
-      "name": "Guardian's Plate",
-      "description": "Silver breastplate with gold edging, broad shoulders and blue crest.",
-      "icon": "assets/skillcraft/art/gilded_thread/093.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Guardian's Plate. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Guardian's Plate in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "gum",
       "name": "Gum",
       "description": "A serving of gum from The Odd Food Coffin.",
@@ -4644,94 +728,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Gum in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "halo-of-serenity",
-      "name": "Halo of Serenity",
-      "description": "Thin luminous gold ring behind the head.",
-      "icon": "assets/skillcraft/art/gilded_thread/179.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Halo of Serenity. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Halo of Serenity in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "hammer-of-the-titan",
-      "name": "Hammer of the Titan",
-      "description": "Dark-metal hammer with amber fissures and golden fittings.",
-      "icon": "assets/skillcraft/art/gilded_thread/119.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Hammer of the Titan. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Hammer of the Titan in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "hand-axe",
-      "name": "Hand Axe",
-      "description": "Small crescent iron blade on short wooden handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/044.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Hand Axe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Hand Axe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "hat-of-the-spellmaster",
-      "name": "Hat of the Spellmaster",
-      "description": "Midnight-blue wizard hat with gold constellations, sapphires and luminous runes.",
-      "icon": "assets/skillcraft/art/gilded_thread/490.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Hat of the Spellmaster. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Hat of the Spellmaster in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "hedgeknights-lager",
       "name": "Hedgeknight’s Lager",
       "description": "A serving of hedgeknight’s lager from The Rusted Crown.",
@@ -4752,28 +748,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You raise Hedgeknight’s Lager and take a drink. The tavern's warmth lingers for a moment.",
       "blessing": "",
       "violationMessage": "No Hedgeknight’s Lager in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "helm-of-the-iron-will",
-      "name": "Helm of the Iron Will",
-      "description": "Dark platinum helmet with gold reinforcement, symmetrical crest and angular faceplate.",
-      "icon": "assets/skillcraft/art/gilded_thread/488.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Helm of the Iron Will. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Helm of the Iron Will in your companion inventory. Add transferred stock first."
     },
     {
       "id": "hot-chocolate",
@@ -4818,28 +792,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You turn Hourglass. Enjoy this moment in your adventure.",
       "blessing": "",
       "violationMessage": "No Hourglass in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "hunting-knife",
-      "name": "Hunting Knife",
-      "description": "Curved steel blade, antler handle and brass fittings.",
-      "icon": "assets/skillcraft/art/gilded_thread/046.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Hunting Knife. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Hunting Knife in your companion inventory. Add transferred stock first."
     },
     {
       "id": "ice-cream",
@@ -4908,72 +860,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Iced Tea in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "imperial-robe",
-      "name": "Imperial Robe",
-      "description": "Purple-gold robe with extensive embroidery, layered fabric and white fur shoulders.",
-      "icon": "assets/skillcraft/art/gilded_thread/390.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Imperial Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Imperial Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "incense-censer",
-      "name": "Incense Censer",
-      "description": "Handheld bronze vessel on short chain with delicate smoke wisps.",
-      "icon": "assets/skillcraft/art/gilded_thread/167.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Incense Censer. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Incense Censer in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "ink-bottle",
-      "name": "Ink Bottle",
-      "description": "Square glass bottle of black ink sealed with cork.",
-      "icon": "assets/skillcraft/art/gilded_thread/264.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Ink Bottle. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Ink Bottle in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "instant-coffee",
       "name": "Instant Coffee",
       "description": "A serving of instant coffee from The Restless Raven.",
@@ -4994,446 +880,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You take a moment with Instant Coffee. The rich aroma marks a fresh start.",
       "blessing": "",
       "violationMessage": "No Instant Coffee in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "interpreters-robe",
-      "name": "Interpreter's Robe",
-      "description": "Cream-teal robe with embroidered lettering along borders.",
-      "icon": "assets/skillcraft/art/gilded_thread/309.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Interpreter's Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Interpreter's Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "interpreters-scarf",
-      "name": "Interpreter's Scarf",
-      "description": "Cream scarf with alternating blue and green stripes.",
-      "icon": "assets/skillcraft/art/gilded_thread/302.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Interpreter's Scarf. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Interpreter's Scarf in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "interpreters-vest",
-      "name": "Interpreter's Vest",
-      "description": "Fitted teal waistcoat with cream lapels and bronze buttons.",
-      "icon": "assets/skillcraft/art/gilded_thread/305.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Interpreter's Vest. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Interpreter's Vest in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "iron-buckler",
-      "name": "Iron Buckler",
-      "description": "Circular iron shield with riveted rim and raised dome.",
-      "icon": "assets/skillcraft/art/gilded_thread/025.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "armor",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Iron Buckler. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Iron Buckler in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "iron-chestplate",
-      "name": "Iron Chestplate",
-      "description": "Heavy gray breastplate with angular shoulders and rivets.",
-      "icon": "assets/skillcraft/art/gilded_thread/087.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Iron Chestplate. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Iron Chestplate in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "iron-dagger",
-      "name": "Iron Dagger",
-      "description": "Short pointed gray blade, black grip and rectangular guard.",
-      "icon": "assets/skillcraft/art/gilded_thread/006.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Iron Dagger. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Iron Dagger in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "iron-greaves",
-      "name": "Iron Greaves",
-      "description": "Gray shin plates with dark leather straps and rivets.",
-      "icon": "assets/skillcraft/art/gilded_thread/029.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Iron Greaves. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Iron Greaves in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "iron-hammer",
-      "name": "Iron Hammer",
-      "description": "Square iron head with beveled corners and leather grip.",
-      "icon": "assets/skillcraft/art/gilded_thread/106.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Iron Hammer. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Iron Hammer in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "iron-mace",
-      "name": "Iron Mace",
-      "description": "Rounded ridged iron head on dark wooden handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/105.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Iron Mace. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Iron Mace in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "iron-shield",
-      "name": "Iron Shield",
-      "description": "Heavy pointed gray shield with rivets and central ridge.",
-      "icon": "assets/skillcraft/art/gilded_thread/028.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "armor",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Iron Shield. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Iron Shield in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "iron-skillet",
-      "name": "Iron Skillet",
-      "description": "Round black cast-iron pan with sturdy short handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/189.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Iron Skillet. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Iron Skillet in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "iron-sword",
-      "name": "Iron Sword",
-      "description": "Straight iron blade, central ridge, dark guard and brown grip.",
-      "icon": "assets/skillcraft/art/gilded_thread/007.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Iron Sword. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Iron Sword in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "jade-beads",
-      "name": "Jade Beads",
-      "description": "Polished green jade necklace with gold spacers.",
-      "icon": "assets/skillcraft/art/gilded_thread/175.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Jade Beads. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Jade Beads in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "jesters-bell",
-      "name": "Jester's Bell",
-      "description": "Handheld gold bell with curved red-green decorative handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/421.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Jester's Bell. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Jester's Bell in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "jesters-costume",
-      "name": "Jester's Costume",
-      "description": "Multicolored diamond outfit with puffed sleeves and pointed collar.",
-      "icon": "assets/skillcraft/art/gilded_thread/429.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Jester's Costume. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Jester's Costume in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "jesters-hat",
-      "name": "Jester's Hat",
-      "description": "Three-pointed red-green hat with golden bells.",
-      "icon": "assets/skillcraft/art/gilded_thread/427.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Jester's Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Jester's Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "jesters-shoes",
-      "name": "Jester's Shoes",
-      "description": "Mismatched red-green curled shoes with tiny bells.",
-      "icon": "assets/skillcraft/art/gilded_thread/428.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Jester's Shoes. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Jester's Shoes in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "judo-gi",
-      "name": "Judo Gi",
-      "description": "Thick blue crossover uniform with reinforced lapels and loose trousers.",
-      "icon": "assets/skillcraft/art/gilded_thread/147.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Judo Gi. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Judo Gi in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "karate-gi",
-      "name": "Karate Gi",
-      "description": "White crossover uniform with wide sleeves and white belt.",
-      "icon": "assets/skillcraft/art/gilded_thread/143.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Karate Gi. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Karate Gi in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "kickboxing-gloves",
-      "name": "Kickboxing Gloves",
-      "description": "Padded black-red gloves with broad wrist closures.",
-      "icon": "assets/skillcraft/art/gilded_thread/151.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Kickboxing Gloves. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Kickboxing Gloves in your companion inventory. Add transferred stock first."
     },
     {
       "id": "kings-crimson",
@@ -5458,28 +904,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No King’s Crimson in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "kitchen-towel",
-      "name": "Kitchen Towel",
-      "description": "Folded white cloth with blue stripes tucked into waistband.",
-      "icon": "assets/skillcraft/art/gilded_thread/190.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Kitchen Towel. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Kitchen Towel in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "kiwi",
       "name": "Kiwi",
       "description": "A serving of kiwi from Orchard Stall.",
@@ -5500,94 +924,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You enjoy fresh kiwi. A bright little pause in your journey.",
       "blessing": "",
       "violationMessage": "No Kiwi in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "knight-helm",
-      "name": "Knight Helm",
-      "description": "Enclosed steel helmet with narrow visor and breathing holes.",
-      "icon": "assets/skillcraft/art/gilded_thread/030.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Knight Helm. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Knight Helm in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "knights-cape",
-      "name": "Knight's Cape",
-      "description": "Long crimson cape with gold borders and metal clasp.",
-      "icon": "assets/skillcraft/art/gilded_thread/094.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Knight's Cape. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Knight's Cape in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "kung-fu-uniform",
-      "name": "Kung Fu Uniform",
-      "description": "Black uniform with white cuffs and red frog fastenings.",
-      "icon": "assets/skillcraft/art/gilded_thread/145.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Kung Fu Uniform. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Kung Fu Uniform in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "lab-coat",
-      "name": "Lab Coat",
-      "description": "White knee-length coat with buttons and front pockets.",
-      "icon": "assets/skillcraft/art/gilded_thread/287.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Lab Coat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Lab Coat in your companion inventory. Add transferred stock first."
     },
     {
       "id": "large-pizza",
@@ -5634,182 +970,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Latte in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "laureates-wreath",
-      "name": "Laureate's Wreath",
-      "description": "Golden circlet of overlapping laurel leaves.",
-      "icon": "assets/skillcraft/art/gilded_thread/278.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Laureate's Wreath. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Laureate's Wreath in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "laurel-wreath",
-      "name": "Laurel Wreath",
-      "description": "Circlet of overlapping green laurel leaves.",
-      "icon": "assets/skillcraft/art/gilded_thread/231.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Laurel Wreath. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Laurel Wreath in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "leather-armor",
-      "name": "Leather Armor",
-      "description": "Layered brown leather chest armor with brass rivets.",
-      "icon": "assets/skillcraft/art/gilded_thread/083.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Leather Armor. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Leather Armor in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "leather-briefcase",
-      "name": "Leather Briefcase",
-      "description": "Rectangular brown leather case with handle and brass locks.",
-      "icon": "assets/skillcraft/art/gilded_thread/363.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Leather Briefcase. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Leather Briefcase in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "leather-helm",
-      "name": "Leather Helm",
-      "description": "Brown stitched leather helmet with cheek guards and reinforced brow.",
-      "icon": "assets/skillcraft/art/gilded_thread/024.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Leather Helm. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Leather Helm in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "leather-sandals",
-      "name": "Leather Sandals",
-      "description": "Brown crossed leather straps and flat soles.",
-      "icon": "assets/skillcraft/art/gilded_thread/327.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Leather Sandals. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Leather Sandals in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "leather-satchel",
-      "name": "Leather Satchel",
-      "description": "Brown crossbody bag with rectangular flap and brass buckle.",
-      "icon": "assets/skillcraft/art/gilded_thread/333.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Leather Satchel. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Leather Satchel in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "leatherbound-book",
-      "name": "Leatherbound Book",
-      "description": "Thick brown leather book with embossed corners and page edges.",
-      "icon": "assets/skillcraft/art/gilded_thread/203.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Leatherbound Book. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Leatherbound Book in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "lemonade",
       "name": "Lemonade",
       "description": "A piece from the Tavern Treats collection.",
@@ -5830,204 +990,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You drink Lemonade. Enjoy this moment in your adventure.",
       "blessing": "",
       "violationMessage": "No Lemonade in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "linen-mantle",
-      "name": "Linen Mantle",
-      "description": "Undyed linen draped across one shoulder.",
-      "icon": "assets/skillcraft/art/gilded_thread/223.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Linen Mantle. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Linen Mantle in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "linen-shirt",
-      "name": "Linen Shirt",
-      "description": "Cream linen shirt with modest collar and loose cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/325.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Linen Shirt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Linen Shirt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "linen-trousers",
-      "name": "Linen Trousers",
-      "description": "Light cream trousers with drawstring waist.",
-      "icon": "assets/skillcraft/art/gilded_thread/326.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Linen Trousers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Linen Trousers in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "linguists-notebook",
-      "name": "Linguist's Notebook",
-      "description": "Tan notebook with colored tabs and handwritten symbols.",
-      "icon": "assets/skillcraft/art/gilded_thread/303.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Linguist's Notebook. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Linguist's Notebook in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "linguists-satchel",
-      "name": "Linguist's Satchel",
-      "description": "Teal leather bag with notebooks and rolled documents.",
-      "icon": "assets/skillcraft/art/gilded_thread/308.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Linguist's Satchel. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Linguist's Satchel in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "linguists-shoes",
-      "name": "Linguist's Shoes",
-      "description": "Polished brown leather shoes with gold-toned buckles.",
-      "icon": "assets/skillcraft/art/gilded_thread/307.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Linguist's Shoes. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Linguist's Shoes in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "longbow",
-      "name": "Longbow",
-      "description": "Tall golden yew bow with tapered limbs and leather grip.",
-      "icon": "assets/skillcraft/art/gilded_thread/047.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Longbow. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Longbow in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "lotus-pendant",
-      "name": "Lotus Pendant",
-      "description": "Silver lotus pendant on dark cord.",
-      "icon": "assets/skillcraft/art/gilded_thread/171.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Lotus Pendant. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Lotus Pendant in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "lunar-crown",
-      "name": "Lunar Crown",
-      "description": "Silver crown of overlapping crescents and pale-blue gems.",
-      "icon": "assets/skillcraft/art/gilded_thread/481.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Lunar Crown. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Lunar Crown in your companion inventory. Add transferred stock first."
     },
     {
       "id": "mandarin",
@@ -6074,314 +1036,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Mango in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "mantle-of-fortitude",
-      "name": "Mantle of Fortitude",
-      "description": "Burgundy mantle with platinum shoulders, gold embroidery and radiant mountain.",
-      "icon": "assets/skillcraft/art/gilded_thread/100.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Mantle of Fortitude. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Mantle of Fortitude in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "mantle-of-wisdom",
-      "name": "Mantle of Wisdom",
-      "description": "Ivory-gold classical mantle with laurel embroidery and radiant circular clasp.",
-      "icon": "assets/skillcraft/art/gilded_thread/240.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Mantle of Wisdom. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Mantle of Wisdom in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "mantle-of-the-grand-scholar",
-      "name": "Mantle of the Grand Scholar",
-      "description": "Ivory-navy mantle with gold books, laurels and geometric embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/489.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Mantle of the Grand Scholar. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Mantle of the Grand Scholar in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "mantle-of-the-mountain",
-      "name": "Mantle of the Mountain",
-      "description": "Slate-gray mantle with rocky shoulders and emerald ornaments.",
-      "icon": "assets/skillcraft/art/gilded_thread/139.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Mantle of the Mountain. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Mantle of the Mountain in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "mantle-of-the-orator",
-      "name": "Mantle of the Orator",
-      "description": "Teal-ivory mantle with gold scripts, layered shoulders and radiant clasp.",
-      "icon": "assets/skillcraft/art/gilded_thread/320.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Mantle of the Orator. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Mantle of the Orator in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "mantle-of-the-polymath",
-      "name": "Mantle of the Polymath",
-      "description": "Purple mantle with eight gold skill medallions, ivory lining and symmetrical embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/500.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Mantle of the Polymath. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Mantle of the Polymath in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "marathon-medal",
-      "name": "Marathon Medal",
-      "description": "Bronze-gold running figure medal on blue ribbon.",
-      "icon": "assets/skillcraft/art/gilded_thread/074.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Marathon Medal. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Marathon Medal in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "marathon-shoes",
-      "name": "Marathon Shoes",
-      "description": "Streamlined white racing shoes with crimson accents and curved soles.",
-      "icon": "assets/skillcraft/art/gilded_thread/073.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Marathon Shoes. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Marathon Shoes in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "marble-scroll",
-      "name": "Marble Scroll",
-      "description": "White stone scroll with carved markings and curled ends.",
-      "icon": "assets/skillcraft/art/gilded_thread/229.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Marble Scroll. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Marble Scroll in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "martial-artists-shoes",
-      "name": "Martial Artist's Shoes",
-      "description": "Black cloth shoes with thin white soles.",
-      "icon": "assets/skillcraft/art/gilded_thread/146.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Martial Artist's Shoes. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Martial Artist's Shoes in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "martial-masters-gi",
-      "name": "Martial Master's Gi",
-      "description": "Black uniform with gold embroidery and crimson belt.",
-      "icon": "assets/skillcraft/art/gilded_thread/155.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Martial Master's Gi. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Martial Master's Gi in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "masons-apron",
-      "name": "Mason's Apron",
-      "description": "Gray canvas apron with reinforced seams and dusty patches.",
-      "icon": "assets/skillcraft/art/gilded_thread/354.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Mason's Apron. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Mason's Apron in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "master-cape",
-      "name": "Master Cape",
-      "description": "Black ceremonial cape with gold borders, white lining and mastery emblem.",
-      "icon": "assets/skillcraft/art/gilded_thread/487.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Master Cape. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Master Cape in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "masters-golden-circlet",
-      "name": "Master's Golden Circlet",
-      "description": "Gold circlet with three prominent gems and laurel engravings.",
-      "icon": "assets/skillcraft/art/gilded_thread/499.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Master's Golden Circlet. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Master's Golden Circlet in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "max-health-potion",
       "name": "Max Health Potion",
       "description": "An enchanted item from Merlin’s Emporium.",
@@ -6424,182 +1078,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You use Max Hydration Potion. Its restorative magic takes hold.",
       "blessing": "",
       "violationMessage": "No Max Hydration Potion in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "meditation-beads",
-      "name": "Meditation Beads",
-      "description": "Smooth brown wooden beads worn around wrist.",
-      "icon": "assets/skillcraft/art/gilded_thread/163.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Meditation Beads. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Meditation Beads in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "meditation-sash",
-      "name": "Meditation Sash",
-      "description": "Soft saffron cloth tied loosely around waist.",
-      "icon": "assets/skillcraft/art/gilded_thread/161.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Meditation Sash. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Meditation Sash in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "meditation-shawl",
-      "name": "Meditation Shawl",
-      "description": "Cream shoulder shawl with saffron edging and woven patterns.",
-      "icon": "assets/skillcraft/art/gilded_thread/172.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Meditation Shawl. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Meditation Shawl in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "merchants-cap",
-      "name": "Merchant's Cap",
-      "description": "Rounded burgundy cap with narrow golden band.",
-      "icon": "assets/skillcraft/art/gilded_thread/356.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Merchant's Cap. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Merchant's Cap in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "merchants-shirt",
-      "name": "Merchant's Shirt",
-      "description": "Cream collared shirt with neat cuffs and brass buttons.",
-      "icon": "assets/skillcraft/art/gilded_thread/357.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Merchant's Shirt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Merchant's Shirt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "merchants-shoes",
-      "name": "Merchant's Shoes",
-      "description": "Polished brown shoes with brass buckles.",
-      "icon": "assets/skillcraft/art/gilded_thread/359.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Merchant's Shoes. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Merchant's Shoes in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "merchants-trousers",
-      "name": "Merchant's Trousers",
-      "description": "Dark-green straight trousers with pressed seams.",
-      "icon": "assets/skillcraft/art/gilded_thread/358.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Merchant's Trousers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Merchant's Trousers in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "merchants-waistcoat",
-      "name": "Merchant's Waistcoat",
-      "description": "Burgundy fitted vest with gold buttons and embroidered pockets.",
-      "icon": "assets/skillcraft/art/gilded_thread/361.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Merchant's Waistcoat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Merchant's Waistcoat in your companion inventory. Add transferred stock first."
     },
     {
       "id": "milkshake",
@@ -6668,50 +1146,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Mixed Nuts in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "monks-robe",
-      "name": "Monk's Robe",
-      "description": "Layered orange robe with burgundy borders and asymmetric drape.",
-      "icon": "assets/skillcraft/art/gilded_thread/169.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Monk's Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Monk's Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "monks-sash",
-      "name": "Monk's Sash",
-      "description": "Wide burgundy sash with golden circular embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/170.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Monk's Sash. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Monk's Sash in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "moon-mint-tea",
       "name": "Moon Mint Tea",
       "description": "",
@@ -6732,72 +1166,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You enjoy Moon Mint Tea. The preparation's magic settles in.",
       "blessing": "1.10× Defense XP for 24 hours",
       "violationMessage": "No Moon Mint Tea in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "moon-pendant",
-      "name": "Moon Pendant",
-      "description": "Silver crescent moon on fine dark chain.",
-      "icon": "assets/skillcraft/art/gilded_thread/471.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Moon Pendant. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Moon Pendant in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "moonlight-cloak",
-      "name": "Moonlight Cloak",
-      "description": "Silver-blue cloak with crescent embroidery and luminous border.",
-      "icon": "assets/skillcraft/art/gilded_thread/476.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Moonlight Cloak. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Moonlight Cloak in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "moonstone-pendant",
-      "name": "Moonstone Pendant",
-      "description": "Opalescent blue stone in silver crescent setting.",
-      "icon": "assets/skillcraft/art/gilded_thread/406.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Moonstone Pendant. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Moonstone Pendant in your companion inventory. Add transferred stock first."
     },
     {
       "id": "moonwater",
@@ -6822,94 +1190,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Moonwater in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "moonwood-bow",
-      "name": "Moonwood Bow",
-      "description": "Midnight-blue crescent bow with silver stars and luminous limbs.",
-      "icon": "assets/skillcraft/art/gilded_thread/059.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Moonwood Bow. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Moonwood Bow in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "morning-star",
-      "name": "Morning Star",
-      "description": "Dark spiked iron head on short leather-wrapped shaft.",
-      "icon": "assets/skillcraft/art/gilded_thread/052.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Morning Star. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Morning Star in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "muay-thai-armbands",
-      "name": "Muay Thai Armbands",
-      "description": "Braided red-gold bands with hanging tassels.",
-      "icon": "assets/skillcraft/art/gilded_thread/150.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Muay Thai Armbands. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Muay Thai Armbands in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "muay-thai-shorts",
-      "name": "Muay Thai Shorts",
-      "description": "Red satin shorts with gold patterns and broad waistband.",
-      "icon": "assets/skillcraft/art/gilded_thread/149.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Muay Thai Shorts. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Muay Thai Shorts in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "muffin",
       "name": "Muffin",
       "description": "A serving of muffin from Willow’s Wagon.",
@@ -6930,270 +1210,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You enjoy Muffin. A welcome treat on the road ahead.",
       "blessing": "",
       "violationMessage": "No Muffin in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "mushroom-hat",
-      "name": "Mushroom Hat",
-      "description": "Oversized red mushroom cap with white spots and cream underside.",
-      "icon": "assets/skillcraft/art/gilded_thread/424.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Mushroom Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Mushroom Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "necktie",
-      "name": "Necktie",
-      "description": "Narrow burgundy tie with diagonal stripes.",
-      "icon": "assets/skillcraft/art/gilded_thread/365.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Necktie. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Necktie in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "nobles-boots",
-      "name": "Noble's Boots",
-      "description": "Tall black polished boots with gold buckles and folded cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/380.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Noble's Boots. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Noble's Boots in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "nobles-gown",
-      "name": "Noble's Gown",
-      "description": "Emerald gown with gold embroidery and layered sleeves.",
-      "icon": "assets/skillcraft/art/gilded_thread/378.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Noble's Gown. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Noble's Gown in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "nobles-hat",
-      "name": "Noble's Hat",
-      "description": "Broad burgundy hat with white feather and gold band.",
-      "icon": "assets/skillcraft/art/gilded_thread/377.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Noble's Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Noble's Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "nobles-tunic",
-      "name": "Noble's Tunic",
-      "description": "Royal-blue fitted tunic with gold borders and jeweled belt.",
-      "icon": "assets/skillcraft/art/gilded_thread/379.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Noble's Tunic. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Noble's Tunic in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "novice-monk-hood",
-      "name": "Novice Monk Hood",
-      "description": "Rounded ochre hood with loose face opening.",
-      "icon": "assets/skillcraft/art/gilded_thread/165.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Novice Monk Hood. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Novice Monk Hood in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "novice-monk-robe",
-      "name": "Novice Monk Robe",
-      "description": "Ochre overlapping robe with tied waist.",
-      "icon": "assets/skillcraft/art/gilded_thread/164.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Novice Monk Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Novice Monk Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "oak-staff",
-      "name": "Oak Staff",
-      "description": "Brown wood with naturally curved top and visible grain.",
-      "icon": "assets/skillcraft/art/gilded_thread/241.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Oak Staff. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Oak Staff in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "obsidian-axe",
-      "name": "Obsidian Axe",
-      "description": "Black crystalline axe with jagged violet edges and dark shaft.",
-      "icon": "assets/skillcraft/art/gilded_thread/058.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Obsidian Axe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Obsidian Axe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "obsidian-blade",
-      "name": "Obsidian Blade",
-      "description": "Glossy angular black blade, violet reflections and jagged guard.",
-      "icon": "assets/skillcraft/art/gilded_thread/018.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Obsidian Blade. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Obsidian Blade in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "olive-branch",
-      "name": "Olive Branch",
-      "description": "Slender handheld branch with muted green leaves.",
-      "icon": "assets/skillcraft/art/gilded_thread/224.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Olive Branch. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Olive Branch in your companion inventory. Add transferred stock first."
     },
     {
       "id": "oolong-tea",
@@ -7218,28 +1234,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Oolong tea in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "oracles-robe",
-      "name": "Oracle's Robe",
-      "description": "Violet-white robe with celestial patterns and gold borders.",
-      "icon": "assets/skillcraft/art/gilded_thread/239.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Oracle's Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Oracle's Robe in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "orange",
       "name": "Orange",
       "description": "A serving of orange from Orchard Stall.",
@@ -7262,94 +1256,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Orange in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "orators-cap",
-      "name": "Orator's Cap",
-      "description": "Teal cloth cap with folded brim and brass ornament.",
-      "icon": "assets/skillcraft/art/gilded_thread/304.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Orator's Cap. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Orator's Cap in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "orators-sash",
-      "name": "Orator's Sash",
-      "description": "Diagonal teal sash with gold embroidery and tasseled ends.",
-      "icon": "assets/skillcraft/art/gilded_thread/312.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Orator's Sash. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Orator's Sash in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "oven-mitts",
-      "name": "Oven Mitts",
-      "description": "Red quilted mittens with diamond stitching and cream cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/188.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Oven Mitts. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Oven Mitts in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "oversized-spectacles",
-      "name": "Oversized Spectacles",
-      "description": "Comically large round black frames and exaggerated lenses.",
-      "icon": "assets/skillcraft/art/gilded_thread/425.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Oversized Spectacles. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Oversized Spectacles in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "packaged-cookies",
       "name": "Packaged Cookies",
       "description": "A serving of packaged cookies from The Odd Food Coffin.",
@@ -7370,116 +1276,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You enjoy Packaged Cookies. A welcome treat on the road ahead.",
       "blessing": "",
       "violationMessage": "No Packaged Cookies in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "padded-coif",
-      "name": "Padded Coif",
-      "description": "Beige quilted hood with stitched panels and face opening.",
-      "icon": "assets/skillcraft/art/gilded_thread/022.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Padded Coif. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Padded Coif in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "padded-tunic",
-      "name": "Padded Tunic",
-      "description": "Beige quilted tunic with diamond stitching and waist tie.",
-      "icon": "assets/skillcraft/art/gilded_thread/081.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Padded Tunic. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Padded Tunic in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "paintbrush",
-      "name": "Paintbrush",
-      "description": "Long wooden brush with silver ferrule and paint-tipped bristles.",
-      "icon": "assets/skillcraft/art/gilded_thread/352.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Paintbrush. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Paintbrush in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "painters-apron",
-      "name": "Painter's Apron",
-      "description": "Cream canvas apron splattered with red, blue and yellow.",
-      "icon": "assets/skillcraft/art/gilded_thread/350.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Painter's Apron. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Painter's Apron in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "painters-beret",
-      "name": "Painter's Beret",
-      "description": "Soft burgundy beret with central stem.",
-      "icon": "assets/skillcraft/art/gilded_thread/351.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Painter's Beret. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Painter's Beret in your companion inventory. Add transferred stock first."
     },
     {
       "id": "peach",
@@ -7526,116 +1322,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Pear in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "pearl-necklace",
-      "name": "Pearl Necklace",
-      "description": "Ivory pearls with subtle pink highlights.",
-      "icon": "assets/skillcraft/art/gilded_thread/401.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Pearl Necklace. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Pearl Necklace in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "peasant-hat",
-      "name": "Peasant Hat",
-      "description": "Soft tan cloth cap with drooping crown.",
-      "icon": "assets/skillcraft/art/gilded_thread/324.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Peasant Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Peasant Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "peasant-shirt",
-      "name": "Peasant Shirt",
-      "description": "Beige linen shirt with loose sleeves and laced neckline.",
-      "icon": "assets/skillcraft/art/gilded_thread/321.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Peasant Shirt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Peasant Shirt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "peasant-shoes",
-      "name": "Peasant Shoes",
-      "description": "Worn brown leather shoes with rounded toes.",
-      "icon": "assets/skillcraft/art/gilded_thread/323.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Peasant Shoes. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Peasant Shoes in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "peasant-trousers",
-      "name": "Peasant Trousers",
-      "description": "Rough brown trousers with visible stitching and rolled cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/322.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Peasant Trousers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Peasant Trousers in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "peasants-pilsner",
       "name": "Peasant’s Pilsner",
       "description": "A serving of peasant’s pilsner from The Rusted Crown.",
@@ -7656,160 +1342,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You raise Peasant’s Pilsner and take a drink. The tavern's warmth lingers for a moment.",
       "blessing": "",
       "violationMessage": "No Peasant’s Pilsner in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "philosophers-robe",
-      "name": "Philosopher's Robe",
-      "description": "Cream classical robe with layered folds and brown shoulder drape.",
-      "icon": "assets/skillcraft/art/gilded_thread/227.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Philosopher's Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Philosopher's Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "philosophers-sandals",
-      "name": "Philosopher's Sandals",
-      "description": "Classical leather sandals with ankle straps.",
-      "icon": "assets/skillcraft/art/gilded_thread/226.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Philosopher's Sandals. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Philosopher's Sandals in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "philosophers-staff",
-      "name": "Philosopher's Staff",
-      "description": "Polished olivewood staff with curved top.",
-      "icon": "assets/skillcraft/art/gilded_thread/228.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Philosopher's Staff. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Philosopher's Staff in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "philosophers-stone",
-      "name": "Philosopher's Stone",
-      "description": "Handheld crimson crystal with glowing golden fissures.",
-      "icon": "assets/skillcraft/art/gilded_thread/299.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Philosopher's Stone. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Philosopher's Stone in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "phoenix-wings",
-      "name": "Phoenix Wings",
-      "description": "Crimson-orange feathered wings with golden flame tips.",
-      "icon": "assets/skillcraft/art/gilded_thread/484.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Phoenix Wings. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Phoenix Wings in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "phrasebook",
-      "name": "Phrasebook",
-      "description": "Teal pocket book with cream pages and letter markings.",
-      "icon": "assets/skillcraft/art/gilded_thread/301.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Phrasebook. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Phrasebook in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "pillar-guardians-armor",
-      "name": "Pillar Guardian's Armor",
-      "description": "Stone-textured armor with column details and golden borders.",
-      "icon": "assets/skillcraft/art/gilded_thread/138.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Pillar Guardian's Armor. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Pillar Guardian's Armor in your companion inventory. Add transferred stock first."
     },
     {
       "id": "pineapple",
@@ -7834,94 +1366,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Pineapple in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "pirate-bandana",
-      "name": "Pirate Bandana",
-      "description": "Crimson head wrap with side knot and hanging ends.",
-      "icon": "assets/skillcraft/art/gilded_thread/417.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Pirate Bandana. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Pirate Bandana in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "pirate-coat",
-      "name": "Pirate Coat",
-      "description": "Weathered burgundy coat with brass buttons and broad cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/418.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Pirate Coat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Pirate Coat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "plague-doctor-mask",
-      "name": "Plague Doctor Mask",
-      "description": "Ivory beaked mask with dark round lenses and leather straps.",
-      "icon": "assets/skillcraft/art/gilded_thread/294.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Plague Doctor Mask. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Plague Doctor Mask in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "plain-white-tunic",
-      "name": "Plain White Tunic",
-      "description": "Loose white classical tunic with rope waist tie.",
-      "icon": "assets/skillcraft/art/gilded_thread/222.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Plain White Tunic. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Plain White Tunic in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "plum",
       "name": "Plum",
       "description": "A serving of plum from Orchard Stall.",
@@ -7942,94 +1386,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You enjoy fresh plum. A bright little pause in your journey.",
       "blessing": "",
       "violationMessage": "No Plum in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "pocket-book",
-      "name": "Pocket Book",
-      "description": "Small brown book with cream pages and leather cover.",
-      "icon": "assets/skillcraft/art/gilded_thread/201.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Pocket Book. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Pocket Book in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "poets-beret",
-      "name": "Poet's Beret",
-      "description": "Soft black beret with tilted crown.",
-      "icon": "assets/skillcraft/art/gilded_thread/271.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Poet's Beret. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Poet's Beret in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "poets-coat",
-      "name": "Poet's Coat",
-      "description": "Charcoal coat with burgundy lining and brass buttons.",
-      "icon": "assets/skillcraft/art/gilded_thread/272.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Poet's Coat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Poet's Coat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "polyglots-cloak",
-      "name": "Polyglot's Cloak",
-      "description": "Blue-green cloak embroidered with contrasting fictional alphabets.",
-      "icon": "assets/skillcraft/art/gilded_thread/316.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Polyglot's Cloak. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Polyglot's Cloak in your companion inventory. Add transferred stock first."
     },
     {
       "id": "pop-tarts",
@@ -8054,50 +1410,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Pop-Tarts in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "potato-costume",
-      "name": "Potato Costume",
-      "description": "Rounded brown full-body outfit with spots and sprout details.",
-      "icon": "assets/skillcraft/art/gilded_thread/434.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Potato Costume. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Potato Costume in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "potion-belt",
-      "name": "Potion Belt",
-      "description": "Wide brown belt with colorful miniature bottles.",
-      "icon": "assets/skillcraft/art/gilded_thread/289.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Potion Belt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Potion Belt in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "pour-over-coffee",
       "name": "Pour Over Coffee",
       "description": "A preparation from the Alchemy pantry.",
@@ -8118,182 +1430,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You enjoy Pour Over Coffee. The preparation's magic settles in.",
       "blessing": "1.15× Focus XP (Awareness, Intelligence, Philosophy, Magic, Rhetoric, Speechcraft) for 2.5 hours",
       "violationMessage": "No Pour Over Coffee in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "prayer-beads",
-      "name": "Prayer Beads",
-      "description": "Long dark wooden bead necklace with red tassel.",
-      "icon": "assets/skillcraft/art/gilded_thread/168.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Prayer Beads. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Prayer Beads in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "professors-cap",
-      "name": "Professor's Cap",
-      "description": "Square black academic cap with gold tassel.",
-      "icon": "assets/skillcraft/art/gilded_thread/215.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Professor's Cap. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Professor's Cap in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "professors-robe",
-      "name": "Professor's Robe",
-      "description": "Burgundy academic robe with black velvet panels and wide sleeves.",
-      "icon": "assets/skillcraft/art/gilded_thread/214.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Professor's Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Professor's Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "protective-goggles",
-      "name": "Protective Goggles",
-      "description": "Round brass goggles with green lenses and leather strap.",
-      "icon": "assets/skillcraft/art/gilded_thread/284.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Protective Goggles. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Protective Goggles in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "pumpkin-costume",
-      "name": "Pumpkin Costume",
-      "description": "Rounded orange outfit with vertical ridges and green collar.",
-      "icon": "assets/skillcraft/art/gilded_thread/451.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Pumpkin Costume. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Pumpkin Costume in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "pumpkin-head",
-      "name": "Pumpkin Head",
-      "description": "Orange pumpkin helmet with carved smile, eyes and green stem.",
-      "icon": "assets/skillcraft/art/gilded_thread/450.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Pumpkin Head. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Pumpkin Head in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "quill-of-the-laureate",
-      "name": "Quill of the Laureate",
-      "description": "Ivory-gold feather with ruby grip and luminous ink trails.",
-      "icon": "assets/skillcraft/art/gilded_thread/280.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Quill of the Laureate. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Quill of the Laureate in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "rabbit-ears",
-      "name": "Rabbit Ears",
-      "description": "Tall white ears with elongated pink inner panels.",
-      "icon": "assets/skillcraft/art/gilded_thread/465.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Rabbit Ears. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Rabbit Ears in your companion inventory. Add transferred stock first."
     },
     {
       "id": "ramen",
@@ -8318,534 +1454,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Ramen in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "rangers-boots",
-      "name": "Ranger's Boots",
-      "description": "Brown trail boots with green cuffs and rugged soles.",
-      "icon": "assets/skillcraft/art/gilded_thread/067.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Ranger's Boots. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Ranger's Boots in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "rangers-gloves",
-      "name": "Ranger's Gloves",
-      "description": "Forest-green leather gloves with reinforced fingers and brown wrist guards.",
-      "icon": "assets/skillcraft/art/gilded_thread/048.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Ranger's Gloves. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Ranger's Gloves in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "rapier",
-      "name": "Rapier",
-      "description": "Slender silver blade, curved handguard and burgundy grip.",
-      "icon": "assets/skillcraft/art/gilded_thread/010.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Rapier. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Rapier in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "reading-lantern",
-      "name": "Reading Lantern",
-      "description": "Brass handheld lantern with glass panels and amber light.",
-      "icon": "assets/skillcraft/art/gilded_thread/210.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Reading Lantern. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Reading Lantern in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "reading-spectacles",
-      "name": "Reading Spectacles",
-      "description": "Thin round dark metal frames.",
-      "icon": "assets/skillcraft/art/gilded_thread/202.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Reading Spectacles. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Reading Spectacles in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "recruits-vest",
-      "name": "Recruit's Vest",
-      "description": "Brown protective vest with reinforced shoulders and front lacing.",
-      "icon": "assets/skillcraft/art/gilded_thread/082.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Recruit's Vest. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Recruit's Vest in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "recurve-bow",
-      "name": "Recurve Bow",
-      "description": "Layered wood, outward-curved tips, ivory accents and black grip.",
-      "icon": "assets/skillcraft/art/gilded_thread/051.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Recurve Bow. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Recurve Bow in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "reinforced-belt",
-      "name": "Reinforced Belt",
-      "description": "Wide brown leather belt with rectangular iron buckle.",
-      "icon": "assets/skillcraft/art/gilded_thread/124.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Reinforced Belt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Reinforced Belt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "reinforced-chainmail",
-      "name": "Reinforced Chainmail",
-      "description": "Dense chainmail beneath overlapping steel shoulder guards.",
-      "icon": "assets/skillcraft/art/gilded_thread/089.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Reinforced Chainmail. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Reinforced Chainmail in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "reinforced-tunic",
-      "name": "Reinforced Tunic",
-      "description": "Dark red padded tunic with leather chest and back reinforcement.",
-      "icon": "assets/skillcraft/art/gilded_thread/084.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Reinforced Tunic. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Reinforced Tunic in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "robe-of-enlightenment",
-      "name": "Robe of Enlightenment",
-      "description": "White-gold ceremonial robe with radiant lotus embroidery and luminous edges.",
-      "icon": "assets/skillcraft/art/gilded_thread/180.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Robe of Enlightenment. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Robe of Enlightenment in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "robe-of-the-ascendant",
-      "name": "Robe of the Ascendant",
-      "description": "Ivory-midnight-blue robe with gold embroidery, sixteen skill emblems and luminous borders.",
-      "icon": "assets/skillcraft/art/gilded_thread/498.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Robe of the Ascendant. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Robe of the Ascendant in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "rolling-pin",
-      "name": "Rolling Pin",
-      "description": "Wooden cylinder with darker handles at both ends.",
-      "icon": "assets/skillcraft/art/gilded_thread/184.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Rolling Pin. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Rolling Pin in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "rose-necklace",
-      "name": "Rose Necklace",
-      "description": "Pink rose pendant on thin dark cord.",
-      "icon": "assets/skillcraft/art/gilded_thread/394.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Rose Necklace. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Rose Necklace in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "round-shield",
-      "name": "Round Shield",
-      "description": "Circular wood shield with red and cream panels and iron boss.",
-      "icon": "assets/skillcraft/art/gilded_thread/027.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "armor",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Round Shield. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Round Shield in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "royal-cape",
-      "name": "Royal Cape",
-      "description": "Purple velvet cape with white fur shoulders and gold chains.",
-      "icon": "assets/skillcraft/art/gilded_thread/383.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Royal Cape. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Royal Cape in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "royal-chefs-coat",
-      "name": "Royal Chef's Coat",
-      "description": "Ivory jacket with burgundy cuffs, gold buttons and royal embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/199.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Royal Chef's Coat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Royal Chef's Coat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "royal-chefs-hat",
-      "name": "Royal Chef's Hat",
-      "description": "Ivory toque with golden bands and royal crest.",
-      "icon": "assets/skillcraft/art/gilded_thread/198.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Royal Chef's Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Royal Chef's Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "royal-crown",
-      "name": "Royal Crown",
-      "description": "Gold crown with multicolored jewels, arches and crimson velvet.",
-      "icon": "assets/skillcraft/art/gilded_thread/389.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Royal Crown. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Royal Crown in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "royal-fools-costume",
-      "name": "Royal Fool's Costume",
-      "description": "Purple-gold jester outfit with patterned panels, bells and ornate cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/439.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Royal Fool's Costume. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Royal Fool's Costume in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "royal-gloves",
-      "name": "Royal Gloves",
-      "description": "Ivory gloves with gold embroidery and gemstone cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/381.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Royal Gloves. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Royal Gloves in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "royal-knight-armor",
-      "name": "Royal Knight Armor",
-      "description": "Silver armor with gold filigree, red panels and royal insignia.",
-      "icon": "assets/skillcraft/art/gilded_thread/097.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Royal Knight Armor. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Royal Knight Armor in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "royal-knight-helm",
-      "name": "Royal Knight Helm",
-      "description": "Ornate steel helmet with gold trim, crimson plume and decorated visor.",
-      "icon": "assets/skillcraft/art/gilded_thread/036.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Royal Knight Helm. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Royal Knight Helm in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "royal-mantle",
-      "name": "Royal Mantle",
-      "description": "Burgundy mantle with white fur shoulders, platinum chains and ten gold stars.",
-      "icon": "assets/skillcraft/art/gilded_thread/496.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Royal Mantle. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Royal Mantle in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "royal-milk-tea",
       "name": "Royal Milk Tea",
       "description": "",
@@ -8866,1348 +1474,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You enjoy Royal Milk Tea. The preparation's magic settles in.",
       "blessing": "1.10× Defense XP for 24 hours",
       "violationMessage": "No Royal Milk Tea in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "royal-note",
-      "name": "Royal Note",
-      "description": "A bound decree for your next bank account.",
-      "icon": "assets/skillcraft/art/items/royal-note.svg",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "document",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Royal Note. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Royal Note in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "royal-robe",
-      "name": "Royal Robe",
-      "description": "Crimson robe with white fur edging and gold floral patterns.",
-      "icon": "assets/skillcraft/art/gilded_thread/382.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Royal Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Royal Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "royal-shield",
-      "name": "Royal Shield",
-      "description": "Ivory and gold heraldic shield with crowned lion on crimson field.",
-      "icon": "assets/skillcraft/art/gilded_thread/038.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "armor",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Royal Shield. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Royal Shield in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "rubber-chicken",
-      "name": "Rubber Chicken",
-      "description": "Drooping yellow novelty chicken with red comb and exaggerated eyes.",
-      "icon": "assets/skillcraft/art/gilded_thread/430.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Rubber Chicken. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Rubber Chicken in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "ruby-crown",
-      "name": "Ruby Crown",
-      "description": "Gold crown with crimson rubies and red velvet lining.",
-      "icon": "assets/skillcraft/art/gilded_thread/386.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Ruby Crown. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Ruby Crown in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "ruby-necklace",
-      "name": "Ruby Necklace",
-      "description": "Deep-red gemstone on decorative gold chain.",
-      "icon": "assets/skillcraft/art/gilded_thread/403.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Ruby Necklace. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Ruby Necklace in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "runic-shield",
-      "name": "Runic Shield",
-      "description": "Dark metal with cyan runes surrounding a circular seal.",
-      "icon": "assets/skillcraft/art/gilded_thread/037.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "armor",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Runic Shield. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Runic Shield in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "runic-sword",
-      "name": "Runic Sword",
-      "description": "Dark steel, luminous blue runes and crystal pommel.",
-      "icon": "assets/skillcraft/art/gilded_thread/017.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Runic Sword. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Runic Sword in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "runic-wand",
-      "name": "Runic Wand",
-      "description": "Dark wand with luminous blue runes and silver handle tip.",
-      "icon": "assets/skillcraft/art/gilded_thread/253.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Runic Wand. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Runic Wand in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "runners-cap",
-      "name": "Runner's Cap",
-      "description": "Blue cap with curved brim and white front panel.",
-      "icon": "assets/skillcraft/art/gilded_thread/064.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Runner's Cap. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Runner's Cap in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "runners-vest",
-      "name": "Runner's Vest",
-      "description": "Orange fitted vest with silver strips and small pockets.",
-      "icon": "assets/skillcraft/art/gilded_thread/068.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Runner's Vest. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Runner's Vest in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "running-shoes",
-      "name": "Running Shoes",
-      "description": "Gray sneakers with white soles and blue laces.",
-      "icon": "assets/skillcraft/art/gilded_thread/063.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Running Shoes. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Running Shoes in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "running-shorts",
-      "name": "Running Shorts",
-      "description": "Navy shorts with elastic waist and white side stripes.",
-      "icon": "assets/skillcraft/art/gilded_thread/062.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Running Shorts. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Running Shorts in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "running-singlet",
-      "name": "Running Singlet",
-      "description": "White sleeveless athletic shirt with blue edging.",
-      "icon": "assets/skillcraft/art/gilded_thread/061.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Running Singlet. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Running Singlet in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sages-mantle",
-      "name": "Sage's Mantle",
-      "description": "Ivory mantle with intricate golden geometric embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/237.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sage's Mantle. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sage's Mantle in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sages-staff",
-      "name": "Sage's Staff",
-      "description": "Pale wood topped with intertwined golden rings.",
-      "icon": "assets/skillcraft/art/gilded_thread/238.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sage's Staff. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sage's Staff in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sages-tome",
-      "name": "Sage's Tome",
-      "description": "Ivory book with gold fittings, blue gems and luminous pages.",
-      "icon": "assets/skillcraft/art/gilded_thread/218.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sage's Tome. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sage's Tome in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sailors-boots",
-      "name": "Sailor's Boots",
-      "description": "Dark brown waterproof-looking boots with folded cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/414.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sailor's Boots. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sailor's Boots in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sailors-cap",
-      "name": "Sailor's Cap",
-      "description": "White rounded cap with navy band.",
-      "icon": "assets/skillcraft/art/gilded_thread/411.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sailor's Cap. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sailor's Cap in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sailors-shirt",
-      "name": "Sailor's Shirt",
-      "description": "White shirt with horizontal navy stripes and loose neckline.",
-      "icon": "assets/skillcraft/art/gilded_thread/412.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sailor's Shirt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sailor's Shirt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sailors-trousers",
-      "name": "Sailor's Trousers",
-      "description": "Loose navy trousers with wide cuffs and rope tie.",
-      "icon": "assets/skillcraft/art/gilded_thread/413.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sailor's Trousers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sailor's Trousers in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sandals-of-the-windwalker",
-      "name": "Sandals of the Windwalker",
-      "description": "Ivory-gold sandals with wing ornaments and turquoise highlights.",
-      "icon": "assets/skillcraft/art/gilded_thread/160.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sandals of the Windwalker. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sandals of the Windwalker in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sapphire-crown",
-      "name": "Sapphire Crown",
-      "description": "Gold crown with deep-blue sapphires and navy lining.",
-      "icon": "assets/skillcraft/art/gilded_thread/387.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sapphire Crown. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sapphire Crown in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sapphire-necklace",
-      "name": "Sapphire Necklace",
-      "description": "Rich blue gemstone in ornate gold setting.",
-      "icon": "assets/skillcraft/art/gilded_thread/404.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sapphire Necklace. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sapphire Necklace in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "scepter-of-the-master-chef",
-      "name": "Scepter of the Master Chef",
-      "description": "Golden ladle-shaped scepter crowned with ruby and sculpted wheat.",
-      "icon": "assets/skillcraft/art/gilded_thread/200.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Scepter of the Master Chef. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Scepter of the Master Chef in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "scholar-robe",
-      "name": "Scholar Robe",
-      "description": "Long navy robe with cream lapels and silver edging.",
-      "icon": "assets/skillcraft/art/gilded_thread/209.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Scholar Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Scholar Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "scholars-cap",
-      "name": "Scholar's Cap",
-      "description": "Soft navy academic cap with flat rounded crown.",
-      "icon": "assets/skillcraft/art/gilded_thread/204.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Scholar's Cap. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Scholar's Cap in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "scholars-mantle",
-      "name": "Scholar's Mantle",
-      "description": "Navy shoulder cape with silver book embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/213.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Scholar's Mantle. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Scholar's Mantle in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "scholars-satchel",
-      "name": "Scholar's Satchel",
-      "description": "Brown crossbody bag with flap, buckle and visible book corners.",
-      "icon": "assets/skillcraft/art/gilded_thread/208.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Scholar's Satchel. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Scholar's Satchel in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "scholars-shirt",
-      "name": "Scholar's Shirt",
-      "description": "Cream collared shirt with neat cuffs and brown buttons.",
-      "icon": "assets/skillcraft/art/gilded_thread/205.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Scholar's Shirt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Scholar's Shirt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "scholars-shoes",
-      "name": "Scholar's Shoes",
-      "description": "Polished brown shoes with brass buckles.",
-      "icon": "assets/skillcraft/art/gilded_thread/207.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Scholar's Shoes. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Scholar's Shoes in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "scholars-trousers",
-      "name": "Scholar's Trousers",
-      "description": "Straight dark-brown trousers with pressed seams.",
-      "icon": "assets/skillcraft/art/gilded_thread/206.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Scholar's Trousers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Scholar's Trousers in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "scribes-cap",
-      "name": "Scribe's Cap",
-      "description": "Soft brown cloth cap with folded brim.",
-      "icon": "assets/skillcraft/art/gilded_thread/267.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Scribe's Cap. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Scribe's Cap in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "scribes-robe",
-      "name": "Scribe's Robe",
-      "description": "Burgundy robe with cream cuffs and narrow leather belt.",
-      "icon": "assets/skillcraft/art/gilded_thread/268.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Scribe's Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Scribe's Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "scribes-satchel",
-      "name": "Scribe's Satchel",
-      "description": "Dark-brown bag with visible parchment and writing implements.",
-      "icon": "assets/skillcraft/art/gilded_thread/269.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Scribe's Satchel. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Scribe's Satchel in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sculptors-chisel",
-      "name": "Sculptor's Chisel",
-      "description": "Steel carving chisel with thick wooden handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/355.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sculptor's Chisel. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sculptor's Chisel in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sentinels-boots",
-      "name": "Sentinel's Boots",
-      "description": "Dark leather boots with iron shin and toe plates.",
-      "icon": "assets/skillcraft/art/gilded_thread/088.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sentinel's Boots. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sentinel's Boots in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sentinels-gloves",
-      "name": "Sentinel's Gloves",
-      "description": "Black leather gloves with rectangular iron knuckle plates.",
-      "icon": "assets/skillcraft/art/gilded_thread/086.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sentinel's Gloves. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sentinel's Gloves in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sentinels-greaves",
-      "name": "Sentinel's Greaves",
-      "description": "Heavy steel leg guards with reinforced knees and crimson backing.",
-      "icon": "assets/skillcraft/art/gilded_thread/092.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sentinel's Greaves. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sentinel's Greaves in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sentinels-helm",
-      "name": "Sentinel's Helm",
-      "description": "Dark iron helmet with broad brow, narrow visor and crimson stripe.",
-      "icon": "assets/skillcraft/art/gilded_thread/090.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sentinel's Helm. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sentinel's Helm in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sentinels-plate",
-      "name": "Sentinel's Plate",
-      "description": "Dark steel armor with layered shoulders and crimson heraldry.",
-      "icon": "assets/skillcraft/art/gilded_thread/096.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sentinel's Plate. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sentinel's Plate in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "shield-of-the-shieldmaster",
-      "name": "Shield of the Shieldmaster",
-      "description": "Silver-gold shield with radiant crest, layered borders and luminous motifs.",
-      "icon": "assets/skillcraft/art/gilded_thread/040.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "armor",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Shield of the Shieldmaster. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Shield of the Shieldmaster in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "shortbow",
-      "name": "Shortbow",
-      "description": "Compact curved wood bow with pale string and dark grip.",
-      "icon": "assets/skillcraft/art/gilded_thread/043.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Shortbow. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Shortbow in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "shortsword",
-      "name": "Shortsword",
-      "description": "Compact double-edged blade, brass fittings and red-brown handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/008.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Shortsword. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Shortsword in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "silk-scarf",
-      "name": "Silk Scarf",
-      "description": "Emerald silk scarf with subtle gold pattern.",
-      "icon": "assets/skillcraft/art/gilded_thread/362.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Silk Scarf. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Silk Scarf in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "silk-shirt",
-      "name": "Silk Shirt",
-      "description": "Lustrous ivory shirt with flowing sleeves and embroidered cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/371.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Silk Shirt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Silk Shirt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "silk-trousers",
-      "name": "Silk Trousers",
-      "description": "Smooth ivory trousers with golden side seams.",
-      "icon": "assets/skillcraft/art/gilded_thread/372.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Silk Trousers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Silk Trousers in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "silver-bracelet",
-      "name": "Silver Bracelet",
-      "description": "Silver bracelet with interlocking decorative links.",
-      "icon": "assets/skillcraft/art/gilded_thread/396.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Silver Bracelet. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Silver Bracelet in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "silver-circlet",
-      "name": "Silver Circlet",
-      "description": "Thin silver headband with central blue gem.",
-      "icon": "assets/skillcraft/art/gilded_thread/375.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Silver Circlet. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Silver Circlet in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "silver-ladle",
-      "name": "Silver Ladle",
-      "description": "Polished silver ladle with curved handle and deep bowl.",
-      "icon": "assets/skillcraft/art/gilded_thread/196.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Silver Ladle. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Silver Ladle in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "silver-pen",
-      "name": "Silver Pen",
-      "description": "Slim silver pen with engraved grip.",
-      "icon": "assets/skillcraft/art/gilded_thread/270.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Silver Pen. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Silver Pen in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "silver-pendant",
-      "name": "Silver Pendant",
-      "description": "Silver teardrop ornament on thin chain.",
-      "icon": "assets/skillcraft/art/gilded_thread/399.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Silver Pendant. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Silver Pendant in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "silver-ring",
-      "name": "Silver Ring",
-      "description": "Polished silver band with engraved line.",
-      "icon": "assets/skillcraft/art/gilded_thread/392.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Silver Ring. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Silver Ring in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "silver-scepter",
-      "name": "Silver Scepter",
-      "description": "Short silver staff topped with sculpted fleur-de-lis.",
-      "icon": "assets/skillcraft/art/gilded_thread/376.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Silver Scepter. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Silver Scepter in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "silver-shield",
-      "name": "Silver Shield",
-      "description": "Bright engraved silver shield with vines and blue gemstone.",
-      "icon": "assets/skillcraft/art/gilded_thread/035.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "armor",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Silver Shield. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Silver Shield in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "silver-sword",
-      "name": "Silver Sword",
-      "description": "Bright engraved silver blade, ivory grip and sapphire pommel.",
-      "icon": "assets/skillcraft/art/gilded_thread/015.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Silver Sword. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Silver Sword in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "silverwood-bow",
-      "name": "Silverwood Bow",
-      "description": "Silver-barked bow with polished fittings and blue gemstone inlays.",
-      "icon": "assets/skillcraft/art/gilded_thread/057.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Silverwood Bow. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Silverwood Bow in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "simple-bracers",
-      "name": "Simple Bracers",
-      "description": "Short brown leather wrist guards with minimal stitching.",
-      "icon": "assets/skillcraft/art/gilded_thread/122.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Simple Bracers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Simple Bracers in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "simple-monk-sandals",
-      "name": "Simple Monk Sandals",
-      "description": "Woven sandals with brown fabric straps.",
-      "icon": "assets/skillcraft/art/gilded_thread/162.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Simple Monk Sandals. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Simple Monk Sandals in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "simple-sandals",
-      "name": "Simple Sandals",
-      "description": "Brown leather crossed straps and thin soles.",
-      "icon": "assets/skillcraft/art/gilded_thread/221.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Simple Sandals. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Simple Sandals in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "skeleton-costume",
-      "name": "Skeleton Costume",
-      "description": "Black full-body outfit with stylized white bones.",
-      "icon": "assets/skillcraft/art/gilded_thread/454.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Skeleton Costume. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Skeleton Costume in your companion inventory. Add transferred stock first."
     },
     {
       "id": "slice-of-cake",
@@ -10232,50 +1498,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Slice of Cake in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "snowman-costume",
-      "name": "Snowman Costume",
-      "description": "Rounded white outfit with black buttons, carrot nose and red scarf.",
-      "icon": "assets/skillcraft/art/gilded_thread/458.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Snowman Costume. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Snowman Costume in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "socratic-mantle",
-      "name": "Socratic Mantle",
-      "description": "Earth-brown draped mantle with bronze fastenings.",
-      "icon": "assets/skillcraft/art/gilded_thread/233.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Socratic Mantle. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Socratic Mantle in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "soda",
       "name": "Soda",
       "description": "A serving of soda from The Odd Food Coffin.",
@@ -10296,72 +1518,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You drink Soda. Enjoy this moment in your adventure.",
       "blessing": "",
       "violationMessage": "No Soda in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "solar-crown",
-      "name": "Solar Crown",
-      "description": "Gold crown with long sunray points and amber gems.",
-      "icon": "assets/skillcraft/art/gilded_thread/482.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Solar Crown. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Solar Crown in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sorcerers-hat",
-      "name": "Sorcerer's Hat",
-      "description": "Angular purple hat with gold trim and ruby ornament.",
-      "icon": "assets/skillcraft/art/gilded_thread/255.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sorcerer's Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sorcerer's Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sorcerers-robe",
-      "name": "Sorcerer's Robe",
-      "description": "Dark-purple robe with gold embroidery and crimson lining.",
-      "icon": "assets/skillcraft/art/gilded_thread/256.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sorcerer's Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sorcerer's Robe in your companion inventory. Add transferred stock first."
     },
     {
       "id": "spaghetti",
@@ -10386,28 +1542,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Spaghetti in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "spellbook",
-      "name": "Spellbook",
-      "description": "Dark brown book with brass clasp and arcane symbol.",
-      "icon": "assets/skillcraft/art/gilded_thread/246.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Spellbook. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Spellbook in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "sports-drink",
       "name": "Sports Drink",
       "description": "A serving of sports drink from The Odd Food Coffin.",
@@ -10428,72 +1562,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You drink Sports Drink. Enjoy this moment in your adventure.",
       "blessing": "",
       "violationMessage": "No Sports Drink in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "spring-flower-crown",
-      "name": "Spring Flower Crown",
-      "description": "Wreath of pink, yellow and white flowers with green leaves.",
-      "icon": "assets/skillcraft/art/gilded_thread/441.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Spring Flower Crown. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Spring Flower Crown in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "spring-tunic",
-      "name": "Spring Tunic",
-      "description": "Pale green tunic with blossom embroidery and cream cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/442.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Spring Tunic. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Spring Tunic in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "springwater",
-      "name": "Springwater",
-      "description": "",
-      "icon": "assets/skillcraft/art/items/springwater.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "ingredient",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Spring Water. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Springwater in your companion inventory. Add transferred stock first."
     },
     {
       "id": "squires-buzzless-brew",
@@ -10518,138 +1586,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Squire’s Buzzless Brew in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "staff-of-transmutation",
-      "name": "Staff of Transmutation",
-      "description": "Gold-bronze staff with crimson crystal enclosed in alchemical rings.",
-      "icon": "assets/skillcraft/art/gilded_thread/300.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Staff of Transmutation. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Staff of Transmutation in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "staff-of-the-philosopher",
-      "name": "Staff of the Philosopher",
-      "description": "Ivory staff with intertwined gold laurels, silver scroll and blue gemstone.",
-      "icon": "assets/skillcraft/art/gilded_thread/494.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Staff of the Philosopher. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Staff of the Philosopher in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "staff-of-the-spellmaster",
-      "name": "Staff of the Spellmaster",
-      "description": "Platinum staff with intertwined gold arcs, violet crystal and luminous runes.",
-      "icon": "assets/skillcraft/art/gilded_thread/260.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Staff of the Spellmaster. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Staff of the Spellmaster in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "star-pendant",
-      "name": "Star Pendant",
-      "description": "Golden five-pointed star on silver chain.",
-      "icon": "assets/skillcraft/art/gilded_thread/472.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Star Pendant. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Star Pendant in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "starlight-hood",
-      "name": "Starlight Hood",
-      "description": "Midnight-blue hood with scattered silver stars.",
-      "icon": "assets/skillcraft/art/gilded_thread/474.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Starlight Hood. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Starlight Hood in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "starlight-robe",
-      "name": "Starlight Robe",
-      "description": "Deep-blue robe with white stars and silver cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/475.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Starlight Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Starlight Robe in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "steak-dinner",
       "name": "Steak Dinner",
       "description": "A serving of steak dinner from Kaijuht’s Bazaar.",
@@ -10670,248 +1606,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You sit down with Steak Dinner. A good meal makes the journey feel lighter.",
       "blessing": "",
       "violationMessage": "No Steak Dinner in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "steel-battle-axe",
-      "name": "Steel Battle Axe",
-      "description": "Polished double-edged engraved steel blades and dark handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/053.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Steel Battle Axe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Steel Battle Axe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "steel-chestplate",
-      "name": "Steel Chestplate",
-      "description": "Polished steel breastplate with central ridge and articulated waist.",
-      "icon": "assets/skillcraft/art/gilded_thread/091.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Steel Chestplate. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Steel Chestplate in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "steel-longsword",
-      "name": "Steel Longsword",
-      "description": "Extended steel blade, two-handed grip and faceted pommel.",
-      "icon": "assets/skillcraft/art/gilded_thread/012.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Steel Longsword. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Steel Longsword in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "steel-sabatons",
-      "name": "Steel Sabatons",
-      "description": "Overlapping steel foot plates with pointed reinforced toes.",
-      "icon": "assets/skillcraft/art/gilded_thread/032.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Steel Sabatons. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Steel Sabatons in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "steel-shield",
-      "name": "Steel Shield",
-      "description": "Polished kite shield with beveled edges and silver emblem.",
-      "icon": "assets/skillcraft/art/gilded_thread/031.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "armor",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Steel Shield. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Steel Shield in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "steel-sword",
-      "name": "Steel Sword",
-      "description": "Polished steel, dark fuller, symmetrical guard and black handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/011.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Steel Sword. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Steel Sword in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "stoics-cloak",
-      "name": "Stoic's Cloak",
-      "description": "Muted gray cloak with simple folds and bronze clasp.",
-      "icon": "assets/skillcraft/art/gilded_thread/230.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Stoic's Cloak. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Stoic's Cloak in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "stone-hammer",
-      "name": "Stone Hammer",
-      "description": "Rough gray stone head bound to wood with leather.",
-      "icon": "assets/skillcraft/art/gilded_thread/103.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Stone Hammer. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Stone Hammer in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "stonekeepers-boots",
-      "name": "Stonekeeper's Boots",
-      "description": "Gray layered stone-like boots with bronze edging.",
-      "icon": "assets/skillcraft/art/gilded_thread/132.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Stonekeeper's Boots. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Stonekeeper's Boots in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "stonekeepers-helm",
-      "name": "Stonekeeper's Helm",
-      "description": "Angular stone-gray helmet with bronze trim and green gem.",
-      "icon": "assets/skillcraft/art/gilded_thread/130.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Stonekeeper's Helm. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Stonekeeper's Helm in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "stonekeepers-plate",
-      "name": "Stonekeeper's Plate",
-      "description": "Gray segmented breastplate resembling carved stone blocks.",
-      "icon": "assets/skillcraft/art/gilded_thread/131.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Stonekeeper's Plate. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Stonekeeper's Plate in your companion inventory. Add transferred stock first."
     },
     {
       "id": "strawberries",
@@ -10956,138 +1650,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You sit down with Street Taco. A good meal makes the journey feel lighter.",
       "blessing": "",
       "violationMessage": "No Street Taco in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "summer-sandals",
-      "name": "Summer Sandals",
-      "description": "Tan sandals with colorful fabric straps.",
-      "icon": "assets/skillcraft/art/gilded_thread/446.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Summer Sandals. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Summer Sandals in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "summer-straw-hat",
-      "name": "Summer Straw Hat",
-      "description": "Wide woven straw hat with blue band.",
-      "icon": "assets/skillcraft/art/gilded_thread/445.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Summer Straw Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Summer Straw Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sun-pendant",
-      "name": "Sun Pendant",
-      "description": "Round gold pendant with sculpted outward rays.",
-      "icon": "assets/skillcraft/art/gilded_thread/473.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sun Pendant. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sun Pendant in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sunfire-cloak",
-      "name": "Sunfire Cloak",
-      "description": "Golden-orange cloak with flame embroidery and crimson lining.",
-      "icon": "assets/skillcraft/art/gilded_thread/477.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sunfire Cloak. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sunfire Cloak in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sunflower-hat",
-      "name": "Sunflower Hat",
-      "description": "Circular yellow petal hat with dark brown center.",
-      "icon": "assets/skillcraft/art/gilded_thread/447.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sunflower Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sunflower Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "sunstone-pendant",
-      "name": "Sunstone Pendant",
-      "description": "Amber gemstone surrounded by golden rays.",
-      "icon": "assets/skillcraft/art/gilded_thread/407.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sunstone Pendant. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sunstone Pendant in your companion inventory. Add transferred stock first."
     },
     {
       "id": "sushi-roll",
@@ -11178,204 +1740,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Sweet Sweet Royal Milk Tea in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "sword-of-the-swordmaster",
-      "name": "Sword of the Swordmaster",
-      "description": "Platinum blade, gold filigree, winged guard, ruby pommel and white aura.",
-      "icon": "assets/skillcraft/art/gilded_thread/020.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Sword of the Swordmaster. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Sword of the Swordmaster in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "swordsmans-boots",
-      "name": "Swordsman's Boots",
-      "description": "Calf-high black leather, folded cuffs and silver buckles.",
-      "icon": "assets/skillcraft/art/gilded_thread/009.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Swordsman's Boots. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Swordsman's Boots in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "swordsmans-coat",
-      "name": "Swordsman's Coat",
-      "description": "Charcoal fitted coat, burgundy lining, silver buttons and split tails.",
-      "icon": "assets/skillcraft/art/gilded_thread/014.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Swordsman's Coat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Swordsman's Coat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "swordsmans-gloves",
-      "name": "Swordsman's Gloves",
-      "description": "Dark leather, reinforced knuckles, stitched seams and buckled wrists.",
-      "icon": "assets/skillcraft/art/gilded_thread/005.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Swordsman's Gloves. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Swordsman's Gloves in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "swordsmans-shirt",
-      "name": "Swordsman's Shirt",
-      "description": "Cream linen, rolled sleeves, laced neckline and brown shoulder patches.",
-      "icon": "assets/skillcraft/art/gilded_thread/003.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Swordsman's Shirt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Swordsman's Shirt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "taekwondo-uniform",
-      "name": "Taekwondo Uniform",
-      "description": "White uniform with black V-neck and wide trousers.",
-      "icon": "assets/skillcraft/art/gilded_thread/148.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Taekwondo Uniform. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Taekwondo Uniform in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "tailors-measuring-tape",
-      "name": "Tailor's Measuring Tape",
-      "description": "Yellow tape draped around neck with dark markings.",
-      "icon": "assets/skillcraft/art/gilded_thread/347.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Tailor's Measuring Tape. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Tailor's Measuring Tape in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "tailors-scissors",
-      "name": "Tailor's Scissors",
-      "description": "Large polished silver scissors with brass loops.",
-      "icon": "assets/skillcraft/art/gilded_thread/348.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Tailor's Scissors. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Tailor's Scissors in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "tailors-vest",
-      "name": "Tailor's Vest",
-      "description": "Burgundy vest with fabric swatches and sewing pockets.",
-      "icon": "assets/skillcraft/art/gilded_thread/349.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Tailor's Vest. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Tailor's Vest in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "tea",
       "name": "Tea",
       "description": "A piece from the Tavern Treats collection.",
@@ -11396,50 +1760,6 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You sip Tea. A quiet moment to gather your thoughts.",
       "blessing": "",
       "violationMessage": "No Tea in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "temple-guardian-robe",
-      "name": "Temple Guardian Robe",
-      "description": "Deep-red ceremonial robe with gold borders and layered shoulders.",
-      "icon": "assets/skillcraft/art/gilded_thread/173.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Temple Guardian Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Temple Guardian Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "temple-guardian-staff",
-      "name": "Temple Guardian Staff",
-      "description": "Dark wood topped by gold ring and hanging metal ornaments.",
-      "icon": "assets/skillcraft/art/gilded_thread/174.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Temple Guardian Staff. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Temple Guardian Staff in your companion inventory. Add transferred stock first."
     },
     {
       "id": "the-jesters-folly",
@@ -11464,732 +1784,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No The Jester’s Folly in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "thinkers-hood",
-      "name": "Thinker's Hood",
-      "description": "Charcoal hood with silver geometric embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/234.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Thinker's Hood. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Thinker's Hood in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "titans-armor",
-      "name": "Titan's Armor",
-      "description": "Broad bronze-steel chest armor with oversized shoulders.",
-      "icon": "assets/skillcraft/art/gilded_thread/116.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Titan's Armor. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Titan's Armor in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "titans-hammer",
-      "name": "Titan's Hammer",
-      "description": "Huge square head with bronze corners and geometric engraving.",
-      "icon": "assets/skillcraft/art/gilded_thread/115.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Titan's Hammer. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Titan's Hammer in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "tome-of-many-tongues",
-      "name": "Tome of Many Tongues",
-      "description": "Turquoise tome with multicolored page edges and luminous script.",
-      "icon": "assets/skillcraft/art/gilded_thread/318.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Tome of Many Tongues. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Tome of Many Tongues in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "tower-shield",
-      "name": "Tower Shield",
-      "description": "Tall rectangular shield with thick steel border and heraldic emblem.",
-      "icon": "assets/skillcraft/art/gilded_thread/034.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "armor",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Tower Shield. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Tower Shield in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "track-jacket",
-      "name": "Track Jacket",
-      "description": "Navy zippered jacket with white sleeve stripes.",
-      "icon": "assets/skillcraft/art/gilded_thread/065.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Track Jacket. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Track Jacket in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "track-trousers",
-      "name": "Track Trousers",
-      "description": "Navy tapered trousers with white side stripes.",
-      "icon": "assets/skillcraft/art/gilded_thread/066.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Track Trousers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Track Trousers in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "trail-running-shoes",
-      "name": "Trail Running Shoes",
-      "description": "Green-black shoes with thick patterned soles.",
-      "icon": "assets/skillcraft/art/gilded_thread/071.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Trail Running Shoes. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Trail Running Shoes in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "training-grip-gloves",
-      "name": "Training Grip Gloves",
-      "description": "Fingerless tan gloves with textured palms and wrist straps.",
-      "icon": "assets/skillcraft/art/gilded_thread/042.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Training Grip Gloves. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Training Grip Gloves in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "training-hammer",
-      "name": "Training Hammer",
-      "description": "Rectangular wooden head on short reinforced shaft.",
-      "icon": "assets/skillcraft/art/gilded_thread/102.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Training Hammer. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Training Hammer in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "training-hand-wraps",
-      "name": "Training Hand Wraps",
-      "description": "Off-white fabric wrapped around wrists and knuckles.",
-      "icon": "assets/skillcraft/art/gilded_thread/141.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Training Hand Wraps. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Training Hand Wraps in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "training-saber",
-      "name": "Training Saber",
-      "description": "Curved wooden blade with rounded edges and oval handguard.",
-      "icon": "assets/skillcraft/art/gilded_thread/002.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Training Saber. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Training Saber in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "training-sandals",
-      "name": "Training Sandals",
-      "description": "Flat straw-colored sandals with dark straps.",
-      "icon": "assets/skillcraft/art/gilded_thread/142.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Training Sandals. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Training Sandals in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "training-sash",
-      "name": "Training Sash",
-      "description": "Plain cream cloth tied at waist.",
-      "icon": "assets/skillcraft/art/gilded_thread/121.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Training Sash. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Training Sash in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "training-sash-belt",
-      "name": "Training Sash Belt",
-      "description": "Red fabric sash with short hanging ends.",
-      "icon": "assets/skillcraft/art/gilded_thread/144.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Training Sash Belt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Training Sash Belt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "training-waistcoat",
-      "name": "Training Waistcoat",
-      "description": "Fitted olive vest with reinforced seams and front fastenings.",
-      "icon": "assets/skillcraft/art/gilded_thread/125.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Training Waistcoat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Training Waistcoat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "translators-tome",
-      "name": "Translator's Tome",
-      "description": "Blue-green book with multilingual scripts and brass corners.",
-      "icon": "assets/skillcraft/art/gilded_thread/313.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Translator's Tome. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Translator's Tome in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "transmuters-mantle",
-      "name": "Transmuter's Mantle",
-      "description": "Dark-green mantle with gold alchemical circles and geometric embroidery.",
-      "icon": "assets/skillcraft/art/gilded_thread/297.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Transmuter's Mantle. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Transmuter's Mantle in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "transmuters-mask",
-      "name": "Transmuter's Mask",
-      "description": "Bronze-gold mask with emerald lenses and engraved symbols.",
-      "icon": "assets/skillcraft/art/gilded_thread/298.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Transmuter's Mask. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Transmuter's Mask in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "travelers-cloak",
-      "name": "Traveler's Cloak",
-      "description": "Weathered olive cloak with bronze clasp.",
-      "icon": "assets/skillcraft/art/gilded_thread/331.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Traveler's Cloak. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Traveler's Cloak in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "travelers-tunic",
-      "name": "Traveler's Tunic",
-      "description": "Olive medieval tunic with brown edging and narrow belt.",
-      "icon": "assets/skillcraft/art/gilded_thread/328.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Traveler's Tunic. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Traveler's Tunic in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "traveling-backpack",
-      "name": "Traveling Backpack",
-      "description": "Brown canvas backpack with leather straps and rolled blanket.",
-      "icon": "assets/skillcraft/art/gilded_thread/335.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Traveling Backpack. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Traveling Backpack in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "tricorn-hat",
-      "name": "Tricorn Hat",
-      "description": "Black three-cornered hat with gold edging and white feather.",
-      "icon": "assets/skillcraft/art/gilded_thread/419.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Tricorn Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Tricorn Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "unbroken-sentinels-armor",
-      "name": "Unbroken Sentinel's Armor",
-      "description": "Blackened steel, gold-repaired seams and crimson chest emblem.",
-      "icon": "assets/skillcraft/art/gilded_thread/099.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Unbroken Sentinel's Armor. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Unbroken Sentinel's Armor in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "velvet-blazer",
-      "name": "Velvet Blazer",
-      "description": "Burgundy velvet jacket with black lapels and gold buttons.",
-      "icon": "assets/skillcraft/art/gilded_thread/370.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Velvet Blazer. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Velvet Blazer in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "velvet-cape",
-      "name": "Velvet Cape",
-      "description": "Burgundy cape with soft folds and golden fastenings.",
-      "icon": "assets/skillcraft/art/gilded_thread/374.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Velvet Cape. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Velvet Cape in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "velvet-slippers",
-      "name": "Velvet Slippers",
-      "description": "Burgundy velvet slippers with gold edging and curled toes.",
-      "icon": "assets/skillcraft/art/gilded_thread/373.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Velvet Slippers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Velvet Slippers in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "veteran-adventurers-cloak",
-      "name": "Veteran Adventurer's Cloak",
-      "description": "Weathered green cloak with embroidered borders, patches and ornate clasp.",
-      "icon": "assets/skillcraft/art/gilded_thread/340.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Veteran Adventurer's Cloak. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Veteran Adventurer's Cloak in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "void-mantle",
-      "name": "Void Mantle",
-      "description": "Black mantle with violet borders and scattered night-sky stars.",
-      "icon": "assets/skillcraft/art/gilded_thread/485.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Void Mantle. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Void Mantle in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "walking-boots",
-      "name": "Walking Boots",
-      "description": "Brown ankle boots with dark soles and front laces.",
-      "icon": "assets/skillcraft/art/gilded_thread/330.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Walking Boots. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Walking Boots in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "walking-staff",
-      "name": "Walking Staff",
-      "description": "Naturally curved wooden stick with worn handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/334.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Walking Staff. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Walking Staff in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wanderers-hood",
-      "name": "Wanderer's Hood",
-      "description": "Loose brown hood with deep face shadow.",
-      "icon": "assets/skillcraft/art/gilded_thread/332.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wanderer's Hood. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wanderer's Hood in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "warhammer",
-      "name": "Warhammer",
-      "description": "Massive engraved rectangular steel head on long shaft.",
-      "icon": "assets/skillcraft/art/gilded_thread/111.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Warhammer. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Warhammer in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "watermelon",
       "name": "Watermelon",
       "description": "A serving of watermelon from Orchard Stall.",
@@ -12212,666 +1806,6 @@ const SKILLCRAFT_REFERENCE = {
       "violationMessage": "No Watermelon in your companion inventory. Add transferred stock first."
     },
     {
-      "id": "wax-tablet",
-      "name": "Wax Tablet",
-      "description": "Rectangular wooden tablet with dark wax surface.",
-      "icon": "assets/skillcraft/art/gilded_thread/225.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wax Tablet. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wax Tablet in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "weightlifting-belt",
-      "name": "Weightlifting Belt",
-      "description": "Thick black leather belt with large silver buckle.",
-      "icon": "assets/skillcraft/art/gilded_thread/127.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Weightlifting Belt. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Weightlifting Belt in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wildwardens-bracers",
-      "name": "Wildwarden's Bracers",
-      "description": "Layered green leather with silver leaves and animal motifs.",
-      "icon": "assets/skillcraft/art/gilded_thread/056.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wildwarden's Bracers. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wildwarden's Bracers in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "windrunners-attire",
-      "name": "Windrunner's Attire",
-      "description": "Turquoise outfit with flowing panels and white wind motifs.",
-      "icon": "assets/skillcraft/art/gilded_thread/077.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Windrunner's Attire. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Windrunner's Attire in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "windwalkers-robe",
-      "name": "Windwalker's Robe",
-      "description": "White-turquoise robe with sweeping panels and cloud motifs.",
-      "icon": "assets/skillcraft/art/gilded_thread/157.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Windwalker's Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Windwalker's Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "windwalkers-staff",
-      "name": "Windwalker's Staff",
-      "description": "Slender white staff with silver bands and blue ribbon.",
-      "icon": "assets/skillcraft/art/gilded_thread/158.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Windwalker's Staff. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Windwalker's Staff in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "winter-coat",
-      "name": "Winter Coat",
-      "description": "Thick navy coat with white fur collar and silver fastenings.",
-      "icon": "assets/skillcraft/art/gilded_thread/456.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Winter Coat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Winter Coat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "winter-crown",
-      "name": "Winter Crown",
-      "description": "Pale-blue crown of angular ice-crystal shapes.",
-      "icon": "assets/skillcraft/art/gilded_thread/455.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Winter Crown. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Winter Crown in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "winter-mittens",
-      "name": "Winter Mittens",
-      "description": "Red knitted mittens with white snowflakes and ribbed cuffs.",
-      "icon": "assets/skillcraft/art/gilded_thread/457.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Winter Mittens. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Winter Mittens in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "witch-hat",
-      "name": "Witch Hat",
-      "description": "Crooked black pointed hat with purple band and silver buckle.",
-      "icon": "assets/skillcraft/art/gilded_thread/452.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Witch Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Witch Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wizard-boots",
-      "name": "Wizard Boots",
-      "description": "Navy leather boots with curled toes and silver buckles.",
-      "icon": "assets/skillcraft/art/gilded_thread/247.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wizard Boots. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wizard Boots in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wizard-hat",
-      "name": "Wizard Hat",
-      "description": "Tall blue pointed hat with wide brim and silver star buckle.",
-      "icon": "assets/skillcraft/art/gilded_thread/249.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wizard Hat. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wizard Hat in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wizard-robe",
-      "name": "Wizard Robe",
-      "description": "Deep-blue robe with wide sleeves, silver borders and stars.",
-      "icon": "assets/skillcraft/art/gilded_thread/250.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wizard Robe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wizard Robe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wizards-satchel",
-      "name": "Wizard's Satchel",
-      "description": "Dark leather shoulder bag with protruding scrolls and trinkets.",
-      "icon": "assets/skillcraft/art/gilded_thread/248.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wizard's Satchel. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wizard's Satchel in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wolf-hood",
-      "name": "Wolf Hood",
-      "description": "Gray fur hood with upright ears, dark forehead and white cheeks.",
-      "icon": "assets/skillcraft/art/gilded_thread/467.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wolf Hood. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wolf Hood in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "woodcutters-axe",
-      "name": "Woodcutter's Axe",
-      "description": "Broad steel axe head on weathered wooden shaft.",
-      "icon": "assets/skillcraft/art/gilded_thread/045.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Woodcutter's Axe. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Woodcutter's Axe in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wooden-buckler",
-      "name": "Wooden Buckler",
-      "description": "Small circular wooden planks with central iron boss.",
-      "icon": "assets/skillcraft/art/gilded_thread/021.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "armor",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wooden Buckler. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wooden Buckler in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wooden-club",
-      "name": "Wooden Club",
-      "description": "Rough knotted wooden cudgel with wrapped handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/101.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wooden Club. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wooden Club in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wooden-mallet",
-      "name": "Wooden Mallet",
-      "description": "Rectangular wooden head with cylindrical handle.",
-      "icon": "assets/skillcraft/art/gilded_thread/342.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wooden Mallet. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wooden Mallet in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wooden-pencil",
-      "name": "Wooden Pencil",
-      "description": "Yellow-brown pencil with graphite tip and pink eraser.",
-      "icon": "assets/skillcraft/art/gilded_thread/262.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wooden Pencil. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wooden Pencil in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wooden-pendant",
-      "name": "Wooden Pendant",
-      "description": "Carved wooden disc on brown cord.",
-      "icon": "assets/skillcraft/art/gilded_thread/398.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wooden Pendant. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wooden Pendant in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wooden-quiver",
-      "name": "Wooden Quiver",
-      "description": "Brown cylindrical wooden quiver, leather straps and feathered arrows.",
-      "icon": "assets/skillcraft/art/gilded_thread/041.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "clothing",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wooden Quiver. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wooden Quiver in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wooden-shield",
-      "name": "Wooden Shield",
-      "description": "Rounded rectangular oak shield with iron edging and visible grain.",
-      "icon": "assets/skillcraft/art/gilded_thread/023.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "armor",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wooden Shield. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wooden Shield in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wooden-spatula",
-      "name": "Wooden Spatula",
-      "description": "Flat rectangular wood utensil with rounded corners.",
-      "icon": "assets/skillcraft/art/gilded_thread/185.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wooden Spatula. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wooden Spatula in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wooden-spoon",
-      "name": "Wooden Spoon",
-      "description": "Long brown spoon with rounded bowl and visible grain.",
-      "icon": "assets/skillcraft/art/gilded_thread/181.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wooden Spoon. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wooden Spoon in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wooden-sword",
-      "name": "Wooden Sword",
-      "description": "Blunt light-brown blade, visible wood grain, simple crossguard and leather grip.",
-      "icon": "assets/skillcraft/art/gilded_thread/001.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wooden Sword. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wooden Sword in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "wooden-toy-sword",
-      "name": "Wooden Toy Sword",
-      "description": "Rounded wooden sword painted blue and red.",
-      "icon": "assets/skillcraft/art/gilded_thread/431.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "weapon",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Wooden Toy Sword. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Wooden Toy Sword in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "woolen-scarf",
-      "name": "Woolen Scarf",
-      "description": "Burgundy knitted scarf with fringed ends.",
-      "icon": "assets/skillcraft/art/gilded_thread/336.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Woolen Scarf. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Woolen Scarf in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "writers-notebook",
-      "name": "Writer's Notebook",
-      "description": "Burgundy notebook with cream pages and elastic closure.",
-      "icon": "assets/skillcraft/art/gilded_thread/266.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Writer's Notebook. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Writer's Notebook in your companion inventory. Add transferred stock first."
-    },
-    {
-      "id": "writers-quill",
-      "name": "Writer's Quill",
-      "description": "Long white feather with sharpened dark writing tip.",
-      "icon": "assets/skillcraft/art/gilded_thread/263.png",
-      "quantity": 0,
-      "useVerb": "Use",
-      "category": "accessory",
-      "animation": "",
-      "effects": {
-        "health_restore": 0,
-        "hydration_restore": 0,
-        "health_to_max": false,
-        "hydration_to_max": false,
-        "alcoholic": false
-      },
-      "source": "skillcraft",
-      "brew": false,
-      "successMessage": "You use Writer's Quill. Enjoy this moment in your adventure.",
-      "blessing": "",
-      "violationMessage": "No Writer's Quill in your companion inventory. Add transferred stock first."
-    },
-    {
       "id": "wyrmwood-stout",
       "name": "Wyrmwood Stout",
       "description": "A serving of wyrmwood stout from The Rusted Crown.",
@@ -12892,6 +1826,2020 @@ const SKILLCRAFT_REFERENCE = {
       "successMessage": "You raise Wyrmwood Stout and take a drink. The tavern's warmth lingers for a moment.",
       "blessing": "",
       "violationMessage": "No Wyrmwood Stout in your companion inventory. Add transferred stock first."
+    }
+  ],
+  "excludedItems": [
+    {
+      "id": "academic-gown",
+      "name": "Academic Gown"
+    },
+    {
+      "id": "acrobats-attire",
+      "name": "Acrobat's Attire"
+    },
+    {
+      "id": "adamantine-armor",
+      "name": "Adamantine Armor"
+    },
+    {
+      "id": "adamantine-belt",
+      "name": "Adamantine Belt"
+    },
+    {
+      "id": "adventurers-belt",
+      "name": "Adventurer's Belt"
+    },
+    {
+      "id": "adventurers-coat",
+      "name": "Adventurer's Coat"
+    },
+    {
+      "id": "aegis-of-the-guardian",
+      "name": "Aegis of the Guardian"
+    },
+    {
+      "id": "alchemist-staff",
+      "name": "Alchemist Staff"
+    },
+    {
+      "id": "alchemists-apron",
+      "name": "Alchemist's Apron"
+    },
+    {
+      "id": "alchemists-boots",
+      "name": "Alchemist's Boots"
+    },
+    {
+      "id": "alchemists-gloves",
+      "name": "Alchemist's Gloves"
+    },
+    {
+      "id": "alchemists-hood",
+      "name": "Alchemist's Hood"
+    },
+    {
+      "id": "alchemists-pouch",
+      "name": "Alchemist's Pouch"
+    },
+    {
+      "id": "alchemists-robe",
+      "name": "Alchemist's Robe"
+    },
+    {
+      "id": "alchemists-satchel",
+      "name": "Alchemist's Satchel"
+    },
+    {
+      "id": "ambassadors-hat",
+      "name": "Ambassador's Hat"
+    },
+    {
+      "id": "ambassadors-robe",
+      "name": "Ambassador's Robe"
+    },
+    {
+      "id": "amethyst-necklace",
+      "name": "Amethyst Necklace"
+    },
+    {
+      "id": "amulet-of-the-grand-alchemist",
+      "name": "Amulet of the Grand Alchemist"
+    },
+    {
+      "id": "ancient-manuscript",
+      "name": "Ancient Manuscript"
+    },
+    {
+      "id": "apprentice-hat",
+      "name": "Apprentice Hat"
+    },
+    {
+      "id": "apprentice-robe",
+      "name": "Apprentice Robe"
+    },
+    {
+      "id": "apprentice-shoes",
+      "name": "Apprentice Shoes"
+    },
+    {
+      "id": "apron-of-the-culinary-master",
+      "name": "Apron of the Culinary Master"
+    },
+    {
+      "id": "arcane-orb",
+      "name": "Arcane Orb"
+    },
+    {
+      "id": "archmage-hat",
+      "name": "Archmage Hat"
+    },
+    {
+      "id": "archmage-robe",
+      "name": "Archmage Robe"
+    },
+    {
+      "id": "armor-of-the-colossus",
+      "name": "Armor of the Colossus"
+    },
+    {
+      "id": "artists-palette",
+      "name": "Artist's Palette"
+    },
+    {
+      "id": "astral-boots",
+      "name": "Astral Boots"
+    },
+    {
+      "id": "astral-gloves",
+      "name": "Astral Gloves"
+    },
+    {
+      "id": "astral-robe",
+      "name": "Astral Robe"
+    },
+    {
+      "id": "athenian-robe",
+      "name": "Athenian Robe"
+    },
+    {
+      "id": "athletes-hoodie",
+      "name": "Athlete's Hoodie"
+    },
+    {
+      "id": "athletes-joggers",
+      "name": "Athlete's Joggers"
+    },
+    {
+      "id": "athletes-tracksuit",
+      "name": "Athlete's Tracksuit"
+    },
+    {
+      "id": "authors-coat",
+      "name": "Author's Coat"
+    },
+    {
+      "id": "authors-mantle",
+      "name": "Author's Mantle"
+    },
+    {
+      "id": "autumn-cloak",
+      "name": "Autumn Cloak"
+    },
+    {
+      "id": "autumn-leaf-crown",
+      "name": "Autumn Leaf Crown"
+    },
+    {
+      "id": "avocado-costume",
+      "name": "Avocado Costume"
+    },
+    {
+      "id": "bakers-apron",
+      "name": "Baker's Apron"
+    },
+    {
+      "id": "bakers-coat",
+      "name": "Baker's Coat"
+    },
+    {
+      "id": "bakers-hat",
+      "name": "Baker's Hat"
+    },
+    {
+      "id": "balanced-stance-shoes",
+      "name": "Balanced Stance Shoes"
+    },
+    {
+      "id": "bamboo-staff",
+      "name": "Bamboo Staff"
+    },
+    {
+      "id": "banana-suit",
+      "name": "Banana Suit"
+    },
+    {
+      "id": "battle-axe",
+      "name": "Battle Axe"
+    },
+    {
+      "id": "bear-costume",
+      "name": "Bear Costume"
+    },
+    {
+      "id": "bearskin-mantle",
+      "name": "Bearskin Mantle"
+    },
+    {
+      "id": "bee-costume",
+      "name": "Bee Costume"
+    },
+    {
+      "id": "belt-of-the-steadfast",
+      "name": "Belt of the Steadfast"
+    },
+    {
+      "id": "berserkers-armor",
+      "name": "Berserker's Armor"
+    },
+    {
+      "id": "berserkers-boots",
+      "name": "Berserker's Boots"
+    },
+    {
+      "id": "berserkers-bracers",
+      "name": "Berserker's Bracers"
+    },
+    {
+      "id": "berserkers-helm",
+      "name": "Berserker's Helm"
+    },
+    {
+      "id": "berserkers-shirt",
+      "name": "Berserker's Shirt"
+    },
+    {
+      "id": "bilingual-lexicon",
+      "name": "Bilingual Lexicon"
+    },
+    {
+      "id": "birch-wand",
+      "name": "Birch Wand"
+    },
+    {
+      "id": "blacksmiths-apron",
+      "name": "Blacksmith's Apron"
+    },
+    {
+      "id": "blacksmiths-gloves",
+      "name": "Blacksmith's Gloves"
+    },
+    {
+      "id": "blacksmiths-hammer",
+      "name": "Blacksmith's Hammer"
+    },
+    {
+      "id": "blank-scroll",
+      "name": "Blank Scroll"
+    },
+    {
+      "id": "book-of-questions",
+      "name": "Book of Questions"
+    },
+    {
+      "id": "book-of-verses",
+      "name": "Book of Verses"
+    },
+    {
+      "id": "boots-of-the-marathoner",
+      "name": "Boots of the Marathoner"
+    },
+    {
+      "id": "bow-tie",
+      "name": "Bow Tie"
+    },
+    {
+      "id": "boxing-gloves",
+      "name": "Boxing Gloves"
+    },
+    {
+      "id": "bronze-sword",
+      "name": "Bronze Sword"
+    },
+    {
+      "id": "business-shirt",
+      "name": "Business Shirt"
+    },
+    {
+      "id": "butterfly-wings",
+      "name": "Butterfly Wings"
+    },
+    {
+      "id": "canvas-trousers",
+      "name": "Canvas Trousers"
+    },
+    {
+      "id": "captains-coat",
+      "name": "Captain's Coat"
+    },
+    {
+      "id": "cardboard-armor",
+      "name": "Cardboard Armor"
+    },
+    {
+      "id": "cardboard-crown",
+      "name": "Cardboard Crown"
+    },
+    {
+      "id": "carpenters-apron",
+      "name": "Carpenter's Apron"
+    },
+    {
+      "id": "carpenters-hammer",
+      "name": "Carpenter's Hammer"
+    },
+    {
+      "id": "carrot-costume",
+      "name": "Carrot Costume"
+    },
+    {
+      "id": "cat-ears",
+      "name": "Cat Ears"
+    },
+    {
+      "id": "cat-tail",
+      "name": "Cat Tail"
+    },
+    {
+      "id": "celestial-amulet",
+      "name": "Celestial Amulet"
+    },
+    {
+      "id": "celestial-globe",
+      "name": "Celestial Globe"
+    },
+    {
+      "id": "celestial-monk-robe",
+      "name": "Celestial Monk Robe"
+    },
+    {
+      "id": "celestial-staff",
+      "name": "Celestial Staff"
+    },
+    {
+      "id": "celestial-wings",
+      "name": "Celestial Wings"
+    },
+    {
+      "id": "chainmail-hood",
+      "name": "Chainmail Hood"
+    },
+    {
+      "id": "chainmail-shirt",
+      "name": "Chainmail Shirt"
+    },
+    {
+      "id": "champions-gloves",
+      "name": "Champion's Gloves"
+    },
+    {
+      "id": "champions-mantle",
+      "name": "Champion's Mantle"
+    },
+    {
+      "id": "champions-medal",
+      "name": "Champion's Medal"
+    },
+    {
+      "id": "champions-tracksuit",
+      "name": "Champion's Tracksuit"
+    },
+    {
+      "id": "charcoal-pencil",
+      "name": "Charcoal Pencil"
+    },
+    {
+      "id": "chef-apron",
+      "name": "Chef Apron"
+    },
+    {
+      "id": "chefs-coat",
+      "name": "Chef's Coat"
+    },
+    {
+      "id": "chefs-hat",
+      "name": "Chef's Hat"
+    },
+    {
+      "id": "chefs-shoes",
+      "name": "Chef's Shoes"
+    },
+    {
+      "id": "chefs-trousers",
+      "name": "Chef's Trousers"
+    },
+    {
+      "id": "chicken-costume",
+      "name": "Chicken Costume"
+    },
+    {
+      "id": "claymore",
+      "name": "Claymore"
+    },
+    {
+      "id": "cloak-of-the-laureate",
+      "name": "Cloak of the Laureate"
+    },
+    {
+      "id": "clown-nose",
+      "name": "Clown Nose"
+    },
+    {
+      "id": "coin-purse",
+      "name": "Coin Purse"
+    },
+    {
+      "id": "colossus-helm",
+      "name": "Colossus Helm"
+    },
+    {
+      "id": "copper-bracelet",
+      "name": "Copper Bracelet"
+    },
+    {
+      "id": "copper-pan",
+      "name": "Copper Pan"
+    },
+    {
+      "id": "copper-potion-flask",
+      "name": "Copper Potion Flask"
+    },
+    {
+      "id": "copper-ring",
+      "name": "Copper Ring"
+    },
+    {
+      "id": "crown-of-eloquence",
+      "name": "Crown of Eloquence"
+    },
+    {
+      "id": "crown-of-nonsense",
+      "name": "Crown of Nonsense"
+    },
+    {
+      "id": "crown-of-wisdom",
+      "name": "Crown of Wisdom"
+    },
+    {
+      "id": "crown-of-the-ascendant",
+      "name": "Crown of the Ascendant"
+    },
+    {
+      "id": "crown-of-the-cosmos",
+      "name": "Crown of the Cosmos"
+    },
+    {
+      "id": "crown-of-the-enlightened",
+      "name": "Crown of the Enlightened"
+    },
+    {
+      "id": "crown-of-the-midlands",
+      "name": "Crown of the Midlands"
+    },
+    {
+      "id": "crystal-flask",
+      "name": "Crystal Flask"
+    },
+    {
+      "id": "crystal-staff",
+      "name": "Crystal Staff"
+    },
+    {
+      "id": "deer-antlers",
+      "name": "Deer Antlers"
+    },
+    {
+      "id": "diamond-necklace",
+      "name": "Diamond Necklace"
+    },
+    {
+      "id": "diamond-ring",
+      "name": "Diamond Ring"
+    },
+    {
+      "id": "diplomats-coat",
+      "name": "Diplomat's Coat"
+    },
+    {
+      "id": "diplomats-gloves",
+      "name": "Diplomat's Gloves"
+    },
+    {
+      "id": "dog-ears",
+      "name": "Dog Ears"
+    },
+    {
+      "id": "dog-tail",
+      "name": "Dog Tail"
+    },
+    {
+      "id": "dragon-costume",
+      "name": "Dragon Costume"
+    },
+    {
+      "id": "dragonblade",
+      "name": "Dragonblade"
+    },
+    {
+      "id": "dress-shoes",
+      "name": "Dress Shoes"
+    },
+    {
+      "id": "dress-trousers",
+      "name": "Dress Trousers"
+    },
+    {
+      "id": "duck-slippers",
+      "name": "Duck Slippers"
+    },
+    {
+      "id": "duelists-mantle",
+      "name": "Duelist's Mantle"
+    },
+    {
+      "id": "earthwardens-belt",
+      "name": "Earthwarden's Belt"
+    },
+    {
+      "id": "earthwardens-mantle",
+      "name": "Earthwarden's Mantle"
+    },
+    {
+      "id": "earthwardens-robe",
+      "name": "Earthwarden's Robe"
+    },
+    {
+      "id": "earthwardens-staff",
+      "name": "Earthwarden's Staff"
+    },
+    {
+      "id": "elven-bow",
+      "name": "Elven Bow"
+    },
+    {
+      "id": "emerald-crown",
+      "name": "Emerald Crown"
+    },
+    {
+      "id": "emerald-necklace",
+      "name": "Emerald Necklace"
+    },
+    {
+      "id": "empty-flask",
+      "name": "Empty Flask"
+    },
+    {
+      "id": "enchanted-grimoire",
+      "name": "Enchanted Grimoire"
+    },
+    {
+      "id": "encyclopedia",
+      "name": "Encyclopedia"
+    },
+    {
+      "id": "endurance-cloak",
+      "name": "Endurance Cloak"
+    },
+    {
+      "id": "endurance-tunic",
+      "name": "Endurance Tunic"
+    },
+    {
+      "id": "envoys-golden-seal",
+      "name": "Envoy's Golden Seal"
+    },
+    {
+      "id": "explorers-boots",
+      "name": "Explorer's Boots"
+    },
+    {
+      "id": "falconers-glove",
+      "name": "Falconer's Glove"
+    },
+    {
+      "id": "festive-hat",
+      "name": "Festive Hat"
+    },
+    {
+      "id": "festive-robe",
+      "name": "Festive Robe"
+    },
+    {
+      "id": "fighters-robe",
+      "name": "Fighter's Robe"
+    },
+    {
+      "id": "fishing-hat",
+      "name": "Fishing Hat"
+    },
+    {
+      "id": "fishing-rod",
+      "name": "Fishing Rod"
+    },
+    {
+      "id": "flanged-mace",
+      "name": "Flanged Mace"
+    },
+    {
+      "id": "flowing-silk-gi",
+      "name": "Flowing Silk Gi"
+    },
+    {
+      "id": "forest-bow",
+      "name": "Forest Bow"
+    },
+    {
+      "id": "formal-suit",
+      "name": "Formal Suit"
+    },
+    {
+      "id": "fountain-pen",
+      "name": "Fountain Pen"
+    },
+    {
+      "id": "fox-hood",
+      "name": "Fox Hood"
+    },
+    {
+      "id": "frog-hood",
+      "name": "Frog Hood"
+    },
+    {
+      "id": "gauntlets-of-the-unyielding",
+      "name": "Gauntlets of the Unyielding"
+    },
+    {
+      "id": "ghost-costume",
+      "name": "Ghost Costume"
+    },
+    {
+      "id": "giants-maul",
+      "name": "Giant's Maul"
+    },
+    {
+      "id": "glass-vial",
+      "name": "Glass Vial"
+    },
+    {
+      "id": "gold-bracelet",
+      "name": "Gold Bracelet"
+    },
+    {
+      "id": "gold-ring",
+      "name": "Gold Ring"
+    },
+    {
+      "id": "golden-circlet",
+      "name": "Golden Circlet"
+    },
+    {
+      "id": "golden-ladle",
+      "name": "Golden Ladle"
+    },
+    {
+      "id": "golden-lotus",
+      "name": "Golden Lotus"
+    },
+    {
+      "id": "golden-pendant",
+      "name": "Golden Pendant"
+    },
+    {
+      "id": "golden-quill",
+      "name": "Golden Quill"
+    },
+    {
+      "id": "golden-scepter",
+      "name": "Golden Scepter"
+    },
+    {
+      "id": "golden-spectacles",
+      "name": "Golden Spectacles"
+    },
+    {
+      "id": "grand-scholars-tome",
+      "name": "Grand Scholar's Tome"
+    },
+    {
+      "id": "grandmasters-sash",
+      "name": "Grandmaster's Sash"
+    },
+    {
+      "id": "great-axe",
+      "name": "Great Axe"
+    },
+    {
+      "id": "guardians-boots",
+      "name": "Guardian's Boots"
+    },
+    {
+      "id": "guardians-cape",
+      "name": "Guardian's Cape"
+    },
+    {
+      "id": "guardians-gauntlets",
+      "name": "Guardian's Gauntlets"
+    },
+    {
+      "id": "guardians-greaves",
+      "name": "Guardian's Greaves"
+    },
+    {
+      "id": "guardians-helm",
+      "name": "Guardian's Helm"
+    },
+    {
+      "id": "guardians-plate",
+      "name": "Guardian's Plate"
+    },
+    {
+      "id": "halo-of-serenity",
+      "name": "Halo of Serenity"
+    },
+    {
+      "id": "hammer-of-the-titan",
+      "name": "Hammer of the Titan"
+    },
+    {
+      "id": "hand-axe",
+      "name": "Hand Axe"
+    },
+    {
+      "id": "hat-of-the-spellmaster",
+      "name": "Hat of the Spellmaster"
+    },
+    {
+      "id": "helm-of-the-iron-will",
+      "name": "Helm of the Iron Will"
+    },
+    {
+      "id": "hunting-knife",
+      "name": "Hunting Knife"
+    },
+    {
+      "id": "imperial-robe",
+      "name": "Imperial Robe"
+    },
+    {
+      "id": "incense-censer",
+      "name": "Incense Censer"
+    },
+    {
+      "id": "ink-bottle",
+      "name": "Ink Bottle"
+    },
+    {
+      "id": "interpreters-robe",
+      "name": "Interpreter's Robe"
+    },
+    {
+      "id": "interpreters-scarf",
+      "name": "Interpreter's Scarf"
+    },
+    {
+      "id": "interpreters-vest",
+      "name": "Interpreter's Vest"
+    },
+    {
+      "id": "iron-buckler",
+      "name": "Iron Buckler"
+    },
+    {
+      "id": "iron-chestplate",
+      "name": "Iron Chestplate"
+    },
+    {
+      "id": "iron-dagger",
+      "name": "Iron Dagger"
+    },
+    {
+      "id": "iron-greaves",
+      "name": "Iron Greaves"
+    },
+    {
+      "id": "iron-hammer",
+      "name": "Iron Hammer"
+    },
+    {
+      "id": "iron-mace",
+      "name": "Iron Mace"
+    },
+    {
+      "id": "iron-shield",
+      "name": "Iron Shield"
+    },
+    {
+      "id": "iron-skillet",
+      "name": "Iron Skillet"
+    },
+    {
+      "id": "iron-sword",
+      "name": "Iron Sword"
+    },
+    {
+      "id": "jade-beads",
+      "name": "Jade Beads"
+    },
+    {
+      "id": "jesters-bell",
+      "name": "Jester's Bell"
+    },
+    {
+      "id": "jesters-costume",
+      "name": "Jester's Costume"
+    },
+    {
+      "id": "jesters-hat",
+      "name": "Jester's Hat"
+    },
+    {
+      "id": "jesters-shoes",
+      "name": "Jester's Shoes"
+    },
+    {
+      "id": "judo-gi",
+      "name": "Judo Gi"
+    },
+    {
+      "id": "karate-gi",
+      "name": "Karate Gi"
+    },
+    {
+      "id": "kickboxing-gloves",
+      "name": "Kickboxing Gloves"
+    },
+    {
+      "id": "kitchen-towel",
+      "name": "Kitchen Towel"
+    },
+    {
+      "id": "knight-helm",
+      "name": "Knight Helm"
+    },
+    {
+      "id": "knights-cape",
+      "name": "Knight's Cape"
+    },
+    {
+      "id": "kung-fu-uniform",
+      "name": "Kung Fu Uniform"
+    },
+    {
+      "id": "lab-coat",
+      "name": "Lab Coat"
+    },
+    {
+      "id": "laureates-wreath",
+      "name": "Laureate's Wreath"
+    },
+    {
+      "id": "laurel-wreath",
+      "name": "Laurel Wreath"
+    },
+    {
+      "id": "leather-armor",
+      "name": "Leather Armor"
+    },
+    {
+      "id": "leather-briefcase",
+      "name": "Leather Briefcase"
+    },
+    {
+      "id": "leather-helm",
+      "name": "Leather Helm"
+    },
+    {
+      "id": "leather-sandals",
+      "name": "Leather Sandals"
+    },
+    {
+      "id": "leather-satchel",
+      "name": "Leather Satchel"
+    },
+    {
+      "id": "leatherbound-book",
+      "name": "Leatherbound Book"
+    },
+    {
+      "id": "linen-mantle",
+      "name": "Linen Mantle"
+    },
+    {
+      "id": "linen-shirt",
+      "name": "Linen Shirt"
+    },
+    {
+      "id": "linen-trousers",
+      "name": "Linen Trousers"
+    },
+    {
+      "id": "linguists-notebook",
+      "name": "Linguist's Notebook"
+    },
+    {
+      "id": "linguists-satchel",
+      "name": "Linguist's Satchel"
+    },
+    {
+      "id": "linguists-shoes",
+      "name": "Linguist's Shoes"
+    },
+    {
+      "id": "longbow",
+      "name": "Longbow"
+    },
+    {
+      "id": "lotus-pendant",
+      "name": "Lotus Pendant"
+    },
+    {
+      "id": "lunar-crown",
+      "name": "Lunar Crown"
+    },
+    {
+      "id": "mantle-of-fortitude",
+      "name": "Mantle of Fortitude"
+    },
+    {
+      "id": "mantle-of-wisdom",
+      "name": "Mantle of Wisdom"
+    },
+    {
+      "id": "mantle-of-the-grand-scholar",
+      "name": "Mantle of the Grand Scholar"
+    },
+    {
+      "id": "mantle-of-the-mountain",
+      "name": "Mantle of the Mountain"
+    },
+    {
+      "id": "mantle-of-the-orator",
+      "name": "Mantle of the Orator"
+    },
+    {
+      "id": "mantle-of-the-polymath",
+      "name": "Mantle of the Polymath"
+    },
+    {
+      "id": "marathon-medal",
+      "name": "Marathon Medal"
+    },
+    {
+      "id": "marathon-shoes",
+      "name": "Marathon Shoes"
+    },
+    {
+      "id": "marble-scroll",
+      "name": "Marble Scroll"
+    },
+    {
+      "id": "martial-artists-shoes",
+      "name": "Martial Artist's Shoes"
+    },
+    {
+      "id": "martial-masters-gi",
+      "name": "Martial Master's Gi"
+    },
+    {
+      "id": "masons-apron",
+      "name": "Mason's Apron"
+    },
+    {
+      "id": "master-cape",
+      "name": "Master Cape"
+    },
+    {
+      "id": "masters-golden-circlet",
+      "name": "Master's Golden Circlet"
+    },
+    {
+      "id": "meditation-beads",
+      "name": "Meditation Beads"
+    },
+    {
+      "id": "meditation-sash",
+      "name": "Meditation Sash"
+    },
+    {
+      "id": "meditation-shawl",
+      "name": "Meditation Shawl"
+    },
+    {
+      "id": "merchants-cap",
+      "name": "Merchant's Cap"
+    },
+    {
+      "id": "merchants-shirt",
+      "name": "Merchant's Shirt"
+    },
+    {
+      "id": "merchants-shoes",
+      "name": "Merchant's Shoes"
+    },
+    {
+      "id": "merchants-trousers",
+      "name": "Merchant's Trousers"
+    },
+    {
+      "id": "merchants-waistcoat",
+      "name": "Merchant's Waistcoat"
+    },
+    {
+      "id": "monks-robe",
+      "name": "Monk's Robe"
+    },
+    {
+      "id": "monks-sash",
+      "name": "Monk's Sash"
+    },
+    {
+      "id": "moon-pendant",
+      "name": "Moon Pendant"
+    },
+    {
+      "id": "moonlight-cloak",
+      "name": "Moonlight Cloak"
+    },
+    {
+      "id": "moonstone-pendant",
+      "name": "Moonstone Pendant"
+    },
+    {
+      "id": "moonwood-bow",
+      "name": "Moonwood Bow"
+    },
+    {
+      "id": "morning-star",
+      "name": "Morning Star"
+    },
+    {
+      "id": "muay-thai-armbands",
+      "name": "Muay Thai Armbands"
+    },
+    {
+      "id": "muay-thai-shorts",
+      "name": "Muay Thai Shorts"
+    },
+    {
+      "id": "mushroom-hat",
+      "name": "Mushroom Hat"
+    },
+    {
+      "id": "necktie",
+      "name": "Necktie"
+    },
+    {
+      "id": "nobles-boots",
+      "name": "Noble's Boots"
+    },
+    {
+      "id": "nobles-gown",
+      "name": "Noble's Gown"
+    },
+    {
+      "id": "nobles-hat",
+      "name": "Noble's Hat"
+    },
+    {
+      "id": "nobles-tunic",
+      "name": "Noble's Tunic"
+    },
+    {
+      "id": "novice-monk-hood",
+      "name": "Novice Monk Hood"
+    },
+    {
+      "id": "novice-monk-robe",
+      "name": "Novice Monk Robe"
+    },
+    {
+      "id": "oak-staff",
+      "name": "Oak Staff"
+    },
+    {
+      "id": "obsidian-axe",
+      "name": "Obsidian Axe"
+    },
+    {
+      "id": "obsidian-blade",
+      "name": "Obsidian Blade"
+    },
+    {
+      "id": "olive-branch",
+      "name": "Olive Branch"
+    },
+    {
+      "id": "oracles-robe",
+      "name": "Oracle's Robe"
+    },
+    {
+      "id": "orators-cap",
+      "name": "Orator's Cap"
+    },
+    {
+      "id": "orators-sash",
+      "name": "Orator's Sash"
+    },
+    {
+      "id": "oven-mitts",
+      "name": "Oven Mitts"
+    },
+    {
+      "id": "oversized-spectacles",
+      "name": "Oversized Spectacles"
+    },
+    {
+      "id": "padded-coif",
+      "name": "Padded Coif"
+    },
+    {
+      "id": "padded-tunic",
+      "name": "Padded Tunic"
+    },
+    {
+      "id": "paintbrush",
+      "name": "Paintbrush"
+    },
+    {
+      "id": "painters-apron",
+      "name": "Painter's Apron"
+    },
+    {
+      "id": "painters-beret",
+      "name": "Painter's Beret"
+    },
+    {
+      "id": "pearl-necklace",
+      "name": "Pearl Necklace"
+    },
+    {
+      "id": "peasant-hat",
+      "name": "Peasant Hat"
+    },
+    {
+      "id": "peasant-shirt",
+      "name": "Peasant Shirt"
+    },
+    {
+      "id": "peasant-shoes",
+      "name": "Peasant Shoes"
+    },
+    {
+      "id": "peasant-trousers",
+      "name": "Peasant Trousers"
+    },
+    {
+      "id": "philosophers-robe",
+      "name": "Philosopher's Robe"
+    },
+    {
+      "id": "philosophers-sandals",
+      "name": "Philosopher's Sandals"
+    },
+    {
+      "id": "philosophers-staff",
+      "name": "Philosopher's Staff"
+    },
+    {
+      "id": "philosophers-stone",
+      "name": "Philosopher's Stone"
+    },
+    {
+      "id": "phoenix-wings",
+      "name": "Phoenix Wings"
+    },
+    {
+      "id": "phrasebook",
+      "name": "Phrasebook"
+    },
+    {
+      "id": "pillar-guardians-armor",
+      "name": "Pillar Guardian's Armor"
+    },
+    {
+      "id": "pirate-bandana",
+      "name": "Pirate Bandana"
+    },
+    {
+      "id": "pirate-coat",
+      "name": "Pirate Coat"
+    },
+    {
+      "id": "plague-doctor-mask",
+      "name": "Plague Doctor Mask"
+    },
+    {
+      "id": "plain-white-tunic",
+      "name": "Plain White Tunic"
+    },
+    {
+      "id": "pocket-book",
+      "name": "Pocket Book"
+    },
+    {
+      "id": "poets-beret",
+      "name": "Poet's Beret"
+    },
+    {
+      "id": "poets-coat",
+      "name": "Poet's Coat"
+    },
+    {
+      "id": "polyglots-cloak",
+      "name": "Polyglot's Cloak"
+    },
+    {
+      "id": "potato-costume",
+      "name": "Potato Costume"
+    },
+    {
+      "id": "potion-belt",
+      "name": "Potion Belt"
+    },
+    {
+      "id": "prayer-beads",
+      "name": "Prayer Beads"
+    },
+    {
+      "id": "professors-cap",
+      "name": "Professor's Cap"
+    },
+    {
+      "id": "professors-robe",
+      "name": "Professor's Robe"
+    },
+    {
+      "id": "protective-goggles",
+      "name": "Protective Goggles"
+    },
+    {
+      "id": "pumpkin-costume",
+      "name": "Pumpkin Costume"
+    },
+    {
+      "id": "pumpkin-head",
+      "name": "Pumpkin Head"
+    },
+    {
+      "id": "quill-of-the-laureate",
+      "name": "Quill of the Laureate"
+    },
+    {
+      "id": "rabbit-ears",
+      "name": "Rabbit Ears"
+    },
+    {
+      "id": "rangers-boots",
+      "name": "Ranger's Boots"
+    },
+    {
+      "id": "rangers-gloves",
+      "name": "Ranger's Gloves"
+    },
+    {
+      "id": "rapier",
+      "name": "Rapier"
+    },
+    {
+      "id": "reading-lantern",
+      "name": "Reading Lantern"
+    },
+    {
+      "id": "reading-spectacles",
+      "name": "Reading Spectacles"
+    },
+    {
+      "id": "recruits-vest",
+      "name": "Recruit's Vest"
+    },
+    {
+      "id": "recurve-bow",
+      "name": "Recurve Bow"
+    },
+    {
+      "id": "reinforced-belt",
+      "name": "Reinforced Belt"
+    },
+    {
+      "id": "reinforced-chainmail",
+      "name": "Reinforced Chainmail"
+    },
+    {
+      "id": "reinforced-tunic",
+      "name": "Reinforced Tunic"
+    },
+    {
+      "id": "robe-of-enlightenment",
+      "name": "Robe of Enlightenment"
+    },
+    {
+      "id": "robe-of-the-ascendant",
+      "name": "Robe of the Ascendant"
+    },
+    {
+      "id": "rolling-pin",
+      "name": "Rolling Pin"
+    },
+    {
+      "id": "rose-necklace",
+      "name": "Rose Necklace"
+    },
+    {
+      "id": "round-shield",
+      "name": "Round Shield"
+    },
+    {
+      "id": "royal-cape",
+      "name": "Royal Cape"
+    },
+    {
+      "id": "royal-chefs-coat",
+      "name": "Royal Chef's Coat"
+    },
+    {
+      "id": "royal-chefs-hat",
+      "name": "Royal Chef's Hat"
+    },
+    {
+      "id": "royal-crown",
+      "name": "Royal Crown"
+    },
+    {
+      "id": "royal-fools-costume",
+      "name": "Royal Fool's Costume"
+    },
+    {
+      "id": "royal-gloves",
+      "name": "Royal Gloves"
+    },
+    {
+      "id": "royal-knight-armor",
+      "name": "Royal Knight Armor"
+    },
+    {
+      "id": "royal-knight-helm",
+      "name": "Royal Knight Helm"
+    },
+    {
+      "id": "royal-mantle",
+      "name": "Royal Mantle"
+    },
+    {
+      "id": "royal-note",
+      "name": "Royal Note"
+    },
+    {
+      "id": "royal-robe",
+      "name": "Royal Robe"
+    },
+    {
+      "id": "royal-shield",
+      "name": "Royal Shield"
+    },
+    {
+      "id": "rubber-chicken",
+      "name": "Rubber Chicken"
+    },
+    {
+      "id": "ruby-crown",
+      "name": "Ruby Crown"
+    },
+    {
+      "id": "ruby-necklace",
+      "name": "Ruby Necklace"
+    },
+    {
+      "id": "runic-shield",
+      "name": "Runic Shield"
+    },
+    {
+      "id": "runic-sword",
+      "name": "Runic Sword"
+    },
+    {
+      "id": "runic-wand",
+      "name": "Runic Wand"
+    },
+    {
+      "id": "runners-cap",
+      "name": "Runner's Cap"
+    },
+    {
+      "id": "runners-vest",
+      "name": "Runner's Vest"
+    },
+    {
+      "id": "running-shoes",
+      "name": "Running Shoes"
+    },
+    {
+      "id": "running-shorts",
+      "name": "Running Shorts"
+    },
+    {
+      "id": "running-singlet",
+      "name": "Running Singlet"
+    },
+    {
+      "id": "sages-mantle",
+      "name": "Sage's Mantle"
+    },
+    {
+      "id": "sages-staff",
+      "name": "Sage's Staff"
+    },
+    {
+      "id": "sages-tome",
+      "name": "Sage's Tome"
+    },
+    {
+      "id": "sailors-boots",
+      "name": "Sailor's Boots"
+    },
+    {
+      "id": "sailors-cap",
+      "name": "Sailor's Cap"
+    },
+    {
+      "id": "sailors-shirt",
+      "name": "Sailor's Shirt"
+    },
+    {
+      "id": "sailors-trousers",
+      "name": "Sailor's Trousers"
+    },
+    {
+      "id": "sandals-of-the-windwalker",
+      "name": "Sandals of the Windwalker"
+    },
+    {
+      "id": "sapphire-crown",
+      "name": "Sapphire Crown"
+    },
+    {
+      "id": "sapphire-necklace",
+      "name": "Sapphire Necklace"
+    },
+    {
+      "id": "scepter-of-the-master-chef",
+      "name": "Scepter of the Master Chef"
+    },
+    {
+      "id": "scholar-robe",
+      "name": "Scholar Robe"
+    },
+    {
+      "id": "scholars-cap",
+      "name": "Scholar's Cap"
+    },
+    {
+      "id": "scholars-mantle",
+      "name": "Scholar's Mantle"
+    },
+    {
+      "id": "scholars-satchel",
+      "name": "Scholar's Satchel"
+    },
+    {
+      "id": "scholars-shirt",
+      "name": "Scholar's Shirt"
+    },
+    {
+      "id": "scholars-shoes",
+      "name": "Scholar's Shoes"
+    },
+    {
+      "id": "scholars-trousers",
+      "name": "Scholar's Trousers"
+    },
+    {
+      "id": "scribes-cap",
+      "name": "Scribe's Cap"
+    },
+    {
+      "id": "scribes-robe",
+      "name": "Scribe's Robe"
+    },
+    {
+      "id": "scribes-satchel",
+      "name": "Scribe's Satchel"
+    },
+    {
+      "id": "sculptors-chisel",
+      "name": "Sculptor's Chisel"
+    },
+    {
+      "id": "sentinels-boots",
+      "name": "Sentinel's Boots"
+    },
+    {
+      "id": "sentinels-gloves",
+      "name": "Sentinel's Gloves"
+    },
+    {
+      "id": "sentinels-greaves",
+      "name": "Sentinel's Greaves"
+    },
+    {
+      "id": "sentinels-helm",
+      "name": "Sentinel's Helm"
+    },
+    {
+      "id": "sentinels-plate",
+      "name": "Sentinel's Plate"
+    },
+    {
+      "id": "shield-of-the-shieldmaster",
+      "name": "Shield of the Shieldmaster"
+    },
+    {
+      "id": "shortbow",
+      "name": "Shortbow"
+    },
+    {
+      "id": "shortsword",
+      "name": "Shortsword"
+    },
+    {
+      "id": "silk-scarf",
+      "name": "Silk Scarf"
+    },
+    {
+      "id": "silk-shirt",
+      "name": "Silk Shirt"
+    },
+    {
+      "id": "silk-trousers",
+      "name": "Silk Trousers"
+    },
+    {
+      "id": "silver-bracelet",
+      "name": "Silver Bracelet"
+    },
+    {
+      "id": "silver-circlet",
+      "name": "Silver Circlet"
+    },
+    {
+      "id": "silver-ladle",
+      "name": "Silver Ladle"
+    },
+    {
+      "id": "silver-pen",
+      "name": "Silver Pen"
+    },
+    {
+      "id": "silver-pendant",
+      "name": "Silver Pendant"
+    },
+    {
+      "id": "silver-ring",
+      "name": "Silver Ring"
+    },
+    {
+      "id": "silver-scepter",
+      "name": "Silver Scepter"
+    },
+    {
+      "id": "silver-shield",
+      "name": "Silver Shield"
+    },
+    {
+      "id": "silver-sword",
+      "name": "Silver Sword"
+    },
+    {
+      "id": "silverwood-bow",
+      "name": "Silverwood Bow"
+    },
+    {
+      "id": "simple-bracers",
+      "name": "Simple Bracers"
+    },
+    {
+      "id": "simple-monk-sandals",
+      "name": "Simple Monk Sandals"
+    },
+    {
+      "id": "simple-sandals",
+      "name": "Simple Sandals"
+    },
+    {
+      "id": "skeleton-costume",
+      "name": "Skeleton Costume"
+    },
+    {
+      "id": "snowman-costume",
+      "name": "Snowman Costume"
+    },
+    {
+      "id": "socratic-mantle",
+      "name": "Socratic Mantle"
+    },
+    {
+      "id": "solar-crown",
+      "name": "Solar Crown"
+    },
+    {
+      "id": "sorcerers-hat",
+      "name": "Sorcerer's Hat"
+    },
+    {
+      "id": "sorcerers-robe",
+      "name": "Sorcerer's Robe"
+    },
+    {
+      "id": "spellbook",
+      "name": "Spellbook"
+    },
+    {
+      "id": "spring-flower-crown",
+      "name": "Spring Flower Crown"
+    },
+    {
+      "id": "spring-tunic",
+      "name": "Spring Tunic"
+    },
+    {
+      "id": "springwater",
+      "name": "Springwater"
+    },
+    {
+      "id": "staff-of-transmutation",
+      "name": "Staff of Transmutation"
+    },
+    {
+      "id": "staff-of-the-philosopher",
+      "name": "Staff of the Philosopher"
+    },
+    {
+      "id": "staff-of-the-spellmaster",
+      "name": "Staff of the Spellmaster"
+    },
+    {
+      "id": "star-pendant",
+      "name": "Star Pendant"
+    },
+    {
+      "id": "starlight-hood",
+      "name": "Starlight Hood"
+    },
+    {
+      "id": "starlight-robe",
+      "name": "Starlight Robe"
+    },
+    {
+      "id": "steel-battle-axe",
+      "name": "Steel Battle Axe"
+    },
+    {
+      "id": "steel-chestplate",
+      "name": "Steel Chestplate"
+    },
+    {
+      "id": "steel-longsword",
+      "name": "Steel Longsword"
+    },
+    {
+      "id": "steel-sabatons",
+      "name": "Steel Sabatons"
+    },
+    {
+      "id": "steel-shield",
+      "name": "Steel Shield"
+    },
+    {
+      "id": "steel-sword",
+      "name": "Steel Sword"
+    },
+    {
+      "id": "stoics-cloak",
+      "name": "Stoic's Cloak"
+    },
+    {
+      "id": "stone-hammer",
+      "name": "Stone Hammer"
+    },
+    {
+      "id": "stonekeepers-boots",
+      "name": "Stonekeeper's Boots"
+    },
+    {
+      "id": "stonekeepers-helm",
+      "name": "Stonekeeper's Helm"
+    },
+    {
+      "id": "stonekeepers-plate",
+      "name": "Stonekeeper's Plate"
+    },
+    {
+      "id": "summer-sandals",
+      "name": "Summer Sandals"
+    },
+    {
+      "id": "summer-straw-hat",
+      "name": "Summer Straw Hat"
+    },
+    {
+      "id": "sun-pendant",
+      "name": "Sun Pendant"
+    },
+    {
+      "id": "sunfire-cloak",
+      "name": "Sunfire Cloak"
+    },
+    {
+      "id": "sunflower-hat",
+      "name": "Sunflower Hat"
+    },
+    {
+      "id": "sunstone-pendant",
+      "name": "Sunstone Pendant"
+    },
+    {
+      "id": "sword-of-the-swordmaster",
+      "name": "Sword of the Swordmaster"
+    },
+    {
+      "id": "swordsmans-boots",
+      "name": "Swordsman's Boots"
+    },
+    {
+      "id": "swordsmans-coat",
+      "name": "Swordsman's Coat"
+    },
+    {
+      "id": "swordsmans-gloves",
+      "name": "Swordsman's Gloves"
+    },
+    {
+      "id": "swordsmans-shirt",
+      "name": "Swordsman's Shirt"
+    },
+    {
+      "id": "taekwondo-uniform",
+      "name": "Taekwondo Uniform"
+    },
+    {
+      "id": "tailors-measuring-tape",
+      "name": "Tailor's Measuring Tape"
+    },
+    {
+      "id": "tailors-scissors",
+      "name": "Tailor's Scissors"
+    },
+    {
+      "id": "tailors-vest",
+      "name": "Tailor's Vest"
+    },
+    {
+      "id": "temple-guardian-robe",
+      "name": "Temple Guardian Robe"
+    },
+    {
+      "id": "temple-guardian-staff",
+      "name": "Temple Guardian Staff"
+    },
+    {
+      "id": "thinkers-hood",
+      "name": "Thinker's Hood"
+    },
+    {
+      "id": "titans-armor",
+      "name": "Titan's Armor"
+    },
+    {
+      "id": "titans-hammer",
+      "name": "Titan's Hammer"
+    },
+    {
+      "id": "tome-of-many-tongues",
+      "name": "Tome of Many Tongues"
+    },
+    {
+      "id": "tower-shield",
+      "name": "Tower Shield"
+    },
+    {
+      "id": "track-jacket",
+      "name": "Track Jacket"
+    },
+    {
+      "id": "track-trousers",
+      "name": "Track Trousers"
+    },
+    {
+      "id": "trail-running-shoes",
+      "name": "Trail Running Shoes"
+    },
+    {
+      "id": "training-grip-gloves",
+      "name": "Training Grip Gloves"
+    },
+    {
+      "id": "training-hammer",
+      "name": "Training Hammer"
+    },
+    {
+      "id": "training-hand-wraps",
+      "name": "Training Hand Wraps"
+    },
+    {
+      "id": "training-saber",
+      "name": "Training Saber"
+    },
+    {
+      "id": "training-sandals",
+      "name": "Training Sandals"
+    },
+    {
+      "id": "training-sash",
+      "name": "Training Sash"
+    },
+    {
+      "id": "training-sash-belt",
+      "name": "Training Sash Belt"
+    },
+    {
+      "id": "training-waistcoat",
+      "name": "Training Waistcoat"
+    },
+    {
+      "id": "translators-tome",
+      "name": "Translator's Tome"
+    },
+    {
+      "id": "transmuters-mantle",
+      "name": "Transmuter's Mantle"
+    },
+    {
+      "id": "transmuters-mask",
+      "name": "Transmuter's Mask"
+    },
+    {
+      "id": "travelers-cloak",
+      "name": "Traveler's Cloak"
+    },
+    {
+      "id": "travelers-tunic",
+      "name": "Traveler's Tunic"
+    },
+    {
+      "id": "traveling-backpack",
+      "name": "Traveling Backpack"
+    },
+    {
+      "id": "tricorn-hat",
+      "name": "Tricorn Hat"
+    },
+    {
+      "id": "unbroken-sentinels-armor",
+      "name": "Unbroken Sentinel's Armor"
+    },
+    {
+      "id": "velvet-blazer",
+      "name": "Velvet Blazer"
+    },
+    {
+      "id": "velvet-cape",
+      "name": "Velvet Cape"
+    },
+    {
+      "id": "velvet-slippers",
+      "name": "Velvet Slippers"
+    },
+    {
+      "id": "veteran-adventurers-cloak",
+      "name": "Veteran Adventurer's Cloak"
+    },
+    {
+      "id": "void-mantle",
+      "name": "Void Mantle"
+    },
+    {
+      "id": "walking-boots",
+      "name": "Walking Boots"
+    },
+    {
+      "id": "walking-staff",
+      "name": "Walking Staff"
+    },
+    {
+      "id": "wanderers-hood",
+      "name": "Wanderer's Hood"
+    },
+    {
+      "id": "warhammer",
+      "name": "Warhammer"
+    },
+    {
+      "id": "wax-tablet",
+      "name": "Wax Tablet"
+    },
+    {
+      "id": "weightlifting-belt",
+      "name": "Weightlifting Belt"
+    },
+    {
+      "id": "wildwardens-bracers",
+      "name": "Wildwarden's Bracers"
+    },
+    {
+      "id": "windrunners-attire",
+      "name": "Windrunner's Attire"
+    },
+    {
+      "id": "windwalkers-robe",
+      "name": "Windwalker's Robe"
+    },
+    {
+      "id": "windwalkers-staff",
+      "name": "Windwalker's Staff"
+    },
+    {
+      "id": "winter-coat",
+      "name": "Winter Coat"
+    },
+    {
+      "id": "winter-crown",
+      "name": "Winter Crown"
+    },
+    {
+      "id": "winter-mittens",
+      "name": "Winter Mittens"
+    },
+    {
+      "id": "witch-hat",
+      "name": "Witch Hat"
+    },
+    {
+      "id": "wizard-boots",
+      "name": "Wizard Boots"
+    },
+    {
+      "id": "wizard-hat",
+      "name": "Wizard Hat"
+    },
+    {
+      "id": "wizard-robe",
+      "name": "Wizard Robe"
+    },
+    {
+      "id": "wizards-satchel",
+      "name": "Wizard's Satchel"
+    },
+    {
+      "id": "wolf-hood",
+      "name": "Wolf Hood"
+    },
+    {
+      "id": "woodcutters-axe",
+      "name": "Woodcutter's Axe"
+    },
+    {
+      "id": "wooden-buckler",
+      "name": "Wooden Buckler"
+    },
+    {
+      "id": "wooden-club",
+      "name": "Wooden Club"
+    },
+    {
+      "id": "wooden-mallet",
+      "name": "Wooden Mallet"
+    },
+    {
+      "id": "wooden-pencil",
+      "name": "Wooden Pencil"
+    },
+    {
+      "id": "wooden-pendant",
+      "name": "Wooden Pendant"
+    },
+    {
+      "id": "wooden-quiver",
+      "name": "Wooden Quiver"
+    },
+    {
+      "id": "wooden-shield",
+      "name": "Wooden Shield"
+    },
+    {
+      "id": "wooden-spatula",
+      "name": "Wooden Spatula"
+    },
+    {
+      "id": "wooden-spoon",
+      "name": "Wooden Spoon"
+    },
+    {
+      "id": "wooden-sword",
+      "name": "Wooden Sword"
+    },
+    {
+      "id": "wooden-toy-sword",
+      "name": "Wooden Toy Sword"
+    },
+    {
+      "id": "woolen-scarf",
+      "name": "Woolen Scarf"
+    },
+    {
+      "id": "writers-notebook",
+      "name": "Writer's Notebook"
+    },
+    {
+      "id": "writers-quill",
+      "name": "Writer's Quill"
     }
   ],
   "deeds": [
