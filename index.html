@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0d0a0e" />
-  <meta name="description" content="Field Companion – inventory companion for the Gamify RPG." />
+  <meta name="description" content="Field Companion – inventory companion for the Skillcraft RPG." />
   <title>Field Companion</title>
 
   <!-- PWA manifest -->
-  <link rel="manifest" href="manifest.json" />
+  <link rel="manifest" href="manifest.json" crossorigin="use-credentials" />
 
   <!-- Apple PWA meta -->
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -30,8 +30,8 @@
     <header id="top-bar">
       <span id="top-bar-title">Field Companion</span>
       <div id="top-bar-actions">
-        <button id="btn-export" class="icon-btn" title="Export backup">&#x1F4BE;</button>
-        <button id="btn-import-trigger" class="icon-btn" title="Import backup">&#x1F4C2;</button>
+        <button id="btn-export" aria-label="Export backup" class="icon-btn" title="Export backup">&#x1F4BE;</button>
+        <button id="btn-import-trigger" aria-label="Import backup" class="icon-btn" title="Import backup">&#x1F4C2;</button>
         <input type="file" id="import-file-input" accept=".json" style="display:none" />
       </div>
     </header>
@@ -43,17 +43,40 @@
       <section id="screen-backpack" class="screen active">
         <h2 class="screen-title">Backpack</h2>
         <div id="backpack-toolbar">
-          <button id="btn-reward-myself" class="action-btn reward-action-btn">&#x1F451; Reward Myself</button>
+          <button id="btn-reward-myself" class="action-btn reward-action-btn">+ Record deed or chore</button>
         </div>
+        <p class="field-intro">Your Skillcraft inventory on the go. Add stock here and remove the same amount on your desktop. Transfers are manual.</p>
+        <section class="companion-panel" aria-labelledby="leisure-title">
+          <h3 id="leisure-title">Leisure time</h3><output id="leisure-clock" role="timer">00:00</output>
+          <p id="leisure-status">Turn an Hourglass for ten minutes.</p>
+          <div class="timer-actions"><button class="action-btn" id="leisure-pause">Pause</button><button class="action-btn" id="leisure-end">End session</button></div>
+          <small>Countdown survives closing the app. Reopen to see completion; background alarms are unavailable.</small>
+        </section>
+
+        <label class="form-label">Find carried items<input id="inventory-search" type="search" class="form-input" placeholder="Search your backpack"></label>
         <div id="backpack-grid" class="item-grid">
           <!-- Item slots are injected by app.js -->
         </div>
       </section>
 
+      <section id="screen-deeds" class="screen"><h2 class="screen-title">Deeds &amp; chores</h2>
+        <form id="deed-form" class="companion-panel">
+          <h3>Deeds &amp; chores</h3>
+          <p>Record each completed occurrence once. Check it off in Field Log after rewarding yourself on your desktop.</p>
+          <label class="form-label">Completed action<select id="deed-action" class="form-input" required></select></label>
+          <label class="form-label">Date<input id="deed-date" class="form-input" type="date" required></label>
+          <label class="form-label">Details (optional)<textarea id="deed-notes" class="form-input" rows="2" maxlength="2000"></textarea></label>
+          <label class="check-label"><input id="deed-unique" type="checkbox" required> This occurrence has not already received a quest or deed reward.</label>
+          <label class="check-label"><input id="deed-decline" type="checkbox"> Record without gold</label>
+          <p class="field-intro">Field rolls use Skillcraft’s 5–50 GP distribution. Gold stays pending, outside your backpack. Skillcraft rolls independently when you record the deed there; use its actual payout.</p>
+          <button type="submit" class="use-btn">Record completed action</button>
+        </form>
+      </section>
+
       <!-- ── SCREEN: JOURNAL ── -->
       <section id="screen-journal" class="screen">
         <h2 class="screen-title">Field Log</h2>
-        <p class="field-intro">Record what you do away from your desk. Check entries off after adding them to Gamify.</p>
+        <p class="field-intro">Record what you do away from your desk. Check entries off after adding them to Skillcraft.</p>
         <div id="field-summary" class="field-summary" aria-live="polite"></div>
         <div id="journal-toolbar">
           <button id="btn-log-activity" class="action-btn">+ Log Activity</button>
@@ -70,7 +93,8 @@
 
       <!-- ── SCREEN: CATALOG / MANAGE ── -->
       <section id="screen-catalog" class="screen">
-        <h2 class="screen-title">Catalog</h2>
+        <h2 class="screen-title">Catalog &amp; transfers</h2><p class="field-intro">+ adds one transferred item; − returns one to your desk. Remove or restore matching stock manually in Skillcraft. Edit allows bulk quantities. Older items are retained with their quantities.</p>
+        <label class="form-label">Find any Skillcraft item<input id="catalog-search" type="search" class="form-input" placeholder="Search items or categories"></label>
         <div id="catalog-toolbar">
           <button id="btn-new-item" class="action-btn">+ New Item</button>
         </div>
@@ -89,6 +113,7 @@
         </span>
         <span class="nav-label">Backpack</span>
       </button>
+      <button class="nav-btn" data-screen="deeds"><span class="nav-icon">📖</span><span class="nav-label">Deeds</span></button>
       <button class="nav-btn" data-screen="journal">
         <span class="nav-icon nav-icon-image-wrap">
           <img src="assets/icons/journal.png" alt="Journal" class="nav-icon-image" />
@@ -109,7 +134,7 @@
       <button class="modal-close" id="activity-modal-close" aria-label="Close">&#x2715;</button>
       <h3 id="activity-modal-title" class="modal-title">Log Activity</h3>
       <form id="activity-form" autocomplete="off">
-        <label class="form-label">Gamify section
+        <label class="form-label">Skillcraft section
           <select id="activity-section" class="form-input">
             <option>Workouts</option><option>Fighting</option><option>Cardio</option>
             <option>Yoga</option><option>Reading</option><option>Alchemy</option><option>Other</option>
@@ -268,30 +293,8 @@
   <!-- ═══════════════════════════════════════════════════════════════
        MODAL: REWARD MYSELF
   ═══════════════════════════════════════════════════════════════ -->
-  <div id="reward-modal" class="modal-overlay hidden" role="dialog" aria-modal="true">
-    <div class="modal-card reward-card" id="reward-card">
-      <button class="modal-close" id="reward-modal-close" aria-label="Close">&#x2715;</button>
-      <h3 class="modal-title">Mystic Reward Chest</h3>
-      <p class="modal-desc">Let the runes decide your earned reward.</p>
-
-      <div class="chest-stage" id="chest-stage">
-        <div class="rune-ring" aria-hidden="true">&#x2727; &#x16A0; &#x16CB; &#x16A6; &#x16B1; &#x2727;</div>
-        <div class="reward-chest" id="reward-chest" role="img" aria-label="Treasure chest">&#x1F381;</div>
-        <div class="spark-layer" id="spark-layer" aria-hidden="true"></div>
-      </div>
-
-      <p id="reward-reel-text" class="reward-reel-text">Ready to roll the chest.</p>
-
-      <ul id="reward-reveal-list" class="reward-reveal-list"></ul>
-
-      <div class="reward-actions">
-        <button id="reward-roll-btn" class="use-btn">Roll Reward</button>
-        <button id="reward-claim-btn" class="action-btn reward-claim-btn hidden">Claim Rewards</button>
-      </div>
-    </div>
-  </div>
-
-
+  <script src="skillcraft-reference.js"></script>
   <script src="app.js"></script>
+  <script src="companion.js"></script>
 </body>
 </html>

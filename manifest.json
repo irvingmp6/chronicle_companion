@@ -1,7 +1,7 @@
 {
-  "name": "Field Companion",
+  "name": "Skillcraft Field Companion",
   "short_name": "Companion",
-  "description": "Inventory companion for the Gamify productivity RPG.",
+  "description": "Independent offline Skillcraft inventory and deeds tracker.",
   "start_url": ".",
   "display": "standalone",
   "orientation": "portrait",

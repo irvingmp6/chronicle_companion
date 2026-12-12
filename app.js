@@ -10,9 +10,9 @@
 const STORAGE_KEY = 'fc_state';
 
 // ── Violation sound path (shared across all items) ───────────────
-const VIOLATION_SOUND = 'assets/sounds/violation.mp3';
+const VIOLATION_SOUND = '';
 
-// ── Creature encounter definitions (mirrored from gamify) ────────
+// ── Creature encounter definitions (mirrored from skillcraft) ────────
 const CREATURE_ENCOUNTERS = [
   {
     key: 'easy',
@@ -40,20 +40,9 @@ const CREATURE_ENCOUNTERS = [
   },
 ];
 
-const REWARD_ROLL_LINES = [
-  'Runes hum in the dark...',
-  'The chest rattles with promise...',
-  'Ancient sigils ignite...',
-  'Fortune turns the gears...',
-  'The lock strains and glows...',
-];
-
 const GOLD_COINS_ID = 'gold-coins';
-const BACKPACK_EXCLUDED_IDS = new Set(['backpack', 'gold-piece']);
-const REWARD_RARE_IDS = new Set(['genie-lamp', 'time']);
-const REWARD_ROLL_DURATION_MS = 2200;
 
-// Names and units match Gamify's default Log Activities sections. Book titles
+// Names and units match Skillcraft's default Log Activities sections. Book titles
 // and any custom activity can also be entered directly.
 const FIELD_ACTIVITIES = {
   Workouts: ['Pushups', 'DB Press', 'Bench Press', 'Cable Flys', 'DB Flys', 'DB Curls', 'BB Curls', 'Hammer Curls', 'Standing BB Row', 'Cable Row', 'Reverse Cable Flys', 'Reverse DB Flys', 'Lat Pull Downs', 'Assisted Pull Ups', 'Cable Lateral Raises', 'BB Squat', 'Hip Thrusts', 'Leg Curls', "Farmer's Walks", 'Dead Hangs', 'BB Wrist Curls', 'Reverse BB Wrist Curls', 'Arm Wrestling Curls'],
@@ -68,288 +57,12 @@ const FIELD_UNITS = { Workouts: 'sets', Fighting: 'rounds', Cardio: 'miles', Yog
 
 // ── Default catalog ──────────────────────────────────────────────
 // These items are written to localStorage on first launch.
-// Icon filenames match gamify/image_assets/shop/ exactly.
+// Item definitions and local art mirror the bundled Skillcraft reference snapshot.
 const DEFAULT_CATALOG = [
-  // ── Potions ─────────────────────────────────────────────────────
-  {
-    id: 'weak-health-potion',
-    name: 'Weak Health Potion',
-    description: 'A crude but effective brew that mends minor wounds. Earned through diligent effort.',
-    icon: 'assets/icons/weak_health_potion.png',
-    sound: 'assets/sounds/potion.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You drink the Weak Health Potion. A warm tingle spreads through your body.',
-    violationMessage: 'You reached for a Weak Health Potion you had not earned. The transgression has been recorded.',
-    quantity: 0,
-  },
-  {
-    id: 'strong-health-potion',
-    name: 'Strong Health Potion',
-    description: 'A potent elixir that seals deep wounds and restores vigor. A hard-won reward.',
-    icon: 'assets/icons/strong_health_potion.png',
-    sound: 'assets/sounds/potion.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You drink the Strong Health Potion. Power surges through your veins.',
-    violationMessage: 'You reached for a Strong Health Potion you had not earned. The transgression has been recorded.',
-    quantity: 0,
-  },
-  {
-    id: 'elixir-of-boost',
-    name: 'Elixir of Boost',
-    description: 'A bright tonic that restores vitality and sharpens the mind.',
-    icon: 'assets/icons/elixir_of_boost.png',
-    sound: 'assets/sounds/potion.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You uncork the Elixir of Boost and drink it down. Energy rushes through you.',
-    violationMessage: 'You consumed an Elixir of Boost you had not earned. The Journal records your excess.',
-    quantity: 0,
-  },
-  {
-    id: 'fountain-of-youth-elixir',
-    name: 'Fountain of Youth Elixir',
-    description: 'A shimmering elixir of legendary rarity. Fully restores hydration and wards off dehydration.',
-    icon: 'assets/icons/fountain_of_youth_potion.png',
-    sound: 'assets/sounds/magic.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You drink the Fountain of Youth Elixir. Time itself seems to slow as youth floods back into your limbs.',
-    violationMessage: 'You drank the Fountain of Youth Elixir without earning it. Such greed has been recorded.',
-    quantity: 0,
-  },
-  // ── Teas ────────────────────────────────────────────────────────
-  {
-    id: 'green-tea',
-    name: 'Green Tea',
-    description: 'A calming brew that resolves the active hydration reminder.',
-    icon: 'assets/icons/green_tea.png',
-    sound: 'assets/sounds/tea.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You sip the Green Tea. The warmth settles your thoughts.',
-    violationMessage: 'You drank Green Tea you had not poured. The Journal takes note.',
-    quantity: 0,
-  },
-  {
-    id: 'herbal-tea',
-    name: 'Herbal Tea',
-    description: 'A gentle infusion that satisfies the active hydration reminder.',
-    icon: 'assets/icons/herbal_tea.png',
-    sound: 'assets/sounds/tea.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You sip the Herbal Tea. A gentle calm washes over you.',
-    violationMessage: 'You sipped Herbal Tea you had not earned. The Journal takes note.',
-    quantity: 0,
-  },
-  {
-    id: 'black-tea',
-    name: 'Black Tea',
-    description: 'A bold cup that satisfies the active hydration reminder with a richer taste.',
-    icon: 'assets/icons/black_tea.png',
-    sound: 'assets/sounds/tea.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You drink the Black Tea. The tannins bite, then settle warm and smooth.',
-    violationMessage: 'You drank Black Tea you had not earned. The Journal records it.',
-    quantity: 0,
-  },
-  // ── Drinks ──────────────────────────────────────────────────────
-  {
-    id: 'black-coffee',
-    name: 'Black Coffee',
-    description: 'A dangerous luxury that sharpens focus but comes with a cost.',
-    icon: 'assets/icons/black_coffee.png',
-    sound: 'assets/sounds/tea.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You drink the Black Coffee. Focus flares like lightning.',
-    violationMessage: 'You drank Black Coffee you had not earned. The Journal marks your overreach.',
-    quantity: 0,
-  },
-  {
-    id: 'ale',
-    name: 'Ale',
-    description: 'A rough tavern drink. A small indulgence earned after a hard day.',
-    icon: 'assets/icons/ale.png',
-    sound: 'assets/sounds/ale.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You raise the Ale and drink deep. The tavern roar fades into warmth.',
-    violationMessage: 'You drank Ale you had not earned. The barmaid eyes you with suspicion. Recorded.',
-    quantity: 0,
-  },
-  {
-    id: 'milk',
-    name: 'Milk',
-    description: 'A creamy drink that satisfies your current hydration reminder.',
-    icon: 'assets/icons/milk.png',
-    sound: 'assets/sounds/tea.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You drink the Milk. Simple and wholesome.',
-    violationMessage: 'You drank Milk you had not earned. The Journal records the indulgence.',
-    quantity: 0,
-  },
-  {
-    id: 'posset',
-    name: 'Posset',
-    description: 'A spiced dairy drink that satisfies the active hydration reminder.',
-    icon: 'assets/icons/posset.png',
-    sound: 'assets/sounds/tea.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You drink the Posset. Spice and warmth coat your throat.',
-    violationMessage: 'You consumed a Posset you had not earned. Recorded.',
-    quantity: 0,
-  },
-  {
-    id: 'flavored-water',
-    name: 'Flavored Water',
-    description: 'A light refreshment that satisfies the active hydration reminder.',
-    icon: 'assets/icons/flavored_water.png',
-    sound: 'assets/sounds/tea.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You drink the Flavored Water. Crisp and refreshing.',
-    violationMessage: 'You drank Flavored Water you had not earned. Recorded.',
-    quantity: 0,
-  },
-  {
-    id: 'sparkling-water',
-    name: 'Sparkling Water',
-    description: 'A bubbly refreshment that satisfies the active hydration reminder.',
-    icon: 'assets/icons/sparkling_water.png',
-    sound: 'assets/sounds/tea.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You drink the Sparkling Water. The bubbles are invigorating.',
-    violationMessage: 'You consumed Sparkling Water you had not earned. Recorded.',
-    quantity: 0,
-  },
-  {
-    id: 'fruit-juice',
-    name: 'Fruit Juice',
-    description: 'A fruity drink that can satisfy your current hydration reminder.',
-    icon: 'assets/icons/fruit_juice.png',
-    sound: 'assets/sounds/tea.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You drink the Fruit Juice. Sweet and bright.',
-    violationMessage: 'You drank Fruit Juice you had not earned. Recorded.',
-    quantity: 0,
-  },
-  {
-    id: 'sweet-beverage',
-    name: 'Sweet Beverage',
-    description: 'A sugary drink that satisfies thirst but costs vitality.',
-    icon: 'assets/icons/sweet_beverage.png',
-    sound: 'assets/sounds/ale.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You drink the Sweet Beverage. Delicious, but you sense the sugar coursing through you.',
-    violationMessage: 'You consumed a Sweet Beverage you had not earned. The Journal records the excess.',
-    quantity: 0,
-  },
-  {
-    id: 'sweet-fizzy-beverage',
-    name: 'Sweet Fizzy Beverage',
-    description: 'A sparkling sugary drink that satisfies thirst with an extra burst of fizz.',
-    icon: 'assets/icons/sweet_fizzy_beverage.png',
-    sound: 'assets/sounds/ale.mp3',
-    useVerb: 'Drink',
-    successMessage: 'You drink the Sweet Fizzy Beverage. The bubbles crackle as the sugar rush hits.',
-    violationMessage: 'You consumed a Sweet Fizzy Beverage you had not earned. The Journal marks the indulgence.',
-    quantity: 0,
-  },
-  // ── Food ────────────────────────────────────────────────────────
-  {
-    id: 'candy',
-    name: 'Candy',
-    description: 'A sweet treat. A small guilty pleasure earned through effort.',
-    icon: 'assets/icons/candy.png',
-    sound: 'assets/sounds/ale.mp3',
-    useVerb: 'Eat',
-    successMessage: 'You pop the Candy into your mouth. It melts sweetly.',
-    violationMessage: 'You ate Candy you had not earned. The Journal records the indulgence.',
-    quantity: 0,
-  },
-  {
-    id: 'small-pastry',
-    name: 'Small Pastry',
-    description: 'A modest baked treat. A small reward for a task completed.',
-    icon: 'assets/icons/small_pastry.png',
-    sound: 'assets/sounds/ale.mp3',
-    useVerb: 'Eat',
-    successMessage: 'You eat the Small Pastry. Flaky and satisfying.',
-    violationMessage: 'You ate a Small Pastry you had not earned. Recorded.',
-    quantity: 0,
-  },
-  {
-    id: 'large-pastry',
-    name: 'Large Pastry',
-    description: 'An indulgent baked good. A reward for significant effort.',
-    icon: 'assets/icons/large_pastry.png',
-    sound: 'assets/sounds/ale.mp3',
-    useVerb: 'Eat',
-    successMessage: 'You eat the Large Pastry. Rich and deeply satisfying.',
-    violationMessage: 'You consumed a Large Pastry you had not earned. The Journal records the transgression.',
-    quantity: 0,
-  },
-  {
-    id: 'unhealthy-meal',
-    name: 'Unhealthy Meal',
-    description: 'A decadent and regrettable meal. Consumed only when truly earned.',
-    icon: 'assets/icons/unhealthy_meal.png',
-    sound: 'assets/sounds/ale.mp3',
-    useVerb: 'Eat',
-    successMessage: 'You eat the Unhealthy Meal. It is glorious and terrible all at once.',
-    violationMessage: 'You ate an Unhealthy Meal you had not earned. The Journal records your lapse.',
-    quantity: 0,
-  },
-  // ── Special ──────────────────────────────────────────────────────
-  {
-    id: GOLD_COINS_ID,
-    name: 'Gold Coins',
-    description: 'A stacked coin pouch, tracked as one running total like classic RuneScape.',
-    icon: 'assets/icons/gold_coins.png',
-    sound: 'assets/sounds/magic.mp3',
-    useVerb: 'Spend',
-    successMessage: 'You spend 1 gold coin from your pouch.',
-    violationMessage: 'You tried to spend gold coins you had not earned. The Journal records the debt.',
-    quantity: 0,
-  },
-  {
-    id: 'diamond',
-    name: 'Diamond',
-    description: 'A precious gem of great value. Spend wisely in the bazaar.',
-    icon: 'assets/icons/diamond.png',
-    sound: 'assets/sounds/magic.mp3',
-    useVerb: 'Use',
-    successMessage: 'You spend the Diamond. Its brilliance lingers in your memory.',
-    violationMessage: 'You spent a Diamond you had not earned. The merchant is not pleased. Recorded.',
-    quantity: 0,
-  },
-  {
-    id: 'genie-lamp',
-    name: 'Genie Lamp',
-    description: 'An ancient brass lamp humming with trapped power. Use wisely — one wish granted.',
-    icon: 'assets/icons/genie_lamp.png',
-    sound: 'assets/sounds/magic.mp3',
-    useVerb: 'Rub',
-    successMessage: 'You rub the Genie Lamp. Smoke billows and a voice echoes — "Your wish is my command."',
-    violationMessage: 'You rubbed a Genie Lamp you had not obtained. The spirit within is not amused. Recorded.',
-    quantity: 0,
-  },
-  {
-    id: 'mystery-box',
-    name: 'Mystery Box',
-    description: 'A sealed crate of unknown contents. Fortune favors the bold.',
-    icon: 'assets/icons/mystery_box.png',
-    sound: 'assets/sounds/magic.mp3',
-    useVerb: 'Open',
-    successMessage: 'You open the Mystery Box. Something wondrous tumbles out.',
-    violationMessage: 'You opened a Mystery Box you had not earned. The Journal notes your impatience.',
-    quantity: 0,
-  },
-  {
-    id: 'time',
-    name: 'Leisure Time',
-    description: 'A measure of free time, earned and protected. Use it well.',
-    icon: 'assets/icons/time.png',
-    sound: 'assets/sounds/magic.mp3',
-    useVerb: 'Use',
-    successMessage: 'You spend the Leisure Time. A moment of rest, well earned.',
-    violationMessage: 'You spent Leisure Time you had not earned. The Journal records the idle hour.',
-    quantity: 0,
-  },
+  { id: GOLD_COINS_ID, name: 'Gold Pieces', description: 'Manually transferred GP.',
+    icon: 'assets/icons/gold_coins.png', useVerb: 'Spend', quantity: 0,
+    successMessage: 'Spent 1 GP.', violationMessage: 'No GP available.' },
+  ...SKILLCRAFT_REFERENCE.items,
 ];
 
 // ═══════════════════════════════════════════════════════════════
@@ -358,30 +71,24 @@ const DEFAULT_CATALOG = [
 
 function mergeCatalogDefaults(loadedState) {
   const normalized = loadedState && typeof loadedState === 'object' ? loadedState : {};
-
-  if (!Array.isArray(normalized.catalog)) {
-    normalized.catalog = structuredClone(DEFAULT_CATALOG);
-  } else {
-    normalized.catalog = normalized.catalog
-      .filter(item => item && item.id && !BACKPACK_EXCLUDED_IDS.has(item.id))
-      .map(item => ({
-        ...item,
-        icon: item.id === GOLD_COINS_ID ? 'assets/icons/gold_coins.png' : item.icon,
-        quantity: Math.max(0, parseInt(item.quantity, 10) || 0),
-      }));
-
-    const existingIds = new Set(normalized.catalog.map(item => item.id));
-    DEFAULT_CATALOG.forEach(defaultItem => {
-      if (!existingIds.has(defaultItem.id)) {
-        normalized.catalog.push(structuredClone(defaultItem));
-      }
-    });
+  const defaults = new Map(DEFAULT_CATALOG.map(item => [item.id, item]));
+  const seen = new Set();
+  const catalog = Array.isArray(normalized.catalog) ? normalized.catalog : [];
+  normalized.catalog = catalog.filter(item => item && typeof item.id === 'string' && !seen.has(item.id) && seen.add(item.id))
+    .map(item => ({ ...item, ...(defaults.get(item.id) || {}),
+      quantity: Number.isSafeInteger(Number(item.quantity)) && Number(item.quantity) >= 0 ? Number(item.quantity) : 0,
+      legacy: !defaults.has(item.id) }));
+  for (const item of DEFAULT_CATALOG) {
+    if (!seen.has(item.id)) normalized.catalog.push(structuredClone(item));
   }
-
-  if (!Array.isArray(normalized.journal)) {
-    normalized.journal = [];
-  }
-
+  normalized.journal = Array.isArray(normalized.journal)
+    ? normalized.journal.filter(entry => entry && typeof entry.id === 'string') : [];
+  const timer = normalized.leisure;
+  normalized.leisure = timer && ['running', 'paused', 'complete', 'ended'].includes(timer.status)
+    && Number.isFinite(timer.remainingMs) && timer.remainingMs >= 0
+    && (timer.status !== 'running' || Number.isFinite(timer.endAt)) ? timer : null;
+  normalized.lastWishAt = Number.isFinite(normalized.lastWishAt) ? normalized.lastWishAt : 0;
+  normalized.schemaVersion = 3;
   return normalized;
 }
 
@@ -468,65 +175,50 @@ function formatFieldDate(value) {
  */
 function useItem(itemId) {
   const item = state.catalog.find(i => i.id === itemId);
-  if (!item) return;
-
-  if (item.quantity > 0) {
-    // ── Success path ─────────────────────────────────────────
-    item.quantity -= 1;
-    playSound(item.sound);
-    addJournalEntry('item_used', item.name, item.successMessage);
-    saveState();
-    return { success: true, message: item.successMessage, icon: '✨' };
-  } else {
-    // ── Violation path ───────────────────────────────────────
-    playSound(VIOLATION_SOUND);
-    addJournalEntry('violation', item.name, item.violationMessage);
+  if (!item) return { success: false, message: 'Item unavailable.', icon: '⚠️' };
+  if (item.source === 'skillcraft' && item.category !== 'consumable') {
+    return { success: false, message: 'This is a carried possession. Use Catalog to transfer it back to your desk.', icon: '🎒' };
+  }
+  if (item.quantity < 1) {
     return { success: false, message: item.violationMessage, icon: '⚠️' };
   }
-}
-
-function getRewardWeight(item) {
-  if (!item) return 1;
-  if (item.id === GOLD_COINS_ID) return 8;
-  return REWARD_RARE_IDS.has(item.id) ? 1 : 4;
-}
-
-function drawRewardDrops() {
-  const pool = state.catalog.filter(item => item && item.id);
-  if (pool.length === 0) return [];
-
-  const roll = Math.random();
-  const dropCount = roll < 0.5 ? 1 : (roll < 0.85 ? 2 : 3);
-  const cappedCount = Math.min(dropCount, pool.length);
-
-  const remaining = [...pool];
-  const drops = [];
-
-  for (let i = 0; i < cappedCount; i += 1) {
-    const totalWeight = remaining.reduce((sum, item) => sum + getRewardWeight(item), 0);
-    let target = Math.random() * totalWeight;
-    let pickIndex = 0;
-
-    for (let j = 0; j < remaining.length; j += 1) {
-      target -= getRewardWeight(remaining[j]);
-      if (target <= 0) {
-        pickIndex = j;
-        break;
-      }
-    }
-
-    const picked = remaining.splice(pickIndex, 1)[0];
-    drops.push({
-      itemId: picked.id,
-      name: picked.name,
-      icon: picked.icon,
-      qty: picked.id === GOLD_COINS_ID
-        ? (Math.floor(Math.random() * 151) + 50)
-        : (Math.random() < 0.22 ? 2 : 1),
-    });
+  if (item.brew && !confirm('Confirm you consumed this preparation in real life.')) {
+    return { success: false, message: 'Preparation kept in inventory.', icon: '🎒' };
   }
-
-  return drops;
+  const lamp = ['genie-lamp', 'cracked-genie-lamp'].includes(item.id);
+  if (lamp && Date.now() < state.lastWishAt + 7200000) {
+    return { success: false, message: 'Your next wish is available two hours after your last wish.', icon: '🪔' };
+  }
+  const before = structuredClone(state);
+  item.quantity -= 1;
+  let message = item.successMessage || `${item.useVerb}: ${item.name}.`;
+  if (item.id === 'hourglass') {
+    const remaining = leisureRemaining();
+    const paused = state.leisure?.status === 'paused';
+    state.leisure = { status: paused ? 'paused' : 'running', remainingMs: remaining + 600000,
+      endAt: paused ? null : Date.now() + remaining + 600000 };
+    message = 'Hourglass turned. Ten minutes added to your leisure time.';
+  }
+  if (lamp) {
+    state.lastWishAt = Date.now();
+    const heartLost = item.id === 'cracked-genie-lamp' && randomTicket(4) === 0;
+    item.feedbackArt = `assets/skillcraft/art/genie/${heartLost ? 'heart-loss-v1' : 'wish-granted-v1'}.png`;
+    message = heartLost ? 'The cracked lamp takes one heart. Note this outcome for your desktop record.'
+      : 'Smoke rises. Your symbolic wish is granted.';
+  }
+  const effects = item.effects || {};
+  if (effects.health_to_max) message += ' Restores full health.';
+  else if (effects.health_restore) message += ` Restores ${effects.health_restore} heart(s).`;
+  if (effects.hydration_to_max) message += ' Restores full hydration.';
+  else if (effects.hydration_restore) message += ` Restores ${effects.hydration_restore} drop(s).`;
+  if (effects.alcoholic) message += ' Skillcraft removes one hydration drop when Survival Mode is active.';
+  if (item.brew && item.blessing && item.blessing !== 'No blessings') message += ` Blessing: ${item.blessing}.`;
+  state.journal.unshift({ id: crypto.randomUUID(), type: 'item_used', itemName: item.name,
+    message, status: 'processed', timestamp: new Date().toISOString(), companionOnly: true });
+  try { saveState(); } catch (error) { state = before; throw error; }
+  feedbackTone(item.useVerb);
+  renderLeisure();
+  return { success: true, message, icon: (lamp ? item.feedbackArt : item.icon) || '✨', animation: item.animation || (lamp ? 'rubbing' : 'eating') };
 }
 
 // ═══════════════════════════════════════════════════════════════
@@ -571,7 +263,7 @@ function formatTimestamp(iso) {
 //  SCREEN NAVIGATION
 // ═══════════════════════════════════════════════════════════════
 
-const SCREENS = ['backpack', 'journal', 'catalog'];
+const SCREENS = ['backpack', 'deeds', 'journal', 'catalog'];
 
 function showScreen(name) {
   SCREENS.forEach(s => {
@@ -607,6 +299,8 @@ function openItemModal(item) {
   document.getElementById('item-modal-qty').textContent  = item.quantity;
   document.getElementById('item-modal-use-btn').textContent = item.useVerb || 'Use';
   document.getElementById('item-modal-use-btn').dataset.id = item.id;
+  document.getElementById('item-modal-use-btn').disabled = item.quantity < 1 ||
+    (item.source === 'skillcraft' && item.category !== 'consumable');
 
   itemModal.classList.remove('hidden');
 }
@@ -623,6 +317,7 @@ document.getElementById('item-modal-use-btn').addEventListener('click', e => {
   const result = useItem(id);
   closeItemModal();
   openResultModal(result.icon, result.message);
+  showUseFeedback(result);
   renderBackpack();  // refresh quantity badges
 });
 
@@ -662,8 +357,12 @@ function openEditorModal(item) {
   document.getElementById('ef-violation').value = item ? item.violationMessage : '';
   document.getElementById('ef-qty').value     = item ? item.quantity      : 0;
 
-  // Hide delete button for new items
-  editorDeleteBtn.style.display = item ? 'block' : 'none';
+  const referenceItem = item && (item.source === 'skillcraft' || item.id === GOLD_COINS_ID);
+  for (const id of ['ef-name', 'ef-desc', 'ef-icon', 'ef-sound', 'ef-verb', 'ef-success', 'ef-violation']) {
+    document.getElementById(id).readOnly = Boolean(referenceItem);
+  }
+  document.getElementById('editor-modal-title').textContent = referenceItem ? 'Transfer quantity' : (item ? 'Edit Item' : 'New Item');
+  editorDeleteBtn.style.display = item && !referenceItem ? 'block' : 'none';
 
   editorModal.classList.remove('hidden');
 }
@@ -692,12 +391,12 @@ editorForm.addEventListener('submit', e => {
       item.useVerb          = document.getElementById('ef-verb').value.trim() || 'Use';
       item.successMessage   = document.getElementById('ef-success').value.trim();
       item.violationMessage = document.getElementById('ef-violation').value.trim();
-      item.quantity         = Math.max(0, parseInt(document.getElementById('ef-qty').value, 10) || 0);
+      adjustStock(item.id, Math.max(0, parseInt(document.getElementById('ef-qty').value, 10) || 0) - item.quantity);
     }
   } else {
     // Create new
     const newItem = {
-      id: 'item-' + Date.now(),
+      id: 'item-' + crypto.randomUUID(),
       name,
       description:      document.getElementById('ef-desc').value.trim(),
       icon:             document.getElementById('ef-icon').value.trim(),
@@ -707,7 +406,10 @@ editorForm.addEventListener('submit', e => {
       violationMessage: document.getElementById('ef-violation').value.trim(),
       quantity: Math.max(0, parseInt(document.getElementById('ef-qty').value, 10) || 0),
     };
+    const quantity = newItem.quantity;
+    newItem.quantity = 0;
     state.catalog.push(newItem);
+    adjustStock(newItem.id, quantity);
   }
 
   saveState();
@@ -717,6 +419,7 @@ editorForm.addEventListener('submit', e => {
 
 editorDeleteBtn.addEventListener('click', () => {
   if (!_editingItemId) return;
+  if (state.catalog.find(i => i.id === _editingItemId)?.quantity > 0) { alert('Return or use the remaining stock before deleting this catalog entry.'); return; }
   if (!confirm('Delete this item from the catalog? This cannot be undone.')) return;
   state.catalog = state.catalog.filter(i => i.id !== _editingItemId);
   saveState();
@@ -733,9 +436,10 @@ function renderBackpack() {
   grid.innerHTML = '';
 
   const backpackItems = state.catalog.filter(item =>
-    item && item.id && !BACKPACK_EXCLUDED_IDS.has(item.id)
+    item && item.id && item.quantity > 0 && matchesSearch(item, 'inventory-search')
   );
 
+  if (!backpackItems.length) grid.textContent = 'Your backpack is empty or no items match. Add transferred supplies in Catalog.';
   backpackItems.forEach(item => {
     const slot = document.createElement('div');
     slot.className = 'item-slot' + (item.quantity === 0 ? ' depleted' : '');
@@ -761,6 +465,9 @@ function renderBackpack() {
       if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); handleActivate(); }
     });
 
+    const label = document.createElement('span');
+    label.className = 'slot-name'; label.textContent = item.name;
+    slot.appendChild(label);
     grid.appendChild(slot);
   });
 }
@@ -848,7 +555,7 @@ function renderJournal() {
   const today = localDateString();
   const todayCount = state.journal.filter(e => e.type === 'activity' && e.completedDate === today).length;
   document.getElementById('field-summary').textContent =
-    `${pending.length} to transfer · ${todayCount} activit${todayCount === 1 ? 'y' : 'ies'} logged today`;
+    `${pending.length} to reconcile · ${pending.filter(e => ['deed', 'chore'].includes(e.type)).length} deeds/chores · ${pending.filter(e => ['deed', 'chore'].includes(e.type)).reduce((total, e) => total + (e.rewardGp || 0), 0)} GP in field rolls · ${todayCount} activities today`;
 
   let entries = state.journal;
   if (_journalFilter === 'open') {
@@ -859,7 +566,7 @@ function renderJournal() {
     const empty = document.createElement('li');
     empty.className = 'journal-empty';
     empty.textContent = _journalFilter === 'open'
-      ? 'Nothing to transfer yet. Log an activity while you are away.'
+      ? 'Everything is checked off. Record a deed, chore, activity, or inventory transfer while away.'
       : 'No entries yet. Log your first activity.';
     list.appendChild(empty);
     return;
@@ -884,7 +591,9 @@ function renderJournal() {
       fight_victory: '⚔ Victory',
       fight_defeat:  '⚔ Defeat',
       reward_claimed: '🎁 Reward',
+      transfer: 'Manual transfer', leisure_complete: 'Leisure',
       activity: entry.section || 'Activity',
+      deed: 'Good deed', chore: 'Chore',
     };
     badge.textContent = TYPE_LABELS[entry.type] || entry.type;
 
@@ -910,7 +619,7 @@ function renderJournal() {
     if (entry.status === 'processed') {
       const transferred = document.createElement('span');
       transferred.className = 'journal-transferred';
-      transferred.textContent = 'Transferred to Gamify';
+      transferred.textContent = entry.companionOnly ? 'Companion record — no desktop consumption needed' : 'Recorded on Skillcraft';
       li.appendChild(transferred);
     }
 
@@ -944,13 +653,13 @@ function renderJournal() {
     if (entry.status === 'open') {
       const btn = document.createElement('button');
       btn.className = 'journal-process-btn';
-      btn.textContent = 'Mark transferred';
+      btn.textContent = ['deed', 'chore'].includes(entry.type) ? (entry.rewardAccepted ? 'Reward recorded on desktop' : 'Recorded on desktop') : 'Mark transferred';
       btn.addEventListener('click', () => {
         processJournalEntry(entry.id);
         renderJournal();
       });
       li.appendChild(btn);
-    } else if (entry.type === 'activity') {
+    } else if (!entry.companionOnly) {
       const reopen = document.createElement('button');
       reopen.className = 'journal-process-btn';
       reopen.textContent = 'Move back to transfer';
@@ -985,7 +694,7 @@ function renderCatalog() {
   const list = document.getElementById('catalog-list');
   list.innerHTML = '';
 
-  const sortedCatalog = [...state.catalog].sort((a, b) =>
+  const sortedCatalog = state.catalog.filter(item => matchesSearch(item, 'catalog-search')).sort((a, b) =>
     (a.name || '').localeCompare(b.name || '', undefined, { sensitivity: 'base' })
   );
 
@@ -1003,7 +712,7 @@ function renderCatalog() {
 
     const nameEl = document.createElement('div');
     nameEl.className = 'catalog-row-name';
-    nameEl.textContent = item.name;
+    nameEl.textContent = item.name + (item.legacy ? ' · Legacy/custom' : '');
 
     const qtyEl = document.createElement('div');
     qtyEl.className = 'catalog-row-qty';
@@ -1025,8 +734,7 @@ function renderCatalog() {
     minusBtn.addEventListener('click', () => {
       const target = state.catalog.find(i => i.id === item.id);
       if (target && target.quantity > 0) {
-        target.quantity -= 1;
-        saveState();
+        adjustStock(target.id, -1);
         qtyEl.textContent = `Qty: ${target.quantity}`;
         qtyDisplay.textContent = target.quantity;
       }
@@ -1043,8 +751,7 @@ function renderCatalog() {
     plusBtn.addEventListener('click', () => {
       const target = state.catalog.find(i => i.id === item.id);
       if (target) {
-        target.quantity += 1;
-        saveState();
+        adjustStock(target.id, 1);
         qtyEl.textContent = `Qty: ${target.quantity}`;
         qtyDisplay.textContent = target.quantity;
       }
@@ -1164,132 +871,10 @@ fightSubmitBtn.addEventListener('click', () => {
 });
 
 // ═══════════════════════════════════════════════════════════════
-//  REWARD MODAL
+//  DEEDS SHORTCUT
 // ═══════════════════════════════════════════════════════════════
 
-const rewardModal = document.getElementById('reward-modal');
-const rewardCard = document.getElementById('reward-card');
-const rewardRollBtn = document.getElementById('reward-roll-btn');
-const rewardClaimBtn = document.getElementById('reward-claim-btn');
-const rewardReelText = document.getElementById('reward-reel-text');
-const rewardRevealList = document.getElementById('reward-reveal-list');
-
-let rewardRolling = false;
-let rewardReelInterval = null;
-
-function resetRewardModalUI() {
-  rewardCard.classList.remove('rolling', 'revealed');
-  rewardReelText.textContent = 'Ready to roll the chest.';
-  rewardRevealList.innerHTML = '';
-  rewardClaimBtn.classList.add('hidden');
-  rewardRollBtn.disabled = false;
-}
-
-function openRewardModal() {
-  resetRewardModalUI();
-  rewardModal.classList.remove('hidden');
-}
-
-function closeRewardModal() {
-  if (rewardRolling) return;
-  rewardModal.classList.add('hidden');
-}
-
-function renderRewardDrops(drops) {
-  rewardRevealList.innerHTML = '';
-  drops.forEach((drop, index) => {
-    const li = document.createElement('li');
-    li.className = 'reward-drop';
-    li.style.animationDelay = `${index * 0.08}s`;
-
-    const icon = makeIcon(drop.icon, '🎁', 'reward-drop-icon');
-    li.appendChild(icon);
-
-    const name = document.createElement('span');
-    name.className = 'reward-drop-name';
-    name.textContent = drop.name;
-    li.appendChild(name);
-
-    const qty = document.createElement('span');
-    qty.className = 'reward-drop-qty';
-    qty.textContent = `+${drop.qty}`;
-    li.appendChild(qty);
-
-    rewardRevealList.appendChild(li);
-  });
-}
-
-function applyRewardDrops(drops) {
-  drops.forEach(drop => {
-    const item = state.catalog.find(entry => entry.id === drop.itemId);
-    if (item) {
-      item.quantity += drop.qty;
-    }
-  });
-  saveState();
-}
-
-function logRewardDrops(drops) {
-  const detailLines = drops.map(drop => `- ${drop.name} x${drop.qty}`);
-  const message = `You opened the Mystic Reward Chest and received:\n${detailLines.join('\n')}`;
-  addJournalEntry('reward_claimed', 'Mystic Reward Chest', message);
-}
-
-function startRewardRoll() {
-  if (rewardRolling) return;
-
-  if (!Array.isArray(state.catalog) || state.catalog.length === 0) {
-    openResultModal('⚠️', 'No catalog items found. Add items in Catalog before rolling rewards.');
-    return;
-  }
-
-  rewardRolling = true;
-  rewardCard.classList.remove('revealed');
-  rewardCard.classList.add('rolling');
-  rewardRollBtn.disabled = true;
-  rewardClaimBtn.classList.add('hidden');
-  rewardRevealList.innerHTML = '';
-
-  rewardReelInterval = setInterval(() => {
-    const line = REWARD_ROLL_LINES[Math.floor(Math.random() * REWARD_ROLL_LINES.length)];
-    rewardReelText.textContent = line;
-  }, 160);
-
-  setTimeout(() => {
-    clearInterval(rewardReelInterval);
-    rewardReelInterval = null;
-
-    const drops = drawRewardDrops();
-    applyRewardDrops(drops);
-    logRewardDrops(drops);
-    renderRewardDrops(drops);
-    rewardReelText.textContent = 'Rewards revealed. Claim what you earned.';
-
-    rewardCard.classList.remove('rolling');
-    rewardCard.classList.add('revealed');
-    rewardClaimBtn.classList.remove('hidden');
-    rewardRolling = false;
-
-    playSound('assets/sounds/magic.mp3');
-    renderBackpack();
-    renderCatalog();
-  }, REWARD_ROLL_DURATION_MS);
-}
-
-document.getElementById('btn-reward-myself').addEventListener('click', openRewardModal);
-document.getElementById('reward-modal-close').addEventListener('click', closeRewardModal);
-rewardModal.addEventListener('click', e => { if (e.target === rewardModal) closeRewardModal(); });
-rewardRollBtn.addEventListener('click', startRewardRoll);
-rewardClaimBtn.addEventListener('click', () => {
-  closeRewardModal();
-  if (document.getElementById('screen-journal').classList.contains('active')) {
-    renderJournal();
-  }
-});
-
-// ═══════════════════════════════════════════════════════════════
-//  NAVIGATION
-// ═══════════════════════════════════════════════════════════════
+document.getElementById('btn-reward-myself').addEventListener('click', () => showScreen('deeds'));
 
 document.querySelectorAll('.nav-btn').forEach(btn => {
   btn.addEventListener('click', () => showScreen(btn.dataset.screen));
@@ -1332,12 +917,14 @@ document.getElementById('import-file-input').addEventListener('change', e => {
 
       if (!confirm('Import this backup? Your current data will be replaced.')) return;
 
-      state = mergeCatalogDefaults(imported);
-      saveState();
+      const replacement = mergeCatalogDefaults(imported);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(replacement));
+      state = replacement;
+      renderLeisure();
       showScreen('backpack');
       alert('Backup imported successfully.');
     } catch {
-      alert('Failed to parse the backup file. Make sure it is a valid JSON export.');
+      alert('Backup could not be imported. Check that it is valid JSON and that device storage is available.');
     }
   };
 
@@ -1363,4 +950,4 @@ if ('serviceWorker' in navigator) {
 // ═══════════════════════════════════════════════════════════════
 
 // Render the default screen
-showScreen('backpack');
+// Booted by companion.js after shared rules are loaded.

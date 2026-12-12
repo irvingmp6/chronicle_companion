@@ -1011,3 +1011,27 @@ html, body {
     border-right: 1px solid var(--border);
   }
 }
+
+/* Companion inventory, deeds and leisure controls. */
+.companion-panel { padding: 18px; margin: 16px 0; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--bg-surface); }
+.companion-panel h3 { color: var(--gold-light); margin-bottom: 10px; }
+.companion-panel p, .companion-panel small { color: var(--silver); line-height: 1.55; }
+.companion-panel .form-label { margin-top: 14px; }
+.check-label { display: flex; align-items: flex-start; gap: 10px; margin: 14px 0; line-height: 1.5; }
+.check-label input { margin-top: 5px; flex-shrink: 0; }
+#leisure-clock { display: block; font: 2.7rem var(--font-body); font-variant-numeric: tabular-nums; color: var(--gold-light); }
+.timer-actions { display: flex; gap: 10px; margin: 14px 0; }
+button:disabled { opacity: .45; cursor: default; }
+.item-slot { min-height: 126px; height: auto; padding-bottom: 36px; position: relative; }
+.slot-name { position: absolute; bottom: 5px; left: 3px; right: 3px; font-size: 11px; line-height: 1.25; text-align: center; overflow-wrap: anywhere; }
+.feedback-item { width: 100px; height: 100px; object-fit: contain; image-rendering: pixelated; }
+.feedback-drinking { animation: sip 1s ease-in-out 2; }
+.feedback-eating { animation: nibble .4s ease-in-out 4; }
+.feedback-rubbing { animation: wish .7s ease-in-out 3; }
+.feedback-turning { animation: turn 1s ease-in-out 2; }
+@keyframes sip { 50% { transform: rotate(-30deg) translateY(-10px); } }
+@keyframes nibble { 50% { transform: scale(.88) rotate(5deg); } }
+@keyframes wish { 50% { filter: drop-shadow(0 0 18px var(--gold)); transform: translateY(-10px); } }
+@keyframes turn { to { transform: rotate(180deg); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+@media (max-width: 400px) { .catalog-row { flex-wrap: wrap; } .catalog-row-info { min-width: 120px; } .catalog-row-controls { margin-left: auto; } }
