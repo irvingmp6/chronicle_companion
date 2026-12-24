@@ -1,6 +1,6 @@
 /* Versioned offline companion shell and local original item artwork. */
 'use strict';
-const CACHE_NAME = 'field-companion-v5-pipwick-1';
+const CACHE_NAME = 'field-companion-v6-crossed-swords';
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -13,10 +13,11 @@ const APP_SHELL = [
   "./water.js",
   "./companion.js",
   "./manifest.json",
-  "./assets/icons/ale.png",
   "./assets/icons/app-icon-192.png",
   "./assets/icons/app-icon-512.png",
-  "./assets/icons/app-icon.svg",
+  "./assets/icons/app-icon-180.png",
+  "./assets/icons/app-icon-32.png",
+  "./assets/icons/ale.png",
   "./assets/icons/black_coffee.png",
   "./assets/icons/black_tea.png",
   "./assets/icons/candy.png",
@@ -131,9 +132,9 @@ const APP_SHELL = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(APP_SHELL.slice(0, 11));
+    await cache.addAll(APP_SHELL.slice(0, 15));
     // Art is optional; limit concurrent requests on mobile connections.
-    let index = 11;
+    let index = 15;
     await Promise.all(Array.from({length: 6}, async () => {
       while (index < APP_SHELL.length) {
         const path = APP_SHELL[index++];
