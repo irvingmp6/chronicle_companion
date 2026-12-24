@@ -102,7 +102,7 @@ function mergeCatalogDefaults(loadedState) {
     && Number.isFinite(timer.remainingMs) && timer.remainingMs >= 0
     && (timer.status !== 'running' || Number.isFinite(timer.endAt)) ? timer : null;
   normalized.lastWishAt = Number.isFinite(normalized.lastWishAt) ? normalized.lastWishAt : 0;
-  normalized.schemaVersion = 4;
+  normalized.schemaVersion = 5;
   return normalized;
 }
 
@@ -287,6 +287,9 @@ function showScreen(name) {
     btn.classList.toggle('active', btn.dataset.screen === name);
   });
 
+  renderWallet();
+  if (name === 'deeds') renderBoard();
+  if (name === 'catalog') renderShop();
   // Re-render the active screen
   if (name === 'backpack') renderBackpack();
   if (name === 'journal')  renderJournal();
@@ -339,6 +342,7 @@ document.getElementById('item-modal-use-btn').addEventListener('click', e => {
 const resultModal = document.getElementById('result-modal');
 
 function openResultModal(icon, message) {
+  document.getElementById('result-modal-icon-wrap').className = 'result-icon-wrap';
   document.getElementById('result-modal-icon-wrap').textContent = icon;
   document.getElementById('result-modal-message').textContent   = message;
   resultModal.classList.remove('hidden');
@@ -455,7 +459,7 @@ function renderBackpack() {
     isCompanionItem(item) && item.quantity > 0 && matchesSearch(item, 'inventory-search')
   );
 
-  if (!backpackItems.length) grid.textContent = 'Your backpack is empty or no items match. Add transferred supplies in Catalog.';
+  if (!backpackItems.length) grid.textContent = 'Your backpack is empty or no items match. Visit Pipwick’s Pack in Shop.';
   backpackItems.forEach(item => {
     const slot = document.createElement('div');
     slot.className = 'item-slot' + (item.quantity === 0 ? ' depleted' : '');
@@ -574,6 +578,12 @@ function renderJournal() {
     `${pending.length} to reconcile · ${pending.filter(e => ['deed', 'chore'].includes(e.type)).length} deeds/chores · ${pending.filter(e => ['deed', 'chore'].includes(e.type)).reduce((total, e) => total + (e.rewardGp || 0), 0)} GP in field rolls · ${todayCount} activities today`;
 
   let entries = state.journal;
+  if (_journalFilter === 'gold') {
+    entries = entries.filter(e => Number.isSafeInteger(e.gpChange) && e.gpChange !== 0);
+    const earned = entries.reduce((sum,e) => sum + Math.max(0,e.gpChange), 0);
+    document.getElementById('field-summary').textContent =
+      earned + ' GP earned · ' + (earned - goldBalance()) + ' GP spent · ' + goldBalance() + ' GP left';
+  }
   if (_journalFilter === 'open') {
     entries = entries.filter(e => e.status === 'open');
   }
@@ -582,7 +592,7 @@ function renderJournal() {
     const empty = document.createElement('li');
     empty.className = 'journal-empty';
     empty.textContent = _journalFilter === 'open'
-      ? 'Everything is checked off. Record a deed, chore, activity, or inventory transfer while away.'
+      ? 'Everything is checked off. Purchases and new deeds need no transfer.'
       : 'No entries yet. Log your first activity.';
     list.appendChild(empty);
     return;
@@ -609,7 +619,7 @@ function renderJournal() {
       reward_claimed: '🎁 Reward',
       transfer: 'Manual transfer', leisure_complete: 'Leisure',
       activity: entry.section || 'Activity',
-      deed: 'Good deed', chore: 'Chore',
+      purchase: 'Purchase', deed: 'Good deed', chore: 'Chore',
     };
     badge.textContent = TYPE_LABELS[entry.type] || entry.type;
 
@@ -635,7 +645,7 @@ function renderJournal() {
     if (entry.status === 'processed') {
       const transferred = document.createElement('span');
       transferred.className = 'journal-transferred';
-      transferred.textContent = entry.companionOnly ? 'Companion record — no desktop consumption needed' : 'Recorded on Skillcraft';
+      transferred.textContent = entry.companionOnly ? 'Companion only · No transfer needed' : 'Recorded on Skillcraft';
       li.appendChild(transferred);
     }
 
@@ -893,7 +903,7 @@ fightSubmitBtn.addEventListener('click', () => {
 document.getElementById('btn-reward-myself').addEventListener('click', () => showScreen('deeds'));
 
 document.querySelectorAll('.nav-btn').forEach(btn => {
-  btn.addEventListener('click', () => showScreen(btn.dataset.screen));
+  btn.addEventListener('click', () => { showScreen(btn.dataset.screen); document.getElementById('screen-container').scrollTop = 0; });
 });
 
 // ═══════════════════════════════════════════════════════════════

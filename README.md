@@ -10,10 +10,10 @@ History travels with browser backups. Reset clears every hydration date and star
 
 ## Daily use
 
-1. In **Catalog**, search for an item, then press **+** or edit its quantity for a bulk transfer. Manually remove the same quantity from Skillcraft. Each adjustment creates a Field Log checklist entry describing the matching desktop change. Check it off after making that change. **−** returns stock to your desk; restore it manually there.
-2. In **Backpack**, tap a carried item to eat, drink, rub, or turn it. The companion consumes one unit and shows the corresponding artwork, Skillcraft flavor text, effect descriptions, and action animation. Consumed transferred stock is already removed from the desktop inventory; these records appear under **All** and need no second desktop consumption. The active catalog contains consumables only; wearable gear and documents are excluded.
-3. In **Deeds**, choose a completed action, date, and optional details. Confirm the occurrence has not already earned a quest/deed reward. The 69 bundled actions match Skillcraft's deed and chore categories. Each submission rolls once using its default distribution: 5 GP (50%), 10 GP (30%), 15 GP (15%), 20 GP (4%), or 50 GP (1%). You can decline gold. Field rolls stay pending and do not add spendable companion GP.
-4. At your desk, use **Field Log → To transfer** to record each deed/chore in Skillcraft and check it off. Skillcraft rolls independently; its actual payout is authoritative. Checking off or reopening a field record never rolls another reward. Activities and existing fight logs remain available as manual notes.
+1. In **Deeds**, tap the completed action once. Each tap pays 5, 10, 15, 20 or 50 GP with weights of 50%, 30%, 15%, 4% and 1%. Use the optional detailed form for an earlier date or notes. Record each occurrence in just one game.
+2. Tap the **GP balance** to review earnings and purchases in Field Log → Gold. The balance starts at zero and is calculated from local receipts. Old pending rolls remain in To transfer. New rewards are immediately settled here and need no desktop entry.
+3. Visit **Shop → Pipwick’s Pack**. Search or filter by budget, then tap Buy to spend GP and add one item to Backpack. Open Backpack to use it. Stock and gold are stored together in browser backups and do not sync to Skillcraft.
+4. For existing desktop inventory, open **Shop → Manual transfers & custom items**. Adjust the quantity here and make the opposite change in Skillcraft. Use Field Log → To transfer to check off those adjustments. No gold changes hands during a transfer.
 5. Turn an **Hourglass** to consume one and start or extend leisure by ten minutes. Pause/resume retains the balance. Ending a session discards its unused time after confirmation. Running time is calculated from a stored deadline, so it continues through reloads and closed tabs. The app shows completion once when reopened; it cannot sound an alarm while the browser is closed.
 
 The lamp cooldown is two hours; a Cracked Genie Lamp has a 25% chance to report losing a heart, matching Skillcraft. Companion feedback describes effects; it does not maintain or synchronize desktop health, hydration, XP, blessings, death, or equipped avatar state. Use the outcome as a manual note if those desktop systems need adjustment. Brew consumption asks for real-life confirmation. Original genie outcome scenes and consumption messages are bundled locally.
@@ -26,23 +26,7 @@ Keep the app online for its first installation so the offline shell and the loca
 
 ## Reference snapshot and development
 
-The bundle includes 83 consumables from Skillcraft's current migrations and `seed_game --demo`, including food, drinks, potions, Hourglasses, and lamps. Wearables, weapons, documents, and currency items are excluded from the active inventory and deployment artwork. It contains no player-owned inventory, quantities, account settings, or custom database records. Existing consumable quantities, custom consumables, legacy consumables, and field logs are retained on upgrade. Removed inventory entries are preserved in an inactive `excludedInventory` backup field, rather than appearing in Catalog or Backpack. Deed gold remains recorded in pending reward entries. Legacy/custom items are labeled in Catalog; old Leisure Time tokens are retained without silently converting them to Skillcraft Hourglasses.
-
-To rebuild the bundled reference snapshot after Skillcraft changes, use its Python environment:
-
-```powershell
-& ../skillcraft/.venv/Scripts/python.exe tools/sync_reference.py ../skillcraft
-```
-
-The builder explicitly configures a new `:memory:` database before Django starts. It does not load Skillcraft settings, `.env`, SQLite files, prototype saves, or player records. It copies reference definitions and original local artwork, then updates the service-worker asset list and cache version. Skillcraft is a development input only; the deployed companion runs independently. See [asset provenance](assets/skillcraft/README.md).
-
-Browser behavioral tests use Node's test runner and an installed Playwright package:
-
-```powershell
-node --test tests/companion.test.cjs
-```
-
-Set `NODE_PATH` to an existing Playwright installation if it is not locally installed. Tests use Chrome at the usual Windows path; set `CHROME_PATH` for another Chromium executable. They serve the app on a temporary localhost port and use isolated browser storage, without touching real player records. They cover manual transfers, reward odds and opt-out, duplicate submissions, desktop check-off, consumption, lamp cooldown, old-state migration, save failures, timer recovery, mobile layout, and offline reloads.
+The bundle includes 84 inventory consumables. Pipwick sells the 73 active consumable listings from the local Skillcraft reference catalog at their listed GP prices. Items without an active listing and custom entries remain available for manual transfers only. The shop uses Skillcraft item art and a separate original merchant banner. When updating the reference, preserve the shopPrices map, update the service worker asset list and bump its cache version. The deployed app has no database dependency.
 
 ## Hosted deployment
 

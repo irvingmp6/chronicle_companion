@@ -29,6 +29,7 @@
     <!-- Top bar -->
     <header id="top-bar">
       <span id="top-bar-title">Field Companion</span>
+      <button id="wallet" title="View gold history">0 GP</button>
       <div id="top-bar-actions">
         <button id="btn-export" aria-label="Export backup" class="icon-btn" title="Export backup">&#x1F4BE;</button>
         <button id="btn-import-trigger" aria-label="Import backup" class="icon-btn" title="Import backup">&#x1F4C2;</button>
@@ -45,7 +46,7 @@
         <div id="backpack-toolbar">
           <button id="btn-reward-myself" class="action-btn reward-action-btn">+ Record deed or chore</button>
         </div>
-        <p class="field-intro">Your Skillcraft inventory on the go. Add stock here and remove the same amount on your desktop. Transfers are manual.</p>
+        <p class="field-intro">Earn gold in Deeds, spend it at Pipwick’s Pack and tap a carried item to use it.</p>
         <section class="companion-panel" aria-labelledby="leisure-title">
           <h3 id="leisure-title">Leisure time</h3><output id="leisure-clock" role="timer">00:00</output>
           <p id="leisure-status">Turn an Hourglass for ten minutes.</p>
@@ -60,23 +61,29 @@
       </section>
 
       <section id="screen-deeds" class="screen"><h2 class="screen-title">Deeds &amp; chores</h2>
+        <p class="field-intro">Tap once per completed action to earn 5–50 GP here. Skip anything already rewarded in Skillcraft.</p>
+        <input id="quick-search" class="form-input" type="search" aria-label="Find a deed or chore" placeholder="Find a deed or chore…">
+        <div class="market-filters" id="quick-tabs"><button data-kind="" aria-pressed="true">All</button><button data-kind="deed">Deeds</button><button data-kind="chore">Chores</button></div>
+        <label class="check-label"><input id="quick-decline" type="checkbox"> Record without gold</label>
+        <details class="extra"><summary>Add a date or notes</summary>
         <form id="deed-form" class="companion-panel">
           <h3>Deeds &amp; chores</h3>
-          <p>Record each completed occurrence once. Check it off in Field Log after rewarding yourself on your desktop.</p>
+          <p>Use this form for an earlier date or extra details.</p>
           <label class="form-label">Completed action<select id="deed-action" class="form-input" required></select></label>
           <label class="form-label">Date<input id="deed-date" class="form-input" type="date" required></label>
           <label class="form-label">Details (optional)<textarea id="deed-notes" class="form-input" rows="2" maxlength="2000"></textarea></label>
           <label class="check-label"><input id="deed-unique" type="checkbox" required> This occurrence has not already received a quest or deed reward.</label>
           <label class="check-label"><input id="deed-decline" type="checkbox"> Record without gold</label>
-          <p class="field-intro">Field rolls use Skillcraft’s 5–50 GP distribution. Gold stays pending, outside your backpack. Skillcraft rolls independently when you record the deed there; use its actual payout.</p>
+          <p class="field-intro">Gold is paid to your companion balance immediately.</p>
           <button type="submit" class="use-btn">Record completed action</button>
-        </form>
+        </form></details>
+        <div id="quick-board"></div>
       </section>
 
       <!-- ── SCREEN: JOURNAL ── -->
       <section id="screen-journal" class="screen">
         <h2 class="screen-title">Field Log</h2>
-        <p class="field-intro">Record what you do away from your desk. Check entries off after adding them to Skillcraft.</p>
+        <p class="field-intro">Gold shows companion earnings and purchases. Only manual entries need transfer.</p>
         <div id="field-summary" class="field-summary" aria-live="polite"></div>
         <div id="journal-toolbar">
           <button id="btn-log-activity" class="action-btn">+ Log Activity</button>
@@ -84,6 +91,7 @@
         </div>
         <div id="journal-filters">
           <button class="filter-btn active" data-filter="open">To transfer</button>
+          <button class="filter-btn" data-filter="gold">Gold</button>
           <button class="filter-btn" data-filter="all">All</button>
         </div>
         <ul id="journal-list" class="journal-list">
@@ -93,14 +101,20 @@
 
       <!-- ── SCREEN: CATALOG / MANAGE ── -->
       <section id="screen-catalog" class="screen">
-        <h2 class="screen-title">Catalog &amp; transfers</h2><p class="field-intro">+ adds one transferred item; − returns one to your desk. Remove or restore matching stock manually in Skillcraft. Edit allows bulk quantities. Consumables only. Previously carried equipment stays outside the active inventory.</p>
+        <h2 class="pack-banner">Pipwick’s<br>Pack</h2>
+        <p class="field-intro">Spend companion gold here. Each purchase goes straight into your Backpack.</p>
+        <input id="shop-search" class="form-input" type="search" aria-label="Search shop" placeholder="Search snacks, lamps, hourglasses…">
+        <div class="market-filters" id="shop-tabs"><button data-kind="" aria-pressed="true">All</button><button data-kind="Eat">Food</button><button data-kind="Drink">Drinks</button><button data-kind="magic">Magic</button></div>
+        <label class="check-label"><input id="affordable" type="checkbox"> Within my budget</label>
+        <details class="extra" id="transfers"><summary>Manual transfers &amp; custom items</summary><p class="field-intro">+ adds one transferred item; − returns one to your desk. Remove or restore matching stock manually in Skillcraft. Edit allows bulk quantities. Consumables only. Previously carried equipment stays outside the active inventory.</p>
         <label class="form-label">Find a consumable<input id="catalog-search" type="search" class="form-input" placeholder="Search food, drinks, potions, lamps…"></label>
         <div id="catalog-toolbar">
           <button id="btn-new-item" class="action-btn">+ New Consumable</button>
         </div>
         <ul id="catalog-list" class="catalog-list">
           <!-- Catalog rows injected by app.js -->
-        </ul>
+        </ul></details>
+        <div id="shop-grid"></div>
       </section>
 
       <section id="screen-water" class="screen">
@@ -136,8 +150,8 @@
       </button>
       <button class="nav-btn" data-screen="water"><span class="nav-icon">💧</span><span class="nav-label">Water</span></button>
       <button class="nav-btn" data-screen="catalog">
-        <span class="nav-icon">&#x2699;&#xFE0F;</span>
-        <span class="nav-label">Catalog</span>
+        <span class="nav-icon">🏮</span>
+        <span class="nav-label">Shop</span>
       </button>
     </nav>
 
@@ -310,6 +324,7 @@
   ═══════════════════════════════════════════════════════════════ -->
   <script src="skillcraft-reference.js"></script>
   <script src="app.js"></script>
+  <script src="market.js"></script>
   <script src="companion.js"></script>
   <script src="water.js"></script>
 </body>

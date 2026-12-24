@@ -90,9 +90,9 @@ function recordDeed({ actionIndex, completedDate, notes = '', confirmed, decline
       || (Number.isNaN(new Date(`${completedDate}T12:00:00`).getTime()) || localDateString(new Date(`${completedDate}T12:00:00`)) !== completedDate)) throw new Error('Choose a completed action and date, and confirm it has not already been rewarded.');
   const award = decline ? 0 : drawDeedReward();
   const entry = { id: submissionId, fingerprint, type: action.section, itemName: action.label, category: action.name,
-    completedDate, notes: notes.trim().slice(0, 2000), rewardGp: award, rewardAccepted: !decline,
-    message: `${action.name} · ${completedDate}\n${decline ? 'Recorded without gold.' : `Field reward roll: ${award} GP pending. Record on desktop and use its actual payout.`}${notes.trim() ? `\n${notes.trim().slice(0, 2000)}` : ''}`,
-    timestamp: new Date().toISOString(), status: 'open' };
+    completedDate, notes: notes.trim().slice(0, 2000), rewardGp: award, rewardAccepted: !decline, gpChange: award, companionOnly: true,
+    message: `${action.name} · ${completedDate}\n${decline ? 'Recorded without gold.' : `+${award} GP · ${goldBalance() + award} GP available`}${notes.trim() ? `\n${notes.trim().slice(0, 2000)}` : ''}`,
+    timestamp: new Date().toISOString(), status: 'processed' };
   const before = structuredClone(state);
   state.journal.unshift(entry);
   try { saveState(); } catch (error) { state = before; throw error; }
@@ -151,7 +151,7 @@ function initCompanion() {
       document.getElementById('deed-unique').checked = false;
       document.getElementById('deed-notes').value = '';
       openResultModal('📖', `${entry.itemName}\n${entry.message}`);
-      feedbackTone('Rub'); renderJournal();
+      renderWallet(); renderBoard(); renderJournal();
     } catch (error) { alert(error.message); }
   });
   document.getElementById('inventory-search').addEventListener('input', renderBackpack);
