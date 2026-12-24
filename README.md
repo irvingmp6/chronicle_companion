@@ -2,6 +2,12 @@
 
 An independent, mobile-first static app for carrying Skillcraft inventory and recording completed deeds and chores while away from your desk. No account, server, build step, or connection to Skillcraft is required. Changes stay in this browser's local storage; use Export backup regularly, especially before changing phones or clearing site data.
 
+## Water
+
+Open Water for eight two-hour periods from 8 AM to midnight on the device clock. The reminder appears across tabs until answered. Snooze hides it until the next quarter hour. The last 15 minutes have no snooze. At 11 PM use Review to reconcile with Skillcraft. Unanswered expired periods appear as missed from the first day of use, including earlier periods that day. Choose a date to correct history. Switching between drank and missed reopens the entry. Processed is a manual checkmark only. No game penalties or rewards are applied.
+
+History travels with browser backups. Reset clears every hydration date and starts tracking again in the current period. Other data is untouched. A suspended or closed app cannot reliably prompt you. For independent phone alerts import the calendar download once, enable calendar alerts and verify the next reminder. These recur at period starts and 11 PM even when an entry has been answered. Delete the repeating events separately to stop them.
+
 ## Daily use
 
 1. In **Catalog**, search for an item, then press **+** or edit its quantity for a bulk transfer. Manually remove the same quantity from Skillcraft. Each adjustment creates a Field Log checklist entry describing the matching desktop change. Check it off after making that change. **−** returns stock to your desk; restore it manually there.

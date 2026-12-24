@@ -103,7 +103,21 @@
         </ul>
       </section>
 
+      <section id="screen-water" class="screen">
+        <h2 class="screen-title">Hydration</h2>
+        <p class="field-intro">8 AM – midnight · Local time<br>Review at 11 PM. Mark each period processed after entering it in Skillcraft. Misses are notes only.</p>
+        <div class="water-day"><input type="date" aria-label="Hydration date" id="water-date" class="form-input"><button id="water-today">Today</button></div>
+        <p id="water-count" aria-live="polite"></p>
+        <div id="water-list"></div>
+        <p class="field-intro">Tap 💧 for drank or ❌ for missed. Unanswered periods count as missed when they end. Changing an outcome clears Processed.</p>
+        <details><summary>Phone reminders while closed</summary>
+          <p>Import the calendar file once and allow calendar alerts. Daily alerts at each period start and 11 PM run independently of this log. Remove them in your calendar.</p>
+          <button id="water-calendar">Download calendar alerts</button>
+        </details>
+        <button id="water-reset">Reset all hydration entries</button>
+      </section>
     </main>
+    <aside id="water-alert" hidden aria-live="polite"></aside>
 
     <!-- Bottom navigation -->
     <nav id="bottom-nav">
@@ -120,6 +134,7 @@
         </span>
         <span class="nav-label">Field Log</span>
       </button>
+      <button class="nav-btn" data-screen="water"><span class="nav-icon">💧</span><span class="nav-label">Water</span></button>
       <button class="nav-btn" data-screen="catalog">
         <span class="nav-icon">&#x2699;&#xFE0F;</span>
         <span class="nav-label">Catalog</span>
@@ -296,5 +311,6 @@
   <script src="skillcraft-reference.js"></script>
   <script src="app.js"></script>
   <script src="companion.js"></script>
+  <script src="water.js"></script>
 </body>
 </html>

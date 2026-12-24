@@ -277,7 +277,7 @@ function formatTimestamp(iso) {
 //  SCREEN NAVIGATION
 // ═══════════════════════════════════════════════════════════════
 
-const SCREENS = ['backpack', 'deeds', 'journal', 'catalog'];
+const SCREENS = ['backpack', 'deeds', 'journal', 'water', 'catalog'];
 
 function showScreen(name) {
   SCREENS.forEach(s => {
@@ -936,6 +936,7 @@ document.getElementById('import-file-input').addEventListener('change', e => {
       const replacement = mergeCatalogDefaults(imported);
       localStorage.setItem(STORAGE_KEY, JSON.stringify(replacement));
       state = replacement;
+      refreshWater(true);
       renderLeisure();
       showScreen('backpack');
       alert('Backup imported successfully.');

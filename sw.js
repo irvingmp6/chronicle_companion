@@ -1,12 +1,13 @@
 /* Versioned offline companion shell and local original item artwork. */
 'use strict';
-const CACHE_NAME = 'field-companion-v3-90c3572b5c0b';
+const CACHE_NAME = 'field-companion-v4-water-1';
 const APP_SHELL = [
   "./",
   "./index.html",
   "./styles.css",
   "./skillcraft-reference.js",
   "./app.js",
+  "./water.js",
   "./companion.js",
   "./manifest.json",
   "./assets/icons/ale.png",
@@ -127,9 +128,9 @@ const APP_SHELL = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(APP_SHELL.slice(0, 7));
+    await cache.addAll(APP_SHELL.slice(0, 8));
     // Art is optional; limit concurrent requests on mobile connections.
-    let index = 7;
+    let index = 8;
     await Promise.all(Array.from({length: 6}, async () => {
       while (index < APP_SHELL.length) {
         const path = APP_SHELL[index++];

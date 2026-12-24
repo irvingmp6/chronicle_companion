@@ -1035,3 +1035,33 @@ button:disabled { opacity: .45; cursor: default; }
 @keyframes turn { to { transform: rotate(180deg); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 @media (max-width: 400px) { .catalog-row { flex-wrap: wrap; } .catalog-row-info { min-width: 120px; } .catalog-row-controls { margin-left: auto; } }
+
+/* Hydration */
+#bottom-nav .nav-btn { min-width: 0; padding-inline: 0; font-size: clamp(.55rem, 2.6vw, .7rem); }
+#water-alert, .water-row {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 6px;
+}
+#water-alert { border-color: #579dbd; margin: 4px 8px; text-align: center; }
+#water-alert strong, #water-count, .water-row small { display:block; color:#96daff; }
+#water-count { margin: 12px 0; font-size:.88rem; }
+.water-row, .water-day { display:flex; gap:6px; align-items:center; }
+.water-day input, .water-row > span { flex:1; min-width:0; }
+.water-row small { margin-top:4px; font-size:.74rem; }
+.water-row.current { border-color:#79c8ef; }
+.water-row label { font-size:.75rem; display:grid; justify-items:center; gap:4px; }
+.water-row input { width:20px; height:20px; accent-color:var(--gold); }
+#water-alert button, #screen-water button {
+  background:#211c26; color:var(--gold-light); border:1px solid var(--border);
+  border-radius:8px; min-height:44px; min-width:44px; padding:6px; cursor:pointer;
+}
+#screen-water .water-row button { font-size:1.12rem; }
+#water-alert button { margin:6px 3px 0; }
+#screen-water button[aria-pressed=true] { background:#17405b; border-color:#8bd6ff; }
+#screen-water button.missed[aria-pressed=true] { background:#502526; border-color:#eb9283; }
+#screen-water button:disabled { opacity:.35; cursor:default; }
+#screen-water details { line-height:1.5; margin:18px 0; font-size:.88rem; }
+#screen-water #water-reset { color:#ffad9e; width:100%; }
